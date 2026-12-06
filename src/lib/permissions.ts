@@ -4,6 +4,13 @@ import type { SessionPayload } from "@/lib/auth";
 
 export type PermissionArea = "pages" | "news" | "courses" | "team" | "gallery" | "projects" | "design" | "marketing";
 
+// Admin UI'da (TeamMemberForm) tek tek görüntüle/düzenle kutucuğu çizilen alanlar —
+// tek kaynak, çünkü bu listeden unutulan bir alan asla kısıtlanamaz
+// (requireAreaPermission eksik anahtarı "izin var" sayar).
+export const EDITABLE_PERMISSION_AREAS: readonly PermissionArea[] = [
+  "pages", "news", "courses", "team", "gallery", "projects", "design", "marketing",
+] as const;
+
 export interface AreaPermission {
   view?: boolean;
   edit?: boolean;

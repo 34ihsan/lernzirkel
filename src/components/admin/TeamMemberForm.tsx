@@ -3,6 +3,7 @@
 import ImageUploadInput from "@/components/admin/ImageUploadInput";
 import { useState } from "react";
 import { Shield } from "lucide-react";
+import { EDITABLE_PERMISSION_AREAS } from "@/lib/permissions";
 
 interface AreaPerm {
   view?: boolean;
@@ -17,11 +18,12 @@ interface Perms {
   gallery?: AreaPerm;
   projects?: AreaPerm;
   design?: AreaPerm;
+  marketing?: AreaPerm;
   depotDownload?: boolean;
   depotUpload?: boolean;
 }
 
-const AREA_KEYS = ["pages", "news", "courses", "team", "gallery", "projects", "design"] as const;
+const AREA_KEYS = EDITABLE_PERMISSION_AREAS;
 
 const AREA_LABELS: Record<(typeof AREA_KEYS)[number], string> = {
   pages: "📄 Sayfalar (Sayfa Düzenleyici)",
@@ -31,6 +33,7 @@ const AREA_LABELS: Record<(typeof AREA_KEYS)[number], string> = {
   gallery: "🖼️ Galeri",
   projects: "📁 Projeler",
   design: "🎨 Tasarım & Ayarlar",
+  marketing: "📣 Sosyal Medya & Pazarlama",
 };
 
 const ROLE_PRESETS: Record<string, { label: string; icon: string; permissions: Perms }> = {
@@ -45,6 +48,7 @@ const ROLE_PRESETS: Record<string, { label: string; icon: string; permissions: P
       gallery: { view: true, edit: false },
       projects: { view: true, edit: false },
       design: { view: false, edit: false },
+      marketing: { view: false, edit: false },
       depotDownload: true,
       depotUpload: false,
     },
@@ -59,6 +63,7 @@ const ROLE_PRESETS: Record<string, { label: string; icon: string; permissions: P
       gallery: { view: true, edit: true },
       projects: { view: true, edit: true },
       design: { view: false, edit: false },
+      marketing: { view: false, edit: false },
       depotDownload: true,
       depotUpload: true,
     },
@@ -73,6 +78,7 @@ const ROLE_PRESETS: Record<string, { label: string; icon: string; permissions: P
       gallery: { view: true, edit: true },
       projects: { view: true, edit: true },
       design: { view: true, edit: true },
+      marketing: { view: true, edit: true },
       depotDownload: true,
       depotUpload: true,
     },

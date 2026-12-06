@@ -1,13 +1,14 @@
 ﻿import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { saveModelRecord } from "@/actions/admin";
+import { EDITABLE_PERMISSION_AREAS } from "@/lib/permissions";
 import TeamMemberForm from "@/components/admin/TeamMemberForm";
 
 export default function NewTeamMemberPage() {
   async function handleSave(formData: FormData) {
     "use server";
 
-    const areas = ["pages", "news", "courses", "team", "gallery", "projects", "design"] as const;
+    const areas = EDITABLE_PERMISSION_AREAS;
     const permissions = {
       ...Object.fromEntries(
         areas.map((area) => [
