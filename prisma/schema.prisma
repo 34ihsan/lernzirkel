@@ -152,6 +152,8 @@ model TeamMember {
   // ayrı, parola gerektirmeyen "magic link" token'ı — admin paneli oturumuyla ilgisi yok.
   teacherReportToken      String?   @unique
   teacherReportTokenAt    DateTime?
+  socialAccountsConnected SocialAccount[]
+  socialPostsCreated      SocialPost[]
 }
 
 enum GalleryMediaType {
@@ -236,6 +238,7 @@ model SiteSettings {
   marketingConfig Json?
   aiConfig        Json?
   securityConfig  Json?
+  socialImageGenConfig Json?
   updatedAt       DateTime @default(now()) @updatedAt
 }
 
@@ -562,4 +565,103 @@ model ContentRevision {
   createdAt DateTime @default(now())
 
   @@index([modelName, recordId, createdAt(sort: Desc)])
+}
+
+// -----------------------------------------
+// SOSYAL MEDYA OTOMASYONU
+// -----------------------------------------
+
+enum SocialPlatform {
+  FACEBOOK
+  INSTAGRAM
+  LINKEDIN
+  X
+  TIKTOK
+}
+
+enum SocialPostStatus {
+  DRAFT_PENDING_REVIEW
+  SCHEDULED
+  PUBLISHED
+  PARTIAL_FAILURE
+  FAILED
+  REJECTED
+}
+
+enum SocialTargetStatus {
+  PENDING
+  PUBLISHED
+  FAILED
+}
+
+enum SocialContentSourceType {
+  AI_GENERATED
+  GALLERY
+}
+
+enum SocialSourceRefType {
+  COURSE
+  NEWS
+  ARTICLE
+  GALLERY
+  PROJECT
+}
+
+model SocialAccount {
+  id             String             @id @default(uuid())
+  platform       SocialPlatform
+  pageId         String?
+  igUserId       String?
+  pageName       String
+  accessToken    String
+  tokenExpiresAt DateTime
+  connectedById  String?
+  connectedBy    TeamMember?        @relation(fields: [connectedById], references: [id], onDelete: SetNull)
+  isActive       Boolean            @default(true)
+  createdAt      DateTime           @default(now())
+  updatedAt      DateTime           @updatedAt
+  targets        SocialPostTarget[]
+}
+
+model SocialPost {
+  id                String                  @id @default(uuid())
+  status            SocialPostStatus        @default(DRAFT_PENDING_REVIEW)
+  scheduledAt       DateTime
+  contentSourceType SocialContentSourceType
+  promptText        String?
+  sourceRefType     SocialSourceRefType?
+  sourceRefId       String?
+  generatedCaption  String
+  imageUrl          String
+  reviewNote        String?
+  rejectedAt        DateTime?
+  createdById       String?
+  createdBy         TeamMember?             @relation(fields: [createdById], references: [id], onDelete: SetNull)
+  createdAt         DateTime                @default(now())
+  updatedAt         DateTime                @updatedAt
+  targets           SocialPostTarget[]
+  revisions         SocialPostRevision[]
+}
+
+model SocialPostTarget {
+  id              String             @id @default(uuid())
+  socialPostId    String
+  socialPost      SocialPost         @relation(fields: [socialPostId], references: [id], onDelete: Cascade)
+  socialAccountId String
+  socialAccount   SocialAccount      @relation(fields: [socialAccountId], references: [id], onDelete: Cascade)
+  status          SocialTargetStatus @default(PENDING)
+  publishedAt     DateTime?
+  platformPostId  String?
+  errorMessage    String?
+}
+
+model SocialPostRevision {
+  id             String     @id @default(uuid())
+  socialPostId   String
+  socialPost     SocialPost @relation(fields: [socialPostId], references: [id], onDelete: Cascade)
+  promptUsed     String?
+  resultCaption  String
+  resultImageUrl String
+  adminNote      String?
+  createdAt      DateTime   @default(now())
 }

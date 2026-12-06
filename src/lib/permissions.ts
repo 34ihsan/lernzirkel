@@ -2,7 +2,7 @@ import prisma from "@/lib/prisma";
 import { requireAdminSession, getAdminSession } from "@/lib/auth-server";
 import type { SessionPayload } from "@/lib/auth";
 
-export type PermissionArea = "pages" | "news" | "courses" | "team" | "gallery" | "projects" | "design";
+export type PermissionArea = "pages" | "news" | "courses" | "team" | "gallery" | "projects" | "design" | "marketing";
 
 export interface AreaPermission {
   view?: boolean;
