@@ -3,7 +3,7 @@
 import ImageUploadInput from "@/components/admin/ImageUploadInput";
 import { useState } from "react";
 import { Shield } from "lucide-react";
-import { EDITABLE_PERMISSION_AREAS } from "@/lib/permissions";
+import { EDITABLE_PERMISSION_AREAS } from "@/lib/permission-areas";
 
 interface AreaPerm {
   view?: boolean;

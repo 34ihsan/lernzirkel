@@ -1,0 +1,106 @@
+{
+  "id": "c8925349-3c11-4247-b06b-3181a3418f71",
+  "title": "Leitbild",
+  "slug": "ueber-uns/leitbild",
+  "description": "Leitbild des Lernzirkel Ludwigshafen e.V.",
+  "isPublished": true,
+  "publishAt": null,
+  "parentId": "fc01b5d2-a94d-47df-9478-6e805177f478",
+  "order": 0,
+  "createdAt": "2026-09-23T19:14:57.035Z",
+  "updatedAt": "2026-09-25T19:45:12.464Z",
+  "contentVersion": 0,
+  "draftData": null,
+  "draftSavedAt": null,
+  "lastEditedById": null,
+  "lastEditedByName": null,
+  "lastEditedAt": null,
+  "ogImage": null,
+  "noIndex": false,
+  "sections": [
+    {
+      "id": "74d2f0c8-452a-42b7-9a01-241b7e836974",
+      "pageId": "c8925349-3c11-4247-b06b-3181a3418f71",
+      "type": "HERO",
+      "content": {
+        "title": "Unser Leitbild",
+        "eyebrow": "Lernzirkel Ludwigshafen e.V.",
+        "subtitle": "Der Lernzirkel Ludwigshafen e.V. wurde im Januar 2002 als gemeinnütziger Verein in Ludwigshafen am Rhein gegründet. Seit seiner Gründung bietet der Verein vielfältige Angebote für Kinder, Jugendliche und Erwachsene an."
+      },
+      "design": {
+        "padding": "py-20 md:py-32",
+        "textAlign": "text-center",
+        "textColor": "#ffffff",
+        "backgroundColor": "#0F4761"
+      },
+      "order": 0,
+      "createdAt": "2026-09-25T19:45:12.497Z",
+      "updatedAt": "2026-09-25T19:45:12.497Z"
+    },
+    {
+      "id": "e3232bfa-64e6-42a8-b3a2-d041943c99c3",
+      "pageId": "c8925349-3c11-4247-b06b-3181a3418f71",
+      "type": "TEXT",
+      "content": {
+        "text": "<p>Damit begegnen wir der Nachfrage in den Bereichen Kinder- und Jugendarbeit, Elternarbeit, Grundbildung für Erwachsene sowie Erziehungs- und Bildungsarbeit in der Metropolregion Rhein-Neckar.</p>",
+        "title": "Unsere Angebote",
+        "eyebrow": "Über Uns"
+      },
+      "design": {
+        "padding": "pt-16 pb-8",
+        "textAlign": "text-center",
+        "backgroundColor": "#ffffff"
+      },
+      "order": 1,
+      "createdAt": "2026-09-25T19:45:12.497Z",
+      "updatedAt": "2026-09-25T19:45:12.497Z"
+    },
+    {
+      "id": "82ca507d-2c45-4710-af29-82790f32a01d",
+      "pageId": "c8925349-3c11-4247-b06b-3181a3418f71",
+      "type": "FEATURES",
+      "content": {
+        "items": [
+          {
+            "icon": "User",
+            "text": "<ul><li>Intensive Nachhilfe in kleinen Gruppen oder im Einzelunterricht</li><li>Gezielte Vorbereitung auf Klassenarbeiten und Prüfungen</li><li>Hausaufgabenbetreuung</li><li>Freizeitangebote, Mentoring und Ferienprogramme</li></ul>",
+            "title": "Kinder- und Jugendarbeit"
+          },
+          {
+            "icon": "CheckCircle2",
+            "text": "<ul><li>BAMF-Integrationskurse</li><li>Landesgeförderte Sprachkurse</li><li>ESF-Plus-Alphabetisierungs- und Grundbildungskurse</li><li>telc-Prüfungen</li><li>Beratung durch den Migrationsfachdienst</li></ul>",
+            "title": "Erwachsenenbildung"
+          },
+          {
+            "icon": "Heart",
+            "text": "<ul><li>Patenschaftsprojekt „Menschen stärken Menschen“</li><li>Sprachcafé</li><li>Projekte für Ehrenamtliche und Demokratiebildung</li></ul>",
+            "title": "Kulturelle und soziale Projekte"
+          }
+        ]
+      },
+      "design": {
+        "padding": "py-12",
+        "backgroundColor": "#fbfbfb"
+      },
+      "order": 2,
+      "createdAt": "2026-09-25T19:45:12.497Z",
+      "updatedAt": "2026-09-25T19:45:12.497Z"
+    },
+    {
+      "id": "2ab666f7-bdf2-499a-bd77-40a8115abfda",
+      "pageId": "c8925349-3c11-4247-b06b-3181a3418f71",
+      "type": "TEXT",
+      "content": {
+        "text": "\n            <h3 class=\"text-2xl font-bold mb-4 text-[#0F4761]\">Unser Selbstverständnis und unsere Ziele</h3>\n            <p class=\"mb-4\">Mit unseren Angeboten wollen wir unserer gesellschaftlichen Verantwortung in Ludwigshafen und in der Region gerecht werden. Denn nur wenn Kindern, Jugendlichen und Erwachsenen ausreichend Möglichkeiten geboten werden, ihre Stärken und Potenziale zu entwickeln und bestehende Defizite abzubauen, können sie aktiv am gesellschaftlichen Leben teilhaben und ihren Beitrag zu einem friedlichen Miteinander leisten.</p>\n            <p class=\"mb-4\">Im Bereich der Erwachsenenbildung bieten wir Angebote an, die gezielt die Interessen und Bedürfnisse von Frauen, Jugendlichen, Eltern sowie Bürgerinnen und Bürgern mit und ohne Migrationshintergrund berücksichtigen. Dabei ist uns wichtig, dass der Zugang zu Bildungsangeboten allen Bevölkerungsgruppen, insbesondere auch sozial benachteiligten Teilnehmerinnen und Teilnehmern, ermöglicht wird.</p>\n            <p class=\"mb-4\">Der Lernzirkel Ludwigshafen e.V. steht Personen und Institutionen in Fragen der Bildung und Weiterbildung beratend zur Verfügung.</p>\n            <p class=\"mb-10\">Ausgangspunkt unserer Angebote sind aktuelle gesellschaftliche Entwicklungen. Dementsprechend reagieren wir auf politische, soziale, kulturelle sowie bildungs- und arbeitsmarktpolitische Veränderungen. Wir entwickeln und verbessern unser Angebot kontinuierlich weiter und orientieren uns dabei an den Bedarfen und der Nachfrage vor Ort.</p>\n\n            <h3 class=\"text-2xl font-bold mb-4 text-[#0F4761]\">Wirtschaftlichkeit und Kundenorientierung</h3>\n            <p class=\"mb-4\">Wirtschaftlichkeit bedeutet für uns, die zur Verfügung stehenden finanziellen Mittel möglichst effektiv und effizient einzusetzen und gleichzeitig neue Aufgabenfelder zu erschließen, die für die Gesellschaft von Bedeutung sind.</p>\n            <p class=\"mb-4\">Wirtschaftlichkeit bedeutet für uns jedoch nicht, ausschließlich Angebote durchzuführen, die einen wirtschaftlichen Erfolg versprechen. Bildungs-, sozial- oder gesellschaftspolitisch wichtige Angebote können ebenfalls umgesetzt werden, auch wenn sie aus rein betriebswirtschaftlicher Sicht keine hohen Erträge erwarten lassen.</p>\n            <p class=\"mb-4\">Mit Kundenorientierung und Qualitätsbewusstsein arbeitet der Lernzirkel Ludwigshafen e.V. für Bildung und Weiterbildung in Ludwigshafen und der Metropolregion Rhein-Neckar und leistet damit einen Beitrag zur gesellschaftlichen Teilhabe und Lebensqualität der Bürgerinnen und Bürger.</p>\n            <p class=\"mb-10\">Insbesondere im Bereich der beruflichen Bildung und Weiterbildung orientiert der Lernzirkel Ludwigshafen e.V. seine Angebote an den aktuellen Anforderungen des Ausbildungs- und Arbeitsmarktes.</p>\n\n            <h3 class=\"text-2xl font-bold mb-4 text-[#0F4761]\">Qualitätssicherung und kontinuierliche Verbesserung</h3>\n            <p class=\"mb-4\">Wir arbeiten nach den Grundsätzen der Qualitätssicherung. Unser Qualitätsmanagementsystem erstreckt sich insbesondere auf Service, Beratung, Programmplanung, Angebotsentwicklung, Fortbildung sowie regelmäßige Evaluationen.</p>\n            <p class=\"mb-10\">Wir verstehen uns als lernende Organisation, die ihr eigenes Handeln regelmäßig durch Evaluationen und Qualitätsaudits reflektiert und ihre Angebote und Prozesse im Interesse der Teilnehmerinnen und Teilnehmer kontinuierlich weiterentwickelt.</p>\n\n            <h3 class=\"text-2xl font-bold mb-4 text-[#0F4761]\">Chancengleichheit und Vielfalt</h3>\n            <p class=\"mb-4\">Die Angebote des Vereins richten sich an alle Kinder, Jugendlichen und Erwachsenen, unabhängig von Geschlecht, nationaler, ethnischer, religiöser, kultureller oder sozialer Herkunft.</p>\n            <p class=\"mb-4\">Unsere Bildungsangebote stehen grundsätzlich allen geeigneten Teilnehmerinnen und Teilnehmern offen. Eine zielgruppenspezifische Ausrichtung einzelner Angebote ist möglich, wenn dies aufgrund der jeweiligen Konzeption oder Förderbedingungen vorgesehen ist.</p>\n            <p class=\"mb-4\">Bei der Planung und Durchführung unserer Angebote achten wir auf Chancengleichheit, Vielfalt und einen respektvollen Umgang miteinander.</p>\n            <p class=\"mb-10\">Bei der Planung von Kursen und Bildungsangeboten berücksichtigen wir nach Möglichkeit familienfreundliche Rahmenbedingungen und Kurszeiten für Teilnehmerinnen und Teilnehmer sowie für unsere Mitarbeiterinnen und Mitarbeiter.</p>\n\n            <h3 class=\"text-2xl font-bold mb-4 text-[#0F4761]\">Gesellschaftliche Verantwortung</h3>\n            <p class=\"mb-4\">Wir sehen unsere Aufgabe nicht nur darin, Menschen bei Bildungsfragen und alltäglichen Herausforderungen zu unterstützen. Darüber hinaus engagieren wir uns im sozialen und gesellschaftlichen Bereich und möchten Menschen dazu ermutigen, Verantwortung für sich selbst und ihre Mitmenschen zu übernehmen.</p>\n            <p class=\"mb-10\">Unser Ziel ist es, durch Bildung, Beratung, Unterstützung und gesellschaftliches Engagement die persönliche Entwicklung, Chancengleichheit und gesellschaftliche Teilhabe der Menschen in Ludwigshafen und der Metropolregion Rhein-Neckar nachhaltig zu fördern.</p>\n\n            <div class=\"mt-8 pt-8 border-t border-gray-200\">\n              <p class=\"italic text-gray-500\">Ludwigshafen am Rhein, 13.08.2026<br><strong class=\"not-italic text-gray-900\">Lernzirkel Ludwigshafen e.V.</strong></p>\n            </div>\n          "
+      },
+      "design": {
+        "padding": "py-16",
+        "containerWidth": "max-w-4xl",
+        "backgroundColor": "#ffffff"
+      },
+      "order": 3,
+      "createdAt": "2026-09-25T19:45:12.497Z",
+      "updatedAt": "2026-09-25T19:45:12.497Z"
+    }
+  ]
+}

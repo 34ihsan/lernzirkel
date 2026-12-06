@@ -1,0 +1,201 @@
+
+> lernzirkel_next@0.1.0 dev
+> next dev --webpack
+
+▲ Next.js 16.3.5 (webpack)
+- Local:         http://localhost:3000
+- Network:       http://172.19.192.1:3000
+- Environments: .env
+✓ Ready in 2.1s
+✓ Running next.config.ts took 72ms
+- Experiments (use with caution):
+  · optimizePackageImports
+
+○ Compiling / ...
+○ Compiling /admin/header-footer ...
+ GET / 200 in 63s (next.js: 58s, proxy.ts: 309ms, application-code: 4.8s)
+ GET /admin/header-footer 200 in 33.0s (next.js: 28.2s, proxy.ts: 1596ms, application-code: 3.2s)
+ GET / 200 in 6.1s (next.js: 581ms, proxy.ts: 1740ms, application-code: 3.7s)
+[browser] Uncaught SyntaxError: Invalid or unexpected token
+SyntaxError: Invalid or unexpected token
+[browser] Uncaught ChunkLoadError: Loading chunk app/(admin)/layout failed.
+(missing: http://172.19.192.1:3000/_next/static/chunks/app/(admin)/layout.js)
+    at AdminLayout (src\app\(admin)\layout.tsx:60:19)
+  58 |               <ul className="space-y-1 px-2">
+  59 |                 <li>
+> 60 |                   <Link href="/admin" className="flex items-center space-x-3 px-3 py-2 rounded-md hover:bg-gray-800 transition-colors text-sm font-medium">
+     |                   ^
+  61 |                     <LayoutDashboard size={18} />
+  62 |                     <span>Dashboard</span>
+  63 |                   </Link>
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ GET /admin/header-footer 200 in 1863ms (next.js: 33ms, proxy.ts: 246ms, application-code: 1584ms)
+ GET / 200 in 1932ms (next.js: 15ms, proxy.ts: 31ms, application-code: 1886ms)
+○ Compiling /ueber-uns/galerie ...
+ GET /ueber-uns/galerie 200 in 20.0s (next.js: 15.8s, proxy.ts: 50ms, application-code: 4.1s)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+○ Compiling /ueber-uns/leitbild ...
+ GET /ueber-uns/leitbild 200 in 13.4s (next.js: 10.1s, proxy.ts: 26ms, application-code: 3.3s)
+ GET /spenden 200 in 4.6s (next.js: 2.5s, proxy.ts: 15ms, application-code: 2.0s)
+ GET /karriere 200 in 4.6s (next.js: 3.0s, proxy.ts: 12ms, application-code: 1607ms)
+ POST /admin/header-footer 200 in 725ms (next.js: 50ms, proxy.ts: 48ms, application-code: 626ms)
+  └─ ƒ updateHeaderFooterSettings({"ctaButton":{"align":"far-right","borderRadius":"pill","customBgColor":"#206D9D","...":"12 items not stringified"},"design":{"autoScaleMenu":true,"fullWidth":true,"isSticky":true,"...":"12 items not stringified"},"logo":{"align":"left","height":90,"imageUrl":"/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg","...":"7 items not stringified"},"...":"2 items not stringified"}, {"about":{"address":"Ludwigsplatz 9a 67059 Ludwigshafen","email":"","logoAlign":"left","...":"15 items not stringified"},"badges":{"items":"[Array]","partners":"[Array]","showTitle":true,"...":"1 item not stringified"},"copyright":"© {year} Lernzirkel Ludwigshafen e.V. Alle Rechte vorbehalten.","...":"5 items not stringified"}) in 268ms ..//src/actions/admin.ts
+ GET / 200 in 2.9s (next.js: 1267ms, proxy.ts: 482ms, application-code: 1154ms)
+○ Compiling /[...slug] ...
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /admin/header-footer 200 in 4.4s (next.js: 100ms, proxy.ts: 1064ms, application-code: 3.2s)
+ GET /_next/static/chunks/%5Broot-of-the-server%5D__19l7g6k._.css 200 in 47s
+○ Compiling /spenden ...
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /spenden 200 in 24.6s (next.js: 14.9s, proxy.ts: 38ms, application-code: 9.6s)
+ GET / 200 in 13.0s (next.js: 340ms, proxy.ts: 4.5s, application-code: 8.2s)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET / 200 in 1600ms (next.js: 198ms, proxy.ts: 66ms, application-code: 1336ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET / 200 in 750ms (next.js: 14ms, proxy.ts: 39ms, application-code: 697ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET / 200 in 13.1s (next.js: 2.4s, proxy.ts: 274ms, application-code: 10.4s)
+ GET /spenden 200 in 9.8s (next.js: 140ms, proxy.ts: 138ms, application-code: 9.6s)
+ GET / 200 in 7.9s (next.js: 96ms, proxy.ts: 176ms, application-code: 7.6s)
+ GET /spenden 200 in 7.8s (next.js: 482ms, proxy.ts: 144ms, application-code: 7.2s)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ GET / 200 in 11.7s (next.js: 80ms, proxy.ts: 722ms, application-code: 10.9s)
+ GET /spenden 200 in 5.8s (next.js: 88ms, proxy.ts: 2.0s, application-code: 3.7s)
+ GET / 200 in 16.9s (next.js: 1211ms, proxy.ts: 57ms, application-code: 15.7s)
+ GET /spenden 200 in 16.9s (next.js: 1547ms, proxy.ts: 57ms, application-code: 15.3s)
+ GET / 200 in 13.2s (next.js: 104ms, proxy.ts: 333ms, application-code: 12.7s)
+⨯ SyntaxError: Unexpected end of JSON input
+    at JSON.parse (<anonymous>) {
+  page: '/'
+}
+○ Compiling /_error ...
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET / 500 in 4.0min (next.js: 4.0min, proxy.ts: 1003ms, application-code: 1127ms)
+○ Compiling /admin/content/[model] ...
+ GET / 200 in 15.5s (next.js: 1508ms, proxy.ts: 1782ms, application-code: 12.3s)
+ GET / 200 in 15.6s (next.js: 2.1s, proxy.ts: 1783ms, application-code: 11.7s)
+ GET /admin/header-footer 200 in 12.1s (next.js: 386ms, proxy.ts: 2.0s, application-code: 9.7s)
+ GET /spenden 200 in 15.7s (next.js: 2.1s, proxy.ts: 1782ms, application-code: 11.8s)
+ GET / 200 in 15.8s (next.js: 1320ms, proxy.ts: 1781ms, application-code: 12.7s)
+ GET /spenden 200 in 12.4s (next.js: 201ms, proxy.ts: 1987ms, application-code: 10.2s)
+[browser] Can't perform a React state update on a component that hasn't mounted yet. This indicates that you have a side-effect in your render function that asynchronously tries to update the component. Move this work to useEffect instead. 
+⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+○ Compiling /admin/pages ...
+ GET / 200 in 13.5s (next.js: 191ms, proxy.ts: 4.3s, application-code: 9.0s)
+ GET /admin/header-footer 200 in 42s (next.js: 34.7s, proxy.ts: 1777ms, application-code: 5.4s)
+ GET /admin/content/TeamMember 200 in 12.9s (next.js: 2.2s, proxy.ts: 4.1s, application-code: 6.6s)
+ GET / 200 in 14.0s (next.js: 2.0s, proxy.ts: 3.3s, application-code: 8.7s)
+ GET /admin/pages 200 in 53s (next.js: 36.1s, proxy.ts: 4.4s, application-code: 12.3s)
+○ Compiling /ueber-uns/galerie ...
+ GET /ueber-uns/galerie 200 in 23.3s (next.js: 18.2s, proxy.ts: 602ms, application-code: 4.4s)
+○ Compiling /admin/content/TeamMember/new ...
+ GET /admin/content/TeamMember/new 200 in 16.8s (next.js: 12.7s, proxy.ts: 3.0s, application-code: 1089ms)
+ GET /spenden 200 in 3.2s (next.js: 353ms, proxy.ts: 766ms, application-code: 2.1s)
+ GET / 200 in 3.6s (next.js: 430ms, proxy.ts: 767ms, application-code: 2.4s)
+ GET /admin/pages 200 in 13.9s (next.js: 581ms, proxy.ts: 1222ms, application-code: 12.1s)
+ GET /admin/content/TeamMember/new 200 in 382ms (next.js: 43ms, proxy.ts: 70ms, application-code: 269ms)
+ GET /admin/content/TeamMember/new 200 in 527ms (next.js: 22ms, proxy.ts: 19ms, application-code: 487ms)
+ GET /admin/content/TeamMember/new 200 in 3.6s (next.js: 2.2s, proxy.ts: 485ms, application-code: 893ms)
+ GET /admin/content/TeamMember/new 200 in 884ms (next.js: 385ms, proxy.ts: 46ms, application-code: 452ms)
+ GET /admin/content/TeamMember/new 200 in 2.2s (next.js: 263ms, proxy.ts: 80ms, application-code: 1848ms)
+ GET /admin/content/TeamMember/new 200 in 1576ms (next.js: 91ms, proxy.ts: 204ms, application-code: 1281ms)
+ GET /admin/content/TeamMember/new 200 in 1298ms (next.js: 33ms, proxy.ts: 38ms, application-code: 1227ms)
+ GET /admin/content/TeamMember/new 200 in 228ms (next.js: 18ms, proxy.ts: 28ms, application-code: 182ms)
+ GET /admin/content/TeamMember/new 200 in 8.3s (next.js: 4.6s, proxy.ts: 1253ms, application-code: 2.4s)
+⚠ Server is approaching the used memory threshold, restarting...
+▲ Next.js 16.3.5 (webpack)
+- Local:         http://localhost:3000
+- Network:       http://172.19.192.1:3000
+- Environments: .env
+✓ Ready in 4.8s
+✓ Running next.config.ts took 534ms
+- Experiments (use with caution):
+  · optimizePackageImports
+
+○ Compiling /admin/content/TeamMember/new ...
+ GET /admin/content/TeamMember/new 200 in 19.5s (next.js: 18.2s, proxy.ts: 467ms, application-code: 809ms)
+ GET /admin/content/TeamMember/new 200 in 770ms (next.js: 210ms, proxy.ts: 35ms, application-code: 525ms)
+ GET /admin/content/TeamMember/new 200 in 82ms (next.js: 11ms, proxy.ts: 10ms, application-code: 61ms)
+ GET /admin/content/TeamMember/new 200 in 359ms (next.js: 87ms, proxy.ts: 12ms, application-code: 260ms)
+ GET /admin/content/TeamMember/new 200 in 127ms (next.js: 15ms, proxy.ts: 20ms, application-code: 91ms)
+ GET /admin/content/TeamMember/new 200 in 470ms (next.js: 219ms, proxy.ts: 31ms, application-code: 220ms)
+ GET /admin/content/TeamMember/new 200 in 324ms (next.js: 153ms, proxy.ts: 29ms, application-code: 142ms)
+ GET /admin/content/TeamMember/new 200 in 559ms (next.js: 12ms, proxy.ts: 15ms, application-code: 532ms)
+ GET /admin/content/TeamMember/new 200 in 159ms (next.js: 9ms, proxy.ts: 15ms, application-code: 136ms)
+ GET /admin/content/TeamMember/new 200 in 117ms (next.js: 12ms, proxy.ts: 16ms, application-code: 89ms)
+○ Compiling / ...
+ GET / 200 in 31.4s (next.js: 21.8s, proxy.ts: 15ms, application-code: 9.6s)
+ GET /admin/content/TeamMember/new 200 in 1090ms (next.js: 93ms, proxy.ts: 165ms, application-code: 832ms)
+○ Compiling /[...slug] ...
+ GET /admin/content/TeamMember/new 200 in 1841ms (next.js: 46ms, proxy.ts: 64ms, application-code: 1732ms)
+ GET /admin/survey 200 in 13.4s (proxy.ts: 10ms)
+ GET /admin/content/TeamMember/new 200 in 816ms (next.js: 32ms, proxy.ts: 55ms, application-code: 729ms)
+○ Compiling /admin/surveys ...
+ GET /admin/surveys 200 in 9.3s (next.js: 8.0s, proxy.ts: 246ms, application-code: 993ms)
+○ Compiling /admin/surveys/course/[courseId] ...
+ GET /admin/surveys/course/b2af9ff2-7e0d-494f-bc83-4ee24f1f8666 200 in 28.5s (next.js: 25.8s, proxy.ts: 56ms, application-code: 2.7s)
+ GET /admin/surveys/course/b2af9ff2-7e0d-494f-bc83-4ee24f1f8666 200 in 5.7s (next.js: 3.0s, proxy.ts: 21ms, application-code: 2.7s)
+ GET /admin/surveys/course/9e3bd3eb-99a6-4bbc-b5a0-dc58038c9661 200 in 8.7s (next.js: 4.5s, proxy.ts: 1563ms, application-code: 2.7s)
+ GET /admin/surveys/course/b2af9ff2-7e0d-494f-bc83-4ee24f1f8666 200 in 3.9s (next.js: 1180ms, proxy.ts: 20ms, application-code: 2.7s)
+ GET /admin/surveys/course/bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd 200 in 8.8s (next.js: 4.5s, proxy.ts: 1567ms, application-code: 2.7s)
+ GET /admin/surveys/course/9e3bd3eb-99a6-4bbc-b5a0-dc58038c9661 200 in 1337ms (next.js: 52ms, proxy.ts: 24ms, application-code: 1261ms)
+ GET /admin/surveys/course/9e3bd3eb-99a6-4bbc-b5a0-dc58038c9661 200 in 1071ms (next.js: 67ms, proxy.ts: 40ms, application-code: 964ms)
+ GET /admin/surveys/course/b2af9ff2-7e0d-494f-bc83-4ee24f1f8666 200 in 3.4s (next.js: 1613ms, proxy.ts: 90ms, application-code: 1678ms)
+ GET /admin/surveys/course/9e3bd3eb-99a6-4bbc-b5a0-dc58038c9661 200 in 3.4s (next.js: 1755ms, proxy.ts: 92ms, application-code: 1542ms)
+ GET /admin/surveys/course/bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd 200 in 3.6s (next.js: 1044ms, proxy.ts: 92ms, application-code: 2.5s)
+ GET /admin/surveys/course/bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd 200 in 2.6s (next.js: 287ms, proxy.ts: 19ms, application-code: 2.3s)
+ GET /admin/surveys/course/9e3bd3eb-99a6-4bbc-b5a0-dc58038c9661 200 in 2.6s (next.js: 583ms, proxy.ts: 20ms, application-code: 2.0s)
+ GET /admin/surveys/course/b2af9ff2-7e0d-494f-bc83-4ee24f1f8666 200 in 2.6s (next.js: 672ms, proxy.ts: 23ms, application-code: 1954ms)
+ GET /admin/surveys/course/b2af9ff2-7e0d-494f-bc83-4ee24f1f8666 200 in 16.5s (next.js: 2.9s, proxy.ts: 215ms, application-code: 13.4s)
+ GET /admin/surveys/course/9e3bd3eb-99a6-4bbc-b5a0-dc58038c9661 200 in 16.7s (next.js: 3.3s, proxy.ts: 103ms, application-code: 13.3s)
+ GET /admin/surveys/course/bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd 200 in 16.9s (next.js: 1677ms, proxy.ts: 212ms, application-code: 15.1s)
+ GET /admin/surveys/course/9e3bd3eb-99a6-4bbc-b5a0-dc58038c9661 200 in 3.0s (next.js: 1233ms, proxy.ts: 34ms, application-code: 1724ms)
+ GET /admin/surveys/course/b2af9ff2-7e0d-494f-bc83-4ee24f1f8666 200 in 3.0s (next.js: 1843ms, proxy.ts: 35ms, application-code: 1079ms)
+ GET /admin/surveys/course/bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd 200 in 3.2s (next.js: 671ms, proxy.ts: 31ms, application-code: 2.4s)
+ GET /admin/surveys/course/b2af9ff2-7e0d-494f-bc83-4ee24f1f8666 200 in 2.9s (next.js: 267ms, proxy.ts: 38ms, application-code: 2.6s)
+ GET /admin/surveys/course/bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd 200 in 3.2s (next.js: 116ms, proxy.ts: 35ms, application-code: 3.1s)
+ GET /admin/surveys/course/9e3bd3eb-99a6-4bbc-b5a0-dc58038c9661 200 in 3.2s (next.js: 410ms, proxy.ts: 42ms, application-code: 2.8s)
+○ Compiling / ...
+ GET / 200 in 46s (next.js: 42s, proxy.ts: 83ms, application-code: 4.3s)
+ GET /admin/surveys/course/b2af9ff2-7e0d-494f-bc83-4ee24f1f8666 200 in 46s (next.js: 42s, proxy.ts: 109ms, application-code: 4.3s)
+ GET /admin/surveys/course/9e3bd3eb-99a6-4bbc-b5a0-dc58038c9661 200 in 46s (next.js: 42s, proxy.ts: 212ms, application-code: 4.2s)
+ GET /admin/surveys/course/bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd 200 in 46s (next.js: 42s, proxy.ts: 382ms, application-code: 4.2s)
+ GET /admin/surveys/course/b2af9ff2-7e0d-494f-bc83-4ee24f1f8666 200 in 3.9s (next.js: 368ms, proxy.ts: 298ms, application-code: 3.2s)
+ POST /admin/surveys/course/bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd 200 in 7.0s (next.js: 181ms, proxy.ts: 2.5s, application-code: 4.3s)
+  └─ ƒ addCourseParticipants("bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd", [{"email":"ayse@example.com","name":"Ayşe Yılmaz","phone":"0170 1234567"}], {"sendNow":false}) in 3041ms ..//src/actions/survey-admin.ts
+ GET /admin/surveys/course/9e3bd3eb-99a6-4bbc-b5a0-dc58038c9661 200 in 1298ms (next.js: 163ms, proxy.ts: 312ms, application-code: 823ms)
+ GET /admin/surveys/course/bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd 200 in 1089ms (next.js: 146ms, proxy.ts: 50ms, application-code: 893ms)
+ GET /admin/surveys/course/bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd 200 in 699ms (next.js: 61ms, proxy.ts: 173ms, application-code: 466ms)
+○ Compiling /umfrage/kurs/[courseId] ...
+ GET /umfrage/kurs/bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd?preview=1 200 in 31.6s (next.js: 29.2s, proxy.ts: 27ms, application-code: 2.4s)
+ GET /admin/surveys/course/bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd 200 in 2.4s (next.js: 177ms, proxy.ts: 50ms, application-code: 2.2s)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /admin/surveys 200 in 478ms (next.js: 31ms, proxy.ts: 24ms, application-code: 423ms)
+○ Compiling /admin/surveys/questions ...
+ GET /admin/surveys/questions 200 in 14.5s (next.js: 13.4s, proxy.ts: 10ms, application-code: 1167ms)
+ GET /admin/surveys/questions 200 in 833ms (next.js: 31ms, proxy.ts: 81ms, application-code: 722ms)
+ GET /admin/surveys/questions 200 in 566ms (next.js: 90ms, proxy.ts: 86ms, application-code: 390ms)
+ GET /admin/surveys/questions 200 in 587ms (next.js: 209ms, proxy.ts: 91ms, application-code: 287ms)
+ GET /admin/surveys/questions 200 in 2.6s (next.js: 952ms, proxy.ts: 147ms, application-code: 1533ms)
+ GET /umfrage/kurs/bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd?preview=1 200 in 2.1s (next.js: 311ms, proxy.ts: 266ms, application-code: 1550ms)
+ GET /admin/surveys/questions 200 in 997ms (next.js: 85ms, proxy.ts: 87ms, application-code: 825ms)
+ GET /umfrage/kurs/bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd?preview=1 200 in 583ms (next.js: 51ms, proxy.ts: 23ms, application-code: 509ms)
+ GET /admin/surveys/questions 200 in 5.5s (next.js: 133ms, proxy.ts: 196ms, application-code: 5.2s)
+ GET /umfrage/kurs/bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd?preview=1 200 in 6.0s (next.js: 1536ms, proxy.ts: 182ms, application-code: 4.3s)
+ GET /admin/surveys/questions 200 in 670ms (next.js: 34ms, proxy.ts: 23ms, application-code: 613ms)
+ GET /umfrage/kurs/bc375ec9-4c3c-49b6-8a7b-89a9b729d7cd?preview=1 200 in 701ms (next.js: 221ms, proxy.ts: 19ms, application-code: 462ms)
+ GET /admin/surveys/questions 200 in 1043ms (next.js: 35ms, proxy.ts: 84ms, application-code: 925ms)
+ GET /admin/surveys/questions 200 in 373ms (next.js: 28ms, proxy.ts: 48ms, application-code: 296ms)
+ GET /admin/surveys/questions 200 in 1161ms (next.js: 87ms, proxy.ts: 112ms, application-code: 962ms)
+ GET /admin/surveys/questions 200 in 2.6s (next.js: 224ms, proxy.ts: 232ms, application-code: 2.2s)
+ GET /admin/surveys/questions 200 in 6.3s (next.js: 201ms, proxy.ts: 173ms, application-code: 5.9s)
+ GET /admin/surveys/questions 200 in 1594ms (next.js: 88ms, proxy.ts: 225ms, application-code: 1280ms)
+ GET /admin/surveys/questions 200 in 1527ms (next.js: 117ms, proxy.ts: 149ms, application-code: 1261ms)

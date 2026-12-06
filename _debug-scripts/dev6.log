@@ -1,0 +1,180 @@
+
+> lernzirkel_next@0.1.0 dev
+> next dev
+
+▲ Next.js 16.3.5 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://172.19.192.1:3000
+- Environments: .env
+✓ Ready in 1597ms
+✓ Running next.config.ts took 79ms
+- Experiments (use with caution):
+  · optimizePackageImports
+
+○ Compiling / ...
+ GET / 200 in 19.0s (next.js: 8.7s, proxy.ts: 1643ms, application-code: 8.6s)
+ GET /admin 200 in 19.0s (next.js: 8.3s, proxy.ts: 1799ms, application-code: 8.9s)
+✓ Finished filesystem cache database compaction in 12.2s
+ GET / 200 in 799ms (next.js: 146ms, proxy.ts: 78ms, application-code: 575ms)
+ GET /ueber-uns/galerie 200 in 1165ms (next.js: 203ms, proxy.ts: 13ms, application-code: 949ms)
+ GET /admin/depo 200 in 1922ms (next.js: 1598ms, proxy.ts: 10ms, application-code: 314ms)
+✓ Finished filesystem cache database compaction in 11.6s
+ GET /admin 200 in 521ms (next.js: 111ms, proxy.ts: 29ms, application-code: 381ms)
+✓ Compiled in 2.8s
+ GET /admin 200 in 922ms (next.js: 182ms, proxy.ts: 24ms, application-code: 716ms)
+ GET /admin 200 in 572ms (next.js: 23ms, proxy.ts: 17ms, application-code: 532ms)
+ GET /spenden 200 in 1749ms (next.js: 521ms, proxy.ts: 23ms, application-code: 1206ms)
+ GET /admin/jobs 200 in 1769ms (next.js: 1497ms, proxy.ts: 44ms, application-code: 229ms)
+ GET /api/jobs 200 in 3.2s (next.js: 2.7s, proxy.ts: 27ms, application-code: 534ms)
+ GET /api/jobs 200 in 133ms (next.js: 48ms, proxy.ts: 23ms, application-code: 61ms)
+ GET /spenden 200 in 781ms (next.js: 110ms, proxy.ts: 70ms, application-code: 601ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914408397-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET / 200 in 532ms (next.js: 61ms, proxy.ts: 6ms, application-code: 465ms)
+ GET /ueber-uns/galerie 200 in 449ms (next.js: 47ms, proxy.ts: 6ms, application-code: 397ms)
+ GET /spenden 200 in 364ms (next.js: 9ms, proxy.ts: 8ms, application-code: 347ms)
+ GET /kurse 200 in 900ms (next.js: 115ms, proxy.ts: 12ms, application-code: 773ms)
+ GET /projekte 200 in 986ms (next.js: 184ms, proxy.ts: 8ms, application-code: 795ms)
+ GET /beratung 200 in 632ms (next.js: 148ms, proxy.ts: 11ms, application-code: 472ms)
+ GET /beratung/mfd 200 in 517ms (next.js: 105ms, proxy.ts: 5ms, application-code: 406ms)
+ GET /admin/jobs 200 in 599ms (next.js: 202ms, proxy.ts: 35ms, application-code: 361ms)
+ GET /spenden 200 in 1061ms (next.js: 86ms, proxy.ts: 28ms, application-code: 947ms)
+ GET /admin/jobs 200 in 933ms (next.js: 324ms, proxy.ts: 30ms, application-code: 580ms)
+ GET /spenden 200 in 969ms (next.js: 83ms, proxy.ts: 21ms, application-code: 865ms)
+ GET /admin/jobs 200 in 400ms (next.js: 36ms, proxy.ts: 29ms, application-code: 335ms)
+ GET /spenden 200 in 579ms (next.js: 105ms, proxy.ts: 24ms, application-code: 450ms)
+ GET /admin/login 200 in 2.7s (next.js: 1906ms, proxy.ts: 10ms, application-code: 764ms)
+✓ Compiled in 4.8s
+ GET /admin/jobs 200 in 535ms (next.js: 90ms, proxy.ts: 141ms, application-code: 304ms)
+ GET /spenden 200 in 454ms (next.js: 22ms, proxy.ts: 44ms, application-code: 387ms)
+ GET /admin/jobs 200 in 356ms (next.js: 41ms, proxy.ts: 33ms, application-code: 283ms)
+ GET /spenden 200 in 353ms (next.js: 94ms, proxy.ts: 21ms, application-code: 238ms)
+ GET /admin/jobs 200 in 343ms (next.js: 27ms, proxy.ts: 14ms, application-code: 302ms)
+ GET /spenden 200 in 344ms (next.js: 62ms, proxy.ts: 8ms, application-code: 275ms)
+ GET /karriere 200 in 5.0s (next.js: 3.1s, proxy.ts: 17ms, application-code: 1890ms)
+ GET /admin/jobs 200 in 1588ms (next.js: 267ms, proxy.ts: 33ms, application-code: 1288ms)
+ GET /api/jobs 200 in 247ms (next.js: 35ms, proxy.ts: 31ms, application-code: 181ms)
+ GET /api/jobs 200 in 96ms (next.js: 18ms, proxy.ts: 35ms, application-code: 42ms)
+ GET /admin/jobs 200 in 322ms (next.js: 36ms, proxy.ts: 54ms, application-code: 231ms)
+ GET /api/jobs 200 in 121ms (next.js: 17ms, proxy.ts: 12ms, application-code: 93ms)
+ GET /api/jobs 200 in 41ms (next.js: 9ms, proxy.ts: 13ms, application-code: 19ms)
+○ Compiling /kontakt ...
+ GET /kontakt 200 in 5.5s (next.js: 4.0s, proxy.ts: 23ms, application-code: 1463ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914408397-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+✓ Finished filesystem cache database compaction in 10.6s
+ GET /kontakt 200 in 1921ms (next.js: 278ms, proxy.ts: 33ms, application-code: 1611ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914408397-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+✓ Compiled in 4.8s
+ GET /admin/jobs 200 in 718ms (next.js: 100ms, proxy.ts: 102ms, application-code: 517ms)
+ GET /kontakt 200 in 619ms (next.js: 79ms, proxy.ts: 70ms, application-code: 470ms)
+ GET /admin/jobs 200 in 178ms (next.js: 76ms, proxy.ts: 12ms, application-code: 91ms)
+ GET /kontakt 200 in 287ms (next.js: 23ms, proxy.ts: 9ms, application-code: 255ms)
+✓ Compiled in 1593ms
+ GET /admin/jobs 200 in 270ms (next.js: 66ms, proxy.ts: 15ms, application-code: 188ms)
+ GET /kontakt 200 in 306ms (next.js: 29ms, proxy.ts: 11ms, application-code: 266ms)
+ GET / 200 in 951ms (next.js: 148ms, proxy.ts: 46ms, application-code: 758ms)
+ GET /ueber-uns/leitbild 200 in 709ms (next.js: 214ms, proxy.ts: 7ms, application-code: 488ms)
+✓ Compiled in 3.8s
+ GET /admin/jobs 200 in 792ms (next.js: 321ms, proxy.ts: 55ms, application-code: 415ms)
+ GET /kontakt 200 in 1219ms (next.js: 108ms, proxy.ts: 57ms, application-code: 1054ms)
+ GET /admin/jobs 200 in 188ms (next.js: 77ms, proxy.ts: 13ms, application-code: 98ms)
+ GET /kontakt 200 in 314ms (next.js: 15ms, proxy.ts: 22ms, application-code: 277ms)
+ GET /ueber-uns/leitbild 200 in 2.1s (next.js: 528ms, proxy.ts: 20ms, application-code: 1572ms)
+ GET / 200 in 753ms (next.js: 48ms, proxy.ts: 12ms, application-code: 694ms)
+ GET /admin/jobs 200 in 344ms (next.js: 34ms, proxy.ts: 33ms, application-code: 276ms)
+ GET /kontakt 200 in 816ms (next.js: 82ms, proxy.ts: 22ms, application-code: 711ms)
+✓ Finished filesystem cache database compaction in 15.4s
+ GET / 200 in 2.1s (next.js: 940ms, proxy.ts: 23ms, application-code: 1126ms)
+ GET /kontakt 200 in 635ms (next.js: 74ms, proxy.ts: 20ms, application-code: 542ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+○ Compiling /admin/pages ...
+ GET /admin/pages 200 in 4.2s (next.js: 3.5s, proxy.ts: 9ms, application-code: 702ms)
+○ Compiling /admin/header-footer ...
+ GET /admin/header-footer 200 in 5.4s (next.js: 5.0s, proxy.ts: 27ms, application-code: 416ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ POST /admin/header-footer 200 in 437ms (next.js: 108ms, proxy.ts: 22ms, application-code: 307ms)
+  └─ ƒ updateHeaderFooterSettings({"ctaButton":{"align":"far-right","borderRadius":"pill","customBgColor":"#206D9D","...":"12 items not stringified"},"design":{"autoScaleMenu":true,"fullWidth":true,"isSticky":true,"...":"12 items not stringified"},"logo":{"align":"left","height":90,"imageUrl":"/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg","...":"7 items not stringified"},"...":"2 items not stringified"}, {"about":{"address":"Ludwigsplatz 9a 67059 Ludwigshafen","email":"","logoAlign":"left","...":"15 items not stringified"},"badges":{"items":"[Array]","partners":"[Array]","showTitle":true,"...":"1 item not stringified"},"copyright":"© {year} Lernzirkel Ludwigshafen e.V. Alle Rechte vorbehalten.","...":"5 items not stringified"}) in 177ms src/actions/admin.ts
+ GET /kontakt 200 in 755ms (next.js: 76ms, proxy.ts: 11ms, application-code: 668ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ POST /admin/header-footer 200 in 402ms (next.js: 28ms, proxy.ts: 39ms, application-code: 335ms)
+  └─ ƒ updateHeaderFooterSettings({"ctaButton":{"align":"far-right","borderRadius":"pill","customBgColor":"#206D9D","...":"12 items not stringified"},"design":{"autoScaleMenu":true,"fullWidth":true,"isSticky":true,"...":"12 items not stringified"},"logo":{"align":"left","height":90,"imageUrl":"/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg","...":"7 items not stringified"},"...":"2 items not stringified"}, {"about":{"address":"Ludwigsplatz 9a 67059 Ludwigshafen","email":"","logoAlign":"left","...":"15 items not stringified"},"badges":{"items":"[Array]","partners":"[Array]","showTitle":true,"...":"1 item not stringified"},"copyright":"© {year} Lernzirkel Ludwigshafen e.V. Alle Rechte vorbehalten.","...":"5 items not stringified"}) in 198ms src/actions/admin.ts
+ GET /kontakt 200 in 741ms (next.js: 29ms, proxy.ts: 24ms, application-code: 688ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+✓ Compiled in 2.3s
+ GET /admin/header-footer 200 in 632ms (next.js: 101ms, proxy.ts: 66ms, application-code: 465ms)
+ GET /kontakt 200 in 1662ms (next.js: 137ms, proxy.ts: 163ms, application-code: 1362ms)
+ GET /kontakt 200 in 1480ms (next.js: 39ms, proxy.ts: 15ms, application-code: 1426ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+✓ Compiled in 5.7s
+ GET /admin/header-footer 200 in 507ms (next.js: 41ms, proxy.ts: 51ms, application-code: 416ms)
+ GET /kontakt 200 in 1314ms (next.js: 112ms, proxy.ts: 146ms, application-code: 1056ms)
+ GET / 200 in 705ms (next.js: 93ms, proxy.ts: 14ms, application-code: 598ms)
+ GET / 200 in 393ms (next.js: 15ms, proxy.ts: 9ms, application-code: 370ms)
+ GET /kontakt 200 in 790ms (next.js: 61ms, proxy.ts: 18ms, application-code: 711ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /kontakt 200 in 537ms (next.js: 19ms, proxy.ts: 13ms, application-code: 505ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ POST /admin/header-footer 200 in 268ms (next.js: 91ms, proxy.ts: 13ms, application-code: 163ms)
+  └─ ƒ updateHeaderFooterSettings({"ctaButton":{"align":"far-right","borderRadius":"pill","customBgColor":"#206D9D","...":"12 items not stringified"},"design":{"autoScaleMenu":true,"fullWidth":true,"isSticky":true,"...":"12 items not stringified"},"logo":{"align":"left","height":90,"imageUrl":"/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg","...":"7 items not stringified"},"...":"2 items not stringified"}, {"about":{"address":"Ludwigsplatz 9a 67059 Ludwigshafen","email":"","logoAlign":"left","...":"15 items not stringified"},"badges":{"items":"[Array]","partners":"[Array]","showTitle":true,"...":"1 item not stringified"},"copyright":"© {year} Lernzirkel Ludwigshafen e.V. Alle Rechte vorbehalten.","...":"5 items not stringified"}) in 76ms src/actions/admin.ts
+ GET /kontakt 200 in 1129ms (next.js: 29ms, proxy.ts: 26ms, application-code: 1074ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789913153541-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[browser] Image with src "/images/mitglied-paritaetische.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+ GET /admin/header-footer 200 in 1556ms (next.js: 452ms, proxy.ts: 91ms, application-code: 1013ms)
+ GET /kontakt 200 in 1726ms (next.js: 155ms, proxy.ts: 78ms, application-code: 1493ms)
+✓ Finished filesystem cache database compaction in 16.6s
+✓ Compiled in 69.4s
+ GET /admin/header-footer 200 in 2.3s (next.js: 127ms, proxy.ts: 1220ms, application-code: 925ms)
+ GET /kontakt 200 in 2.8s (next.js: 503ms, proxy.ts: 132ms, application-code: 2.1s)
+✓ Finished writing to filesystem cache in 24.6s
+ GET /kontakt 200 in 9.3s (next.js: 4.8s, proxy.ts: 112ms, application-code: 4.4s)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+✓ Finished filesystem cache database compaction in 31.1s
+ GET / 200 in 773ms (next.js: 194ms, proxy.ts: 8ms, application-code: 571ms)
+ GET / 200 in 458ms (next.js: 14ms, proxy.ts: 7ms, application-code: 437ms)
+ GET / 200 in 701ms (next.js: 15ms, proxy.ts: 12ms, application-code: 675ms)
+ GET / 200 in 482ms (next.js: 13ms, proxy.ts: 8ms, application-code: 461ms)
+ GET / 200 in 392ms (next.js: 12ms, proxy.ts: 8ms, application-code: 371ms)
+ GET / 200 in 441ms (next.js: 11ms, proxy.ts: 8ms, application-code: 422ms)
+ GET /kontakt 200 in 506ms (next.js: 15ms, proxy.ts: 9ms, application-code: 482ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /kontakt 200 in 536ms (next.js: 18ms, proxy.ts: 7ms, application-code: 510ms)
+ GET /kontakt 200 in 835ms (next.js: 43ms, proxy.ts: 17ms, application-code: 774ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /kontakt 200 in 484ms (next.js: 18ms, proxy.ts: 6ms, application-code: 460ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /kontakt 200 in 652ms (next.js: 19ms, proxy.ts: 15ms, application-code: 618ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/images/mitglied-paritaetische.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[?25h

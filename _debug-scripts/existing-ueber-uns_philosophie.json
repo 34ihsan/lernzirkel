@@ -1,0 +1,73 @@
+{
+  "id": "f3702cc3-5053-4b3e-a1fa-13489cc0593c",
+  "title": "ENTSTEHUNG UND INTENSION",
+  "slug": "ueber-uns/philosophie",
+  "description": "Aufgrund unzureichender Sprach- und Schulkenntnisse bieten wir Jugendlichen und ihren Familien Sprach- und Beratungsangebote",
+  "isPublished": true,
+  "publishAt": null,
+  "parentId": "fc01b5d2-a94d-47df-9478-6e805177f478",
+  "order": 1,
+  "createdAt": "2026-09-20T17:46:26.363Z",
+  "updatedAt": "2026-09-25T19:45:28.608Z",
+  "contentVersion": 0,
+  "draftData": null,
+  "draftSavedAt": null,
+  "lastEditedById": null,
+  "lastEditedByName": null,
+  "lastEditedAt": null,
+  "ogImage": null,
+  "noIndex": false,
+  "sections": [
+    {
+      "id": "de5852fe-91f0-4286-9e24-0ad053d0301e",
+      "pageId": "f3702cc3-5053-4b3e-a1fa-13489cc0593c",
+      "type": "HERO",
+      "content": {
+        "title": "Entstehung und Intension des Lernzirkel Ludwigshafen e.V.",
+        "eyebrow": "Willkommen",
+        "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/08/logo_LZ_internet.png",
+        "subtitle": "",
+        "buttonLink": "",
+        "buttonText": "",
+        "secondaryButtonLink": "",
+        "secondaryButtonText": ""
+      },
+      "design": {
+        "padding": "py-20",
+        "buttonBg": "#e63946",
+        "minHeight": "min-h-[480px]",
+        "textAlign": "text-center",
+        "textColor": "#ffffff",
+        "buttonColor": "#ffffff",
+        "containerWidth": "max-w-6xl",
+        "overlayOpacity": "bg-black/50",
+        "backgroundColor": "#0F4761"
+      },
+      "order": 0,
+      "createdAt": "2026-09-25T19:45:28.618Z",
+      "updatedAt": "2026-09-25T19:45:28.618Z"
+    },
+    {
+      "id": "e4d9b229-f5a2-4a9a-8375-cb915f998d23",
+      "pageId": "f3702cc3-5053-4b3e-a1fa-13489cc0593c",
+      "type": "TEXT",
+      "content": {
+        "text": "<p>Die Gründung von Lernzirkel geht auf eine Initiative Hochschulabsolventen und Eltern zurück, die mangelnde Sprach- und Schulkenntnisse als größtes Problem für die Fortbildung der Kinder und Jugendlichen erkannt haben und der jetzigen Generation durch Förderung eine positive Zukunftsperspektive bieten möchten.\n\n<h2><strong>Historie</strong></h2>\n-Lernzirkel wurde im Januar 2002 als gemeinnütziger, d.h. nicht gewinnorientierter Verein gegründet.\n\n-Die Kurse begannen am 14.09.2002\n\n-Eröffnung einer Filiale im Stadtteil Oggersheim zur Beginn des Schuljahres 2005-2006 (2015 geschlossen).</p>",
+        "title": "",
+        "eyebrow": "",
+        "leadText": ""
+      },
+      "design": {
+        "padding": "py-16",
+        "textAlign": "text-left",
+        "textColor": "text-gray-900",
+        "buttonColor": "#ffffff",
+        "containerWidth": "max-w-7xl",
+        "backgroundColor": "bg-white"
+      },
+      "order": 1,
+      "createdAt": "2026-09-25T19:45:28.618Z",
+      "updatedAt": "2026-09-25T19:45:28.618Z"
+    }
+  ]
+}

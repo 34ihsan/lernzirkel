@@ -1,0 +1,131 @@
+[
+  {
+    "id": "234f90c8-758f-4299-ad86-c11cb82dc081",
+    "title": "Abiturvorbereitung",
+    "slug": "kinder-jugendliche/abiturvorbereitung",
+    "description": "Abiturvorbereitung - Lernzirkel Ludwigshafen e.V. Eğitim, danışmanlık ve entegrasyon projelerimizle yanınızdayız. Detaylı bilgi için sayfamızı inceleyin.",
+    "isPublished": true,
+    "publishAt": null,
+    "parentId": "6514b0d2-a376-4570-b202-eab76ca203a0",
+    "order": 0,
+    "createdAt": "2026-09-21T20:50:30.004Z",
+    "updatedAt": "2026-09-27T21:07:27.851Z",
+    "contentVersion": 0,
+    "draftData": null,
+    "draftSavedAt": null,
+    "lastEditedById": null,
+    "lastEditedByName": null,
+    "lastEditedAt": null,
+    "ogImage": null,
+    "noIndex": false,
+    "sections": []
+  },
+  {
+    "id": "d4768567-7ed7-4373-abb6-81cf38a7071f",
+    "title": "Esfplusalpha",
+    "slug": "esfplusalpha",
+    "description": "Esfplusalpha - Lernzirkel Ludwigshafen e.V. Eğitim, danışmanlık ve entegrasyon projelerimizle yanınızdayız. Detaylı bilgi için sayfamızı inceleyin.",
+    "isPublished": true,
+    "publishAt": null,
+    "parentId": "21bd4406-1389-4c46-94e2-4e23590c6893",
+    "order": 0,
+    "createdAt": "2026-09-25T20:45:37.109Z",
+    "updatedAt": "2026-11-16T21:26:57.800Z",
+    "contentVersion": 0,
+    "draftData": null,
+    "draftSavedAt": null,
+    "lastEditedById": null,
+    "lastEditedByName": null,
+    "lastEditedAt": null,
+    "ogImage": null,
+    "noIndex": false,
+    "sections": [
+      {
+        "id": "3078b0fd-2bc1-4ddf-aecf-b54f3655243a",
+        "pageId": "d4768567-7ed7-4373-abb6-81cf38a7071f",
+        "type": "HERO",
+        "content": {
+          "title": "ESF+ Alpha- und Grundbildungskurse",
+          "eyebrow": "Kostenlos & Jederzeit möglich",
+          "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/09/pexels-ivan-samkov-8962373-scaled.jpg",
+          "subtitle": "Der Lernzirkel Ludwigshafen e.V. bietet im Jahr 2026 Alpha- und Grundbildungskurse für Anfänger und Fortgeschrittene an."
+        },
+        "design": {
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "overlayOpacity": "bg-primary/80 mix-blend-multiply",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0,
+        "createdAt": "2026-09-27T16:06:04.673Z",
+        "updatedAt": "2026-09-27T16:06:04.673Z",
+        "translations": []
+      },
+      {
+        "id": "59d125b0-ad18-4747-a604-0bc54b861b2a",
+        "pageId": "d4768567-7ed7-4373-abb6-81cf38a7071f",
+        "type": "TEXT",
+        "content": {
+          "text": "<p>Die Kurse sind <strong>kostenlos</strong> und ein Einstieg ist <strong>jederzeit</strong> möglich. Nutzen Sie diese Chance, um Ihre Grundkenntnisse zu verbessern oder neu zu erlernen.</p>",
+          "title": "Kostenlose Bildung für alle"
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1,
+        "createdAt": "2026-09-27T16:06:04.742Z",
+        "updatedAt": "2026-09-27T16:06:04.742Z",
+        "translations": []
+      },
+      {
+        "id": "beb64d1c-84c5-4951-aff8-293f07888e5b",
+        "pageId": "d4768567-7ed7-4373-abb6-81cf38a7071f",
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "award",
+              "title": "Für die Anmeldung",
+              "linkUrl": "/kontakt",
+              "linkText": "Zur Anmeldung",
+              "description": "ESF+ Alpha-Kurse kontaktieren"
+            },
+            {
+              "icon": "users",
+              "title": "Wir suchen Lehrkräfte!",
+              "linkUrl": "/kontakt",
+              "linkText": "Jetzt bewerben",
+              "description": "Bewerben Sie sich jetzt."
+            }
+          ],
+          "columns": 2
+        },
+        "design": {
+          "padding": "py-8",
+          "backgroundColor": "bg-white"
+        },
+        "order": 2,
+        "createdAt": "2026-09-27T16:06:04.748Z",
+        "updatedAt": "2026-09-27T16:06:04.748Z",
+        "translations": []
+      },
+      {
+        "id": "d7b9d707-07cc-41da-ab96-9d6752fd73c8",
+        "pageId": "d4768567-7ed7-4373-abb6-81cf38a7071f",
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"bg-gray-50 rounded-2xl p-6 md:p-8 mb-10 border border-gray-100 mt-8\">\n      <h3 class=\"font-bold text-gray-900 mb-4 flex items-center gap-2\">\n        <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-check-circle-2 text-green-500\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/></svg>\n        Staatliche Förderung\n      </h3>\n      <p class=\"text-sm md:text-base leading-relaxed mb-6\">\n        Die Alpha- und Grundbildungskurse des Europäischen Sozialfonds Plus (ESF+) werden kofinanziert durch das Ministerium für Arbeit, Soziales, Transformation und Digitalisierung Rheinland-Pfalz.\n      </p>\n      \n      <div class=\"flex flex-wrap items-center gap-8 md:gap-12 justify-center py-4 bg-white rounded-xl border border-gray-100 p-6\">\n        <a href=\"https://ec.europa.eu/european-social-fund-plus/de\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hover:opacity-80 transition-opacity\">\n          <img \n            src=\"https://andereslernen.de/wp-content/uploads/2023/01/DE_V_Kofinanziert_von_der_Europaeischen_Union_POS_klein.png\" \n            alt=\"Kofinanziert von der Europäischen Union\" \n            class=\"h-24 md:h-32 object-contain\"\n          />\n        </a>\n        <a href=\"https://masffj.rlp.de/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"hover:opacity-80 transition-opacity\">\n          <img \n            src=\"https://lernzirkel-online.de/wp-content/uploads/2022/02/RP_farbig_MASFFJ-300x188.jpg\" \n            alt=\"Ministerium für Arbeit, Soziales, Frauen, Familien und Jugend Rheinland-Pfalz\" \n            class=\"h-20 md:h-28 object-contain\"\n          />\n        </a>\n      </div>\n    </div>\n\n    <div class=\"mt-12 text-center pb-12\">\n      <h3 class=\"text-xl font-bold text-primary mb-6\">Informationsmaterial</h3>\n      <a \n        href=\"/uploads/Eindruckplakat-2026-final-1.pdf\" \n        target=\"_blank\" \n        rel=\"noopener noreferrer\"\n        class=\"inline-flex items-center gap-2 bg-gray-900 hover:bg-gray-800 text-white font-medium px-6 py-3 rounded-xl transition-colors shadow-sm\"\n      >\n        <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-download\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><polyline points=\"7 10 12 15 17 10\"/><line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\"/></svg>\n        <span>Eindruckplakat 2026 herunterladen (PDF)</span>\n      </a>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-4",
+          "backgroundColor": "bg-white"
+        },
+        "order": 3,
+        "createdAt": "2026-09-27T16:06:04.756Z",
+        "updatedAt": "2026-09-27T16:21:10.929Z",
+        "translations": []
+      }
+    ]
+  }
+]

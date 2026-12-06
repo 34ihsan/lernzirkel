@@ -1,0 +1,860 @@
+
+> lernzirkel_next@0.1.0 dev
+> next dev
+
+▲ Next.js 16.3.5 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://172.19.192.1:3000
+- Environments: .env
+✓ Ready in 1382ms
+✓ Running next.config.ts took 69ms
+
+○ Compiling / ...
+ GET / 200 in 12.3s (next.js: 6.6s, proxy.ts: 1159ms, application-code: 4.6s)
+ GET / 200 in 2.6s (next.js: 74ms, proxy.ts: 57ms, application-code: 2.5s)
+✓ Finished writing to filesystem cache in 10.7s
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+✓ Finished filesystem cache database compaction in 21.6s
+ GET / 200 in 2.3s (next.js: 252ms, proxy.ts: 215ms, application-code: 1855ms)
+ GET / 200 in 3.1s (next.js: 37ms, proxy.ts: 47ms, application-code: 3.0s)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET / 200 in 568ms (next.js: 22ms, proxy.ts: 11ms, application-code: 534ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914408397-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET / 200 in 796ms (next.js: 70ms, proxy.ts: 131ms, application-code: 594ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914408397-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+✓ Compiled in 7.9s
+ GET / 200 in 5.1s (next.js: 1333ms, proxy.ts: 180ms, application-code: 3.6s)
+ GET / 200 in 3.4s (next.js: 275ms, proxy.ts: 34ms, application-code: 3.1s)
+ GET / 200 in 4.5s (next.js: 269ms, proxy.ts: 174ms, application-code: 4.1s)
+ GET / 200 in 6.0s (next.js: 239ms, proxy.ts: 103ms, application-code: 5.7s)
+✓ Compiled in 12.1s
+ GET / 200 in 12.0s (next.js: 1600ms, proxy.ts: 646ms, application-code: 9.8s)
+ GET / 200 in 7.2s (next.js: 2.9s, proxy.ts: 77ms, application-code: 4.2s)
+ GET / 200 in 4.0s (next.js: 387ms, proxy.ts: 60ms, application-code: 3.6s)
+ POST /api/analytics/event 200 in 817ms (next.js: 369ms, proxy.ts: 28ms, application-code: 421ms)
+ GET / 200 in 572ms (next.js: 18ms, proxy.ts: 14ms, application-code: 540ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914408397-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET / 200 in 4.2s (next.js: 421ms, proxy.ts: 130ms, application-code: 3.7s)
+ GET / 200 in 1629ms (next.js: 46ms, proxy.ts: 25ms, application-code: 1557ms)
+ GET / 200 in 709ms (next.js: 55ms, proxy.ts: 31ms, application-code: 623ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914408397-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+✓ Compiled in 8.2s
+ GET / 200 in 9.2s (next.js: 983ms, proxy.ts: 172ms, application-code: 8.1s)
+ GET / 200 in 7.2s (next.js: 263ms, proxy.ts: 124ms, application-code: 6.8s)
+ GET / 200 in 2.3s (next.js: 424ms, proxy.ts: 170ms, application-code: 1715ms)
+✓ Finished filesystem cache database compaction in 10.3s
+ GET / 200 in 775ms (next.js: 59ms, proxy.ts: 41ms, application-code: 674ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914408397-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+✓ Compiled in 1888ms
+ GET / 200 in 488ms (next.js: 67ms, proxy.ts: 15ms, application-code: 405ms)
+✓ Compiled in 1231ms
+ GET / 200 in 2.6s (next.js: 141ms, proxy.ts: 140ms, application-code: 2.3s)
+⨯ Error: The destination stream closed early.
+    at ignore-listed frames {
+  digest: '1221757242'
+}
+ GET / 200 in 5.2s (next.js: 421ms, proxy.ts: 27ms, application-code: 4.7s)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914408397-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+✓ Compiled in 4s
+ GET / 200 in 907ms (next.js: 91ms, proxy.ts: 24ms, application-code: 793ms)
+✓ Compiled in 4.6s
+ GET / 200 in 1767ms (next.js: 157ms, proxy.ts: 71ms, application-code: 1539ms)
+ GET / 200 in 2.5s (next.js: 217ms, proxy.ts: 33ms, application-code: 2.2s)
+ GET / 200 in 1118ms (next.js: 52ms, proxy.ts: 37ms, application-code: 1029ms)
+ GET / 200 in 581ms (next.js: 18ms, proxy.ts: 16ms, application-code: 547ms)
+✓ Compiled in 3s
+ GET / 200 in 2.4s (next.js: 246ms, proxy.ts: 293ms, application-code: 1899ms)
+✓ Compiled in 10.6s
+ GET / 200 in 10.3s (next.js: 1469ms, proxy.ts: 47ms, application-code: 8.8s)
+ GET / 200 in 8.3s (next.js: 52ms, proxy.ts: 39ms, application-code: 8.2s)
+ GET / 200 in 3.7s (next.js: 1322ms, proxy.ts: 50ms, application-code: 2.3s)
+✓ Finished filesystem cache database compaction in 27.1s
+○ Compiling /stellenangebote ...
+ GET /stellenangebote 307 in 13.6s (next.js: 11.2s, proxy.ts: 62ms, application-code: 2.3s)
+○ Compiling /karriere ...
+ GET /karriere 200 in 19.3s (next.js: 11.2s, proxy.ts: 20ms, application-code: 8.1s)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914408397-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+✓ Compiled in 2.8s
+✓ Finished filesystem cache database compaction in 29.0s
+○ Compiling /datenschutz ...
+ GET /datenschutz 200 in 6.8s (next.js: 4.3s, proxy.ts: 44ms, application-code: 2.5s)
+○ Compiling /agb ...
+ GET /agb 200 in 5.1s (next.js: 3.6s, proxy.ts: 25ms, application-code: 1423ms)
+ GET / 200 in 1147ms (next.js: 68ms, proxy.ts: 13ms, application-code: 1066ms)
+✓ Finished filesystem cache database compaction in 12.4s
+ GET /karriere 200 in 672ms (next.js: 62ms, proxy.ts: 20ms, application-code: 591ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914408397-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ POST /api/analytics/event 200 in 200ms (next.js: 19ms, proxy.ts: 15ms, application-code: 167ms)
+ GET /api/search?q= 200 in 2.4s (next.js: 2.2s, proxy.ts: 9ms, application-code: 125ms)
+ GET /api/search?q= 200 in 141ms (next.js: 36ms, proxy.ts: 38ms, application-code: 67ms)
+ GET /api/search?q= 200 in 74ms (next.js: 20ms, proxy.ts: 24ms, application-code: 30ms)
+ GET /api/search?q= 200 in 123ms (next.js: 32ms, proxy.ts: 50ms, application-code: 42ms)
+ GET /karriere 200 in 793ms (next.js: 68ms, proxy.ts: 16ms, application-code: 709ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914408397-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /karriere 200 in 534ms (next.js: 11ms, proxy.ts: 9ms, application-code: 513ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914408397-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /karriere 200 in 768ms (next.js: 38ms, proxy.ts: 95ms, application-code: 635ms)
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914408397-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET / 200 in 138ms (next.js: 52ms, proxy.ts: 13ms, application-code: 74ms)
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Uncaught Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <ThemeProvider attribute="class" defaultTheme="system" enableSystem={true} disableTransitionOnChange={true}>
+      <J attribute="class" defaultTheme="system" enableSystem={true} disableTransitionOnChange={true}>
+        <V attribute="class" defaultTheme="system" enableSystem={true} disableTransitionOnChange={true}>
+          <script>
+          <LanguageProvider>
+            <AnnouncementBanner>
+            ...
+              <div className="hidden lg:...">
+                <nav className="flex items..." style={{color:"#ff...", ...}}>
+                  <div className="relative p..." onMouseEnter={function onMouseEnter} ...>
+                    <LinkComponent>
+                    <div>
+                    <div className="absolute l..." style={{minWidth:"...", ...}}>
+                      <div className="bg-seconda...">
+                        <div>
+                        <div className="flex flex-...">
+                          <div className="flex flex-col">
+                            <LinkComponent href="/deutsch-g..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       Integrationskurse
+                          <div className="flex flex-col">
+                            <LinkComponent href="/deutsch-g..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       Landesgeförderte Sprachkurse
+                          <div className="flex flex-col">
+                            <LinkComponent href="/deutsch-g..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       {"Privat- & Firmenkurse"}
+                          <div className="flex flex-col">
+                            <LinkComponent href="/esfplusalpha" onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       ESF+ Alpha Förderprogramm
+                                      ...
+                          <div className="flex flex-col">
+                            <LinkComponent href="/telc-prue..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       telc Sprachprüfungen
+                                      ...
+                  <div className="relative p..." onMouseEnter={function onMouseEnter} ...>
+                    <LinkComponent>
+                    <div>
+                    <div className="absolute l..." style={{minWidth:"...", ...}}>
+                      <div className="bg-seconda...">
+                        <div>
+                        <div className="flex flex-...">
+                          <div className="flex flex-col">
+                            <LinkComponent href="/kurse/nac..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       Kostenlose Lernförderung (BuT)
+                                      ...
+                          <div className="flex flex-col">
+                            <LinkComponent href="/kurse/nac..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       {"Blockunterricht & Ferienkurse"}
+                          <div className="flex flex-col">
+                            <LinkComponent href="/kinder-ju..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       {"Abitur- & Prüfungsvorbereitung"}
+                          <div className="flex flex-col">
+                            <LinkComponent href="/jugendbet..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       {"Jugendbetreuung & Mentoring"}
+                  <LinkComponent>
+                  <div className="relative p..." onMouseEnter={function onMouseEnter} ...>
+                    <LinkComponent>
+                    <div>
+                    <div className="absolute l..." style={{minWidth:"...", ...}}>
+                      <div className="bg-seconda...">
+                        <div>
+                        <div className="flex flex-...">
+                          <div className="flex flex-col">
+                            <LinkComponent href="/beratung/mfd" onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       Migrationsfachdienst (MFD)
+                                      ...
+                          <div className="flex flex-col">
+                            <LinkComponent href="/aol-yoes" onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       AÖL-YÖS Beratung
+                  <div className="relative p..." onMouseEnter={function onMouseEnter} ...>
+                    <LinkComponent>
+                    <div>
+                    <div className="absolute l..." style={{minWidth:"...", ...}}>
+                      <div className="bg-seconda...">
+                        <div>
+                        <div className="flex flex-...">
+                          <div className="flex flex-col">
+                            <LinkComponent href="/projekte/..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       Future Connect
+                                      ...
+                          <div className="flex flex-col">
+                            <LinkComponent href="/projekte/..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       Menschen stärken Menschen
+                          <div className="flex flex-col">
+                            <LinkComponent href="/projekte/..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       Sprach-Café
+                                      ...
+                          <div className="flex flex-col">
+                            <LinkComponent href="/projekte/..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       Konfliktmanagement
+                          <div className="flex flex-col">
+                            <LinkComponent href="/projekte/..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       DSEE: Ehrenamt stärken
+                          <div className="flex flex-col">
+                            <LinkComponent href="/projekte/..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       Wettbewerbe
+                                      ...
+                            <div className="border-l-2...">
+                              <LinkComponent href="/projekte/..." onClick={function onClick}>
+                                <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                  <div
++                                   className="flex items-start gap-2.5 p-1.5 rounded-lg hover:bg-primary/10 transitio..."
+-                                   className="flex items-start gap-2.5 p-1.5 rounded-lg hover:bg-blue-50/80 transitio..."
+                                  >
+                                    <div
++                                     className="w-5 h-5 rounded-md bg-primary/10 text-primary flex items-center justi..."
+-                                     className="w-5 h-5 rounded-md bg-blue-100/60 text-blue-700 flex items-center jus..."
+                                    >
+                                    <div className="flex-1 min...">
+                                      <div className="flex items...">
+                                        <span
++                                         className="font-semibold text-xs text-gray-800 group-hover/child:text-[#1e29..."
+-                                         className="font-semibold text-xs text-gray-800 group-hover/child:text-blue-7..."
+                                        >
++                                         Wir sind Vielfalt
+                              <LinkComponent href="/projekte/..." onClick={function onClick}>
+                                <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                  <div
++                                   className="flex items-start gap-2.5 p-1.5 rounded-lg hover:bg-primary/10 transitio..."
+-                                   className="flex items-start gap-2.5 p-1.5 rounded-lg hover:bg-blue-50/80 transitio..."
+                                  >
+                                    <div
++                                     className="w-5 h-5 rounded-md bg-primary/10 text-primary flex items-center justi..."
+-                                     className="w-5 h-5 rounded-md bg-blue-100/60 text-blue-700 flex items-center jus..."
+                                    >
+                                    <div className="flex-1 min...">
+                                      <div className="flex items...">
+                                        <span
++                                         className="font-semibold text-xs text-gray-800 group-hover/child:text-[#1e29..."
+-                                         className="font-semibold text-xs text-gray-800 group-hover/child:text-blue-7..."
+                                        >
++                                         Bildungsmesse
+                  <div className="relative p..." onMouseEnter={function onMouseEnter} ...>
+                    <LinkComponent>
+                    <div>
+                    <div className="absolute l..." style={{minWidth:"...", ...}}>
+                      <div className="bg-seconda...">
+                        <div>
+                        <div className="flex flex-...">
+                          <div className="flex flex-col">
+                            <LinkComponent href="/ueber-uns..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       {"Unser Leitbild & Profil"}
+                          <div className="flex flex-col">
+                            <LinkComponent href="/ueber-uns..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       Entstehung und Intention
+                          <div className="flex flex-col">
+                            <LinkComponent href="/ueber-uns..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       {"Satzung & Organisation"}
+                          <div className="flex flex-col">
+                            <LinkComponent href="/ueber-uns..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       {"Organigramm & Team"}
+                          <div className="flex flex-col">
+                            <LinkComponent href="/ueber-uns..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       Räumlichkeiten
+                          <div className="flex flex-col">
+                            <LinkComponent href="/ueber-uns..." onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       Bildergalerie
+                          <div className="flex flex-col">
+                            <LinkComponent href="/spenden" onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       {"Spenden & Unterstützen"}
+                                      ...
+                          <div className="flex flex-col">
+                            <LinkComponent href="/karriere" onClick={function onClick}>
+                              <a ref={function} onClick={function onClick} onMouseEnter={function onMouseEnter} ...>
+                                <div
++                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-primary/10 transition-colo..."
+-                                 className="flex items-start gap-3 p-2 rounded-xl hover:bg-blue-50/70 transition-colo..."
+                                >
+                                  <div
++                                   className="w-8 h-8 rounded-lg bg-primary/10 text-primary flex items-center justify..."
+-                                   className="w-8 h-8 rounded-lg bg-blue-100/70 text-blue-700 flex items-center justi..."
+                                  >
+                                  <div className="flex-1 min...">
+                                    <div className="flex items...">
+                                      <span
++                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-[#1e293b] tran..."
+-                                       className="font-bold text-sm text-gray-900 group-hover/sub:text-blue-700 trans..."
+                                      >
++                                       Karriere
+                  ...
+            <main>
+            <FloatingContact>
+            <MobileActionBar>
+            <FloatingAIAssistant>
+              <div className="fixed bott...">
+                <AnimatePresence>
+                  <PresenceChild isPresent={true} initial={undefined} custom={undefined} presenceAffectsLayout={true} ...>
+                    <PopChild pop={false} isPresent={true} anchorX="left" anchorY="top" root={undefined}>
+                      <PopChildMeasure isPresent={true} childRef={{current:null}} sizeRef={{...}} pop={false}>
+                        <motion.button initial={{scale:0,opacity:0}} animate={{scale:1,opacity:1}} ...>
+                          <button
+                            onClick={function onClick}
++                           className="group flex items-center gap-2.5 px-4 py-3 bg-gradient-to-r from-primary to-prim..."
+-                           className="group flex items-center gap-2.5 px-4 py-3 bg-gradient-to-r from-sky-900 to-indi..."
+                            aria-label="KI-Kursberater öffnen"
+                            tabIndex={0}
+                            style={{opacity:0,transform:"scale(0)"}}
+                            ref={function useMotionRef.useCallback}
+                          >
+                            <div className="relative">
+                              <Bot>
+                              <span
++                               className="absolute -top-1 -right-1 w-2.5 h-2.5 bg-emerald-400 rounded-full border-2 b..."
+-                               className="absolute -top-1 -right-1 w-2.5 h-2.5 bg-emerald-400 rounded-full border-2 b..."
+                              >
+                            <div className="text-left ...">
+                              <div>
+                              <div
++                               className="text-[10px] text-white/75 mt-0.5"
+-                               className="text-[10px] text-sky-200 mt-0.5"
+                              >
++                               KI-Chatbot · Online
+-                               Online • Agentic RAG
+                ...
+            ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at div (<anonymous>)
+    at FloatingAIAssistant (src/components/common/FloatingAIAssistant.tsx:85:15)
+    at RootLayout (src\app\(site)\layout.tsx:215:13)
+  83 |             <div className="text-left hidden sm:block">
+  84 |               <div className="text-xs font-bold leading-none text-white">Elite KI-Berater</div>
+> 85 |               <div className="text-[10px] text-white/75 mt-0.5">KI-Chatbot · Online</div>
+     |               ^
+  86 |             </div>
+  87 |           </motion.button>
+  88 |         )}
+[browser] Image with src "/uploads/1789905781618-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914408397-1789905120952-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914416773-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914421885-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[browser] Image with src "/uploads/1789914425886-1789905489389-cropped-cropped-Lernzirkel_Beitrag-1-e1659603869245-12.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+ GET /admin/login?next=%2Fadmin 200 in 528ms (next.js: 261ms, proxy.ts: 14ms, application-code: 254ms)
+ POST /admin/login?next=%2Fadmin 200 in 342ms (next.js: 13ms, proxy.ts: 9ms, application-code: 320ms)
+  └─ ƒ loginAdmin({}) in 273ms src/actions/auth.ts
+ POST /admin/login?next=%2Fadmin 200 in 109ms (next.js: 12ms, proxy.ts: 7ms, application-code: 89ms)
+  └─ ƒ loginAdmin({}) in 72ms src/actions/auth.ts
+ POST /admin/login?next=%2Fadmin 200 in 93ms (next.js: 17ms, proxy.ts: 14ms, application-code: 62ms)
+  └─ ƒ loginAdmin({}) in 18ms src/actions/auth.ts
+ POST /admin/login?next=%2Fadmin 200 in 261ms (next.js: 30ms, proxy.ts: 34ms, application-code: 197ms)
+  └─ ƒ loginAdmin({}) in 121ms src/actions/auth.ts
+✓ Compiled in 7.1s
+ GET / 200 in 724ms (next.js: 45ms, proxy.ts: 31ms, application-code: 648ms)
+ POST /admin/login?next=%2Fadmin 200 in 331ms (next.js: 62ms, proxy.ts: 38ms, application-code: 230ms)
+  └─ ƒ loginAdmin({}) in 166ms src/actions/auth.ts
+ POST /admin/login?next=%2Fadmin 200 in 114ms (next.js: 13ms, proxy.ts: 12ms, application-code: 89ms)
+  └─ ƒ loginAdmin({}) in 76ms src/actions/auth.ts
+ GET /admin 200 in 942ms (next.js: 208ms, proxy.ts: 23ms, application-code: 712ms)
+ POST /admin/login?next=%2Fadmin 200 in 1198ms (next.js: 12ms, proxy.ts: 13ms, application-code: 1173ms)
+  └─ ƒ loginAdmin({}) in 141ms src/actions/auth.ts
+  Reload env: .env
+ GET /admin 200 in 4.5s (next.js: 726ms, proxy.ts: 479ms, application-code: 3.3s)
+ GET /admin 200 in 1244ms (next.js: 72ms, proxy.ts: 90ms, application-code: 1082ms)
+✓ Finished filesystem cache database compaction in 17.1s
+✓ Finished filesystem cache database compaction in 11.6s
+ GET /admin 200 in 708ms (next.js: 40ms, proxy.ts: 50ms, application-code: 618ms)
+ GET /admin 200 in 259ms (next.js: 13ms, proxy.ts: 9ms, application-code: 238ms)
+ GET /admin 200 in 155ms (next.js: 16ms, proxy.ts: 11ms, application-code: 129ms)
+ GET /admin 200 in 172ms (next.js: 16ms, proxy.ts: 9ms, application-code: 147ms)
+ GET /admin 200 in 423ms (next.js: 14ms, proxy.ts: 10ms, application-code: 399ms)
+ GET /admin 200 in 364ms (next.js: 18ms, proxy.ts: 21ms, application-code: 325ms)
+ GET /admin 200 in 829ms (next.js: 38ms, proxy.ts: 26ms, application-code: 765ms)
+ GET /admin 200 in 327ms (next.js: 28ms, proxy.ts: 32ms, application-code: 266ms)
+ GET /admin 200 in 396ms (next.js: 30ms, proxy.ts: 77ms, application-code: 289ms)
+ GET /admin 200 in 482ms (next.js: 17ms, proxy.ts: 13ms, application-code: 452ms)
+ GET /admin 200 in 147ms (next.js: 17ms, proxy.ts: 14ms, application-code: 116ms)
+ GET /admin 200 in 527ms (next.js: 54ms, proxy.ts: 71ms, application-code: 402ms)
+ GET /admin 200 in 178ms (next.js: 16ms, proxy.ts: 9ms, application-code: 153ms)
+ GET /admin 200 in 183ms (next.js: 11ms, proxy.ts: 12ms, application-code: 160ms)
+ GET /admin 200 in 587ms (next.js: 67ms, proxy.ts: 14ms, application-code: 505ms)
+ GET /admin 200 in 729ms (next.js: 61ms, proxy.ts: 22ms, application-code: 646ms)
+ GET /admin 200 in 797ms (next.js: 22ms, proxy.ts: 13ms, application-code: 761ms)
+ GET /admin 200 in 376ms (next.js: 27ms, proxy.ts: 22ms, application-code: 328ms)
+ GET /admin 200 in 384ms (next.js: 32ms, proxy.ts: 21ms, application-code: 331ms)
+ GET /admin 200 in 259ms (next.js: 23ms, proxy.ts: 22ms, application-code: 214ms)
+ GET /admin 200 in 287ms (next.js: 29ms, proxy.ts: 21ms, application-code: 238ms)
+ GET /admin 200 in 251ms (next.js: 21ms, proxy.ts: 11ms, application-code: 220ms)
+ GET /admin 200 in 268ms (next.js: 22ms, proxy.ts: 18ms, application-code: 228ms)
+ GET /admin 200 in 190ms (next.js: 16ms, proxy.ts: 12ms, application-code: 162ms)
+ GET /admin 200 in 139ms (next.js: 11ms, proxy.ts: 14ms, application-code: 113ms)
+ GET /admin 200 in 701ms (next.js: 18ms, proxy.ts: 20ms, application-code: 663ms)
+ GET /admin 200 in 127ms (next.js: 10ms, proxy.ts: 8ms, application-code: 109ms)
+ GET /admin 200 in 210ms (next.js: 14ms, proxy.ts: 9ms, application-code: 186ms)
+ GET /admin 200 in 1326ms (next.js: 374ms, proxy.ts: 23ms, application-code: 930ms)
+✓ Finished filesystem cache database compaction in 16.5s
+ GET /admin 200 in 287ms (next.js: 16ms, proxy.ts: 20ms, application-code: 251ms)
+ GET / 200 in 2.8s (next.js: 204ms, proxy.ts: 32ms, application-code: 2.5s)
+○ Compiling /aktuelles ...
+ GET /aktuelles 200 in 11.6s (next.js: 9.2s, proxy.ts: 8ms, application-code: 2.5s)
+ GET /kurse 200 in 2.2s (next.js: 202ms, proxy.ts: 33ms, application-code: 2.0s)
+○ Compiling /projekte ...
+⨯ Error: Invalid src prop (https://lernzirkel-online.de/wp-content/uploads/2026/05/KI-generiertes-Symbolbild-750x458.jpg) on `next/image`, hostname "lernzirkel-online.de" is not configured under images in your `next.config.js`
+See more info: https://nextjs.org/docs/messages/next-image-unconfigured-host
+    at ignore-listed frames {
+  digest: '2841995234@E231'
+}
+ GET /projekte 200 in 6.0s (next.js: 4.0s, proxy.ts: 15ms, application-code: 1909ms)
+Error: Route "/blog" used `searchParams.category`. `searchParams` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at BlogPage (src\app\(site)\blog\page.tsx:15:40)
+  13 |
+  14 | export default async function BlogPage({ searchParams }: { searchParams: { category?: string } }) {
+> 15 |   const currentCategory = searchParams.category || 'ALL';
+     |                                        ^
+  16 |   
+  17 |   const whereClause = currentCategory === 'ALL' 
+  18 |     ? { isPublished: true } 
+ GET /blog 200 in 2.3s (next.js: 762ms, proxy.ts: 9ms, application-code: 1526ms)
+ GET /kurse/9e3bd3eb-99a6-4bbc-b5a0-dc58038c9661 200 in 8.0s (next.js: 6.8s, proxy.ts: 18ms, application-code: 1146ms)
+○ Compiling /aktuelles/[id] ...
+ GET /aktuelles/d80c77a5-d137-4a18-8e9c-2e4533aca5a6 200 in 13.0s (next.js: 11.4s, proxy.ts: 15ms, application-code: 1667ms)
+○ Compiling /projekte/[slug] ...
+ GET /projekte/6803154a-8097-4fa6-ab1a-3b4cb01a29e2 200 in 13.2s (next.js: 10.0s, proxy.ts: 76ms, application-code: 3.1s)
+ GET /blog/stark-im-umgang-mit-konflikten-und-krisen-kompetenzen-f-r-engagierte 200 in 11.3s (next.js: 10.5s, proxy.ts: 37ms, application-code: 705ms)
+✓ Finished filesystem cache database compaction in 14.2s
+ GET /kurse/9e3bd3eb-99a6-4bbc-b5a0-dc58038c9661 200 in 798ms (next.js: 57ms, proxy.ts: 11ms, application-code: 730ms)
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+▲ Next.js 16.3.5 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://172.19.192.1:3000
+- Environments: .env
+✓ Ready in 3.7s
+✓ Running next.config.ts took 231ms
+- Experiments (use with caution):
+  · optimizePackageImports
+
+○ Compiling /admin ...
+ GET /admin 200 in 78s (next.js: 63s, proxy.ts: 3.1s, application-code: 12.4s)
+ GET /admin 200 in 2.4s (next.js: 61ms, proxy.ts: 537ms, application-code: 1836ms)
+✓ Finished writing to filesystem cache in 11.1s
+ GET /admin 200 in 716ms (next.js: 48ms, proxy.ts: 50ms, application-code: 617ms)
+ GET /admin 200 in 232ms (next.js: 16ms, proxy.ts: 16ms, application-code: 201ms)
+✓ Finished filesystem cache database compaction in 17.9s
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+▲ Next.js 16.3.5 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://172.19.192.1:3000
+- Environments: .env
+✓ Ready in 1954ms
+✓ Running next.config.ts took 148ms
+- Experiments (use with caution):
+  · optimizePackageImports
+
+○ Compiling /admin ...
+ GET /admin 200 in 21.5s (next.js: 9.3s, proxy.ts: 2.2s, application-code: 10.0s)
+[?25h

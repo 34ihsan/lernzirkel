@@ -1,0 +1,132 @@
+{
+  "id": "c1fcbe0b-77e5-444c-9120-68e8def9468e",
+  "title": "Migrationsfachdienst (MFD)",
+  "slug": "beratung/mfd",
+  "description": "Der Migrationsfachdienst bietet individuelle Unterstützung für Migrant*innen und Geflüchtete in Rhein-Pfalzkreis und Ludwigshafen.",
+  "isPublished": true,
+  "publishAt": null,
+  "parentId": "d71ff646-2165-41e3-8c1e-5254514d0225",
+  "order": 1,
+  "createdAt": "2026-09-21T20:44:10.003Z",
+  "updatedAt": "2026-09-25T19:49:21.370Z",
+  "contentVersion": 0,
+  "draftData": null,
+  "draftSavedAt": null,
+  "lastEditedById": null,
+  "lastEditedByName": null,
+  "lastEditedAt": null,
+  "ogImage": null,
+  "noIndex": false,
+  "sections": [
+    {
+      "id": "27516c0e-8716-4b7c-a003-4d41d40adc14",
+      "pageId": "c1fcbe0b-77e5-444c-9120-68e8def9468e",
+      "type": "HERO",
+      "content": {
+        "title": "MIGRATIONSFACHDIENST (MFD)  ",
+        "eyebrow": "",
+        "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2023/11/Logo-mfd-quer-standard-2023-1536x802.gif",
+        "subtitle": "Wir beraten Sie gerne!",
+        "buttonLink": "",
+        "buttonText": "",
+        "secondaryButtonLink": "",
+        "secondaryButtonText": ""
+      },
+      "design": {
+        "padding": "py-20",
+        "buttonBg": "#e63946",
+        "minHeight": "min-h-[480px]",
+        "textAlign": "text-center",
+        "textColor": "#ffffff",
+        "buttonColor": "#ffffff",
+        "containerWidth": "max-w-6xl",
+        "overlayOpacity": "bg-black/50",
+        "backgroundColor": "#0F4761"
+      },
+      "order": 0,
+      "createdAt": "2026-09-25T19:49:21.381Z",
+      "updatedAt": "2026-09-25T19:49:21.381Z"
+    },
+    {
+      "id": "8e91d9e1-10bd-4b41-b974-8ff98ffcf14e",
+      "pageId": "c1fcbe0b-77e5-444c-9120-68e8def9468e",
+      "type": "LOGO_CLOUD",
+      "content": {
+        "items": [
+          {
+            "name": "Paritätische",
+            "linkUrl": " ",
+            "logoUrl": "https://lernzirkel-online.de/wp-content/uploads/2023/11/Logo-mfd-quer-standard-2023-1536x802.gif"
+          },
+          {
+            "name": "Rheinland-Pfalz",
+            "linkUrl": "",
+            "logoUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/09/RP_4c_MdI_Im-Auftrag-768x481.png"
+          }
+        ],
+        "title": "Güvenilir Resmi Ortaklarımız",
+        "eyebrow": "İş Birliklerimiz & Akreditasyonlar",
+        "subtitle": "Resmi kurumlar, sınav merkezleri ve eğitim ortaklarımızla kalite garantisi."
+      },
+      "design": {
+        "padding": "py-16",
+        "textAlign": "text-left",
+        "textColor": "text-gray-900",
+        "containerWidth": "max-w-7xl",
+        "backgroundColor": "bg-white"
+      },
+      "order": 1,
+      "createdAt": "2026-09-25T19:49:21.381Z",
+      "updatedAt": "2026-09-25T19:49:21.381Z"
+    },
+    {
+      "id": "e0f42a41-d866-4110-afce-1f309eb942bc",
+      "pageId": "c1fcbe0b-77e5-444c-9120-68e8def9468e",
+      "type": "TEXT",
+      "content": {
+        "text": "<p> Wir beraten und helfen bei:\n<ul style=\"list-style-type: square;\">\n    <li>Allgemeinen Fragen zum täglichen Leben in Deutschland</li>\n    <li>Fragen zu Kindergarten, Vorschule, Schule und Studium</li>\n    <li>Beruf und Arbeit</li>\n    <li>Fragen zu medizinischer Versorgung</li>\n    <li>Sprachkursvermittlung</li>\n    <li>Persönlichen Konflikten und Problemen, z.B. durch Diskriminierung</li>\n    <li>Weiterleitung an andere soziale Dienste und Institutionen</li>\n</ul>\nZudem bieten wir eine Verfahrensberatung an und begleiten Sie während des Asylverfahrens:\n<ul style=\"list-style-type: disc;\">\n    <li>Fragen zum Asyl- und Aufenthaltsrecht</li>\n    <li>Familienzusammenführung</li>\n     <li>Rückkehrberatung</li>\n</ul>\nFor English: https://lernzirkel-online.de/we-can-answer-your-questions-and-help-mfd‎(öffnet in neuem Tab)\n\nPour le français: https://lernzirkel-online.de/nous-vous-aidons-et-repondons-a-vos-questions-dans-les-domaines-suivantes‎(öffnet in neuem Tab)\n\nArabic: https://lernzirkel-online.de/migrationsfachdienst-arabisch‎(öffnet in neuem Tab)\n\nDes Weiteren ist es unser Ziel, Strukturen aufzubauen und Hemmnisse abzubauen, um die Lebensbedingungen für Menschen mit Migrationshintergrund in Rheinland-Pfalz zu verbessern (interkulturelle Öffnung).\n\nWir beraten andere Einrichtungen, Organisationen und Ehrenamtliche bei Fragen zu Migration, Integration und unterstützen bei der Antidiskriminierungsarbeit vor Ort. Netzwerkarbeit und Austausch sind ein wichtiger Bestandteil unserer Arbeit.\n<strong>Information und Beratung für Zugewanderte ab 27 Jahren und ihre Familien, Asylsuchende mit Bleibeperspektive:</strong>\n<ul style=\"list-style-type: square;\">\n    <li>Begleitung rund um die Integrationskurse</li>\n    <li>Förderung der individuellen Integration</li>\n    <li>Beratung zu Fragen des Familiennachzuges</li>\n    <li>Informationen zur Anerkennung ausländischer Bildungsabschlüsse</li>\n    <li>Gruppenangebote und Infoveranstaltungen</li>\n    <li>Vermittlung an andere soziale Dienste und Institutionen</li>\n    <li>Netzwerkarbeit</li>\n    <li>Interkulturelle Öffnungsprozesse</li>\n</ul>\n\n<strong>Beratung für Personen mit Wohnsitz in: </strong>\n\n<ul style=\"list-style-type: circle;\">\n    <li><strong>Verbandsgemeinde Rheinauen:</strong></li>\n    <li>Altrip</li>\n    <li>Neuhofen</li>\n    <li>Waldsee</li>\n    <li>Otterstadt</li>\n    <li>Böhl-Iggelheim</li>\n</ul>\n    <li><strong>Verbandsgemeinde Römerberg-Dudenhofen:</strong></li>\n    <li>Dudenhofen</li>\n    <li>Hanhofen</li>\n    <li>Harthausen</li>\n    <li>Römerberg</li>\n</ul>\n\n</p>",
+        "title": "Migrationsberatung Rhein-Pfalzkreis ",
+        "eyebrow": "Migrationsfachdienst (MFD)",
+        "leadText": "Der Migrationsfachdienst bietet individuelle Unterstützung für Migrant*innen und Geflüchtete: Asylsuchende, Geduldete, Menschen ohne Papier (sog. „Illegale“), Zugewanderte.  "
+      },
+      "design": {
+        "padding": "py-16",
+        "textAlign": "text-left",
+        "textColor": "text-gray-900",
+        "containerWidth": "max-w-7xl",
+        "backgroundColor": "bg-white"
+      },
+      "order": 2,
+      "createdAt": "2026-09-25T19:49:21.381Z",
+      "updatedAt": "2026-09-25T19:49:21.381Z"
+    },
+    {
+      "id": "d02f3d91-f115-4eda-8dc1-3a237b73d325",
+      "pageId": "c1fcbe0b-77e5-444c-9120-68e8def9468e",
+      "type": "BANNER",
+      "content": {
+        "title": "MIGRATIONSFACHDIENST (MFD)  ",
+        "eyebrow": "Wir beraten Sie gerne!",
+        "imageUrl": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&q=80",
+        "subtitle": "Was?\n\nIndividuelle Unterstützung für Migrant*innen und Geflüchtete:\n\nAllgemeine Sozialberatung\n\nUnterstützung in allen Fragen der Integration\n\nBegleitung und Beratung während des Asylverfahrens\n\nStrukturelle Integrationsförderung:\n\nVerbesserung der Lebensbedingungen für Menschen mit Migrationshintergrund",
+        "buttonLink": "/kontakt",
+        "buttonText": "NUR MIT TERMIN!",
+        "buttonExternal": true
+      },
+      "design": {
+        "padding": "py-20",
+        "buttonBg": "#e63946",
+        "minHeight": "min-h-[480px]",
+        "textAlign": "text-center",
+        "textColor": "#ffffff",
+        "buttonColor": "#ffffff",
+        "containerWidth": "max-w-6xl",
+        "overlayOpacity": "bg-black/50",
+        "backgroundColor": "#0F4761"
+      },
+      "order": 3,
+      "createdAt": "2026-09-25T19:49:21.381Z",
+      "updatedAt": "2026-09-25T19:49:21.381Z"
+    }
+  ]
+}

@@ -1,15 +1,10 @@
 import prisma from "@/lib/prisma";
 import { requireAdminSession, getAdminSession } from "@/lib/auth-server";
 import type { SessionPayload } from "@/lib/auth";
+import type { PermissionArea } from "@/lib/permission-areas";
 
-export type PermissionArea = "pages" | "news" | "courses" | "team" | "gallery" | "projects" | "design" | "marketing";
-
-// Admin UI'da (TeamMemberForm) tek tek görüntüle/düzenle kutucuğu çizilen alanlar —
-// tek kaynak, çünkü bu listeden unutulan bir alan asla kısıtlanamaz
-// (requireAreaPermission eksik anahtarı "izin var" sayar).
-export const EDITABLE_PERMISSION_AREAS: readonly PermissionArea[] = [
-  "pages", "news", "courses", "team", "gallery", "projects", "design", "marketing",
-] as const;
+export type { PermissionArea } from "@/lib/permission-areas";
+export { EDITABLE_PERMISSION_AREAS } from "@/lib/permission-areas";
 
 export interface AreaPermission {
   view?: boolean;

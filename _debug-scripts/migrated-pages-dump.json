@@ -1,0 +1,1742 @@
+[
+  {
+    "slug": "beratung/mfd",
+    "title": "Migrationsfachdienst (MFD)",
+    "description": "Der Migrationsfachdienst bietet individuelle Unterstützung für Migrant*innen und Geflüchtete in Rhein-Pfalzkreis und Ludwigshafen.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "beratung",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Migrationsfachdienst (MFD)",
+          "eyebrow": "Migrationsberatung Rhein-Pfalzkreis",
+          "subtitle": "Der Migrationsfachdienst bietet individuelle Unterstützung für Migrant*innen und Geflüchtete: Asylsuchende, Geduldete, Menschen ohne Papier (sog. „Illegale“), Zugewanderte."
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "Clock",
+              "email": "beratung.mfd@lernzirkel-online.de",
+              "title": "Ansprechpartner/in: Frau Günay und Herr Seker",
+              "description": "<p><strong>Telefon:</strong> <a href=\"tel:+4915733900681\">+49 157 339 00 681</a></p><p><strong>Sprechstunden (NUR MIT TERMIN!):</strong><br/>Mo – Do: 9:00 – 15:00 Uhr<br/><span style=\"color:#dc2626;font-weight:600\">Freitags geschlossen!</span></p><p><strong>Ort:</strong> Ludwigsplatz 9a, 67059 Ludwigshafen · Tel. 0621 307 372 71</p><p><strong>Beratungssprachen:</strong> Deutsch, Arabisch, Englisch und Türkisch</p>"
+            }
+          ],
+          "columns": 1,
+          "eyebrow": "Kontakt & Sprechstunden"
+        },
+        "design": {
+          "padding": "py-8",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"grid md:grid-cols-2 gap-12 py-8\">\n      <div>\n        <h3 class=\"text-2xl font-bold mb-6\">Wir beraten und helfen bei:</h3>\n        <ul class=\"space-y-3 list-disc pl-5\">\n          <li>Allgemeinen Fragen zum täglichen Leben in Deutschland</li>\n          <li>Fragen zu Kindergarten, Vorschule, Schule und Studium</li>\n          <li>Beruf und Arbeit</li>\n          <li>Fragen zu medizinischer Versorgung</li>\n          <li>Sprachkursvermittlung</li>\n          <li>Persönlichen Konflikten und Problemen, z.B. durch Diskriminierung</li>\n          <li>Weiterleitung an andere soziale Dienste und Institutionen</li>\n        </ul>\n\n        <h3 class=\"text-2xl font-bold mt-10 mb-6\">Verfahrensberatung & Asylverfahren:</h3>\n        <ul class=\"space-y-3 list-disc pl-5\">\n          <li>Fragen zum Asyl- und Aufenthaltsrecht</li>\n          <li>Familienzusammenführung</li>\n          <li>Rückkehrberatung</li>\n        </ul>\n      </div>\n\n      <div>\n        <h4 class=\"font-bold mb-4 flex items-center gap-2\">Information in other languages</h4>\n        <div class=\"space-y-3\">\n          <a href=\"https://lernzirkel-online.de/we-can-answer-your-questions-and-help-mfd\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"block p-3 rounded-lg border border-gray-100 hover:bg-gray-50\">🇬🇧 English</a>\n          <a href=\"https://lernzirkel-online.de/nous-vous-aidons-et-repondons-a-vos-questions-dans-les-domaines-suivantes\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"block p-3 rounded-lg border border-gray-100 hover:bg-gray-50\">🇫🇷 Français</a>\n          <a href=\"https://lernzirkel-online.de/migrationsfachdienst-arabisch\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"block p-3 rounded-lg border border-gray-100 hover:bg-gray-50\">🇸🇦 Arabic (عربي)</a>\n        </div>\n      </div>\n    </div>\n\n    <div class=\"border-t border-gray-200 pt-10 mt-6\">\n      <h2 class=\"text-3xl font-bold mb-6\">Strukturelle Integrationsförderung</h2>\n      <p class=\"text-lg leading-relaxed mb-6\">\n        Des Weiteren ist es unser Ziel, Strukturen aufzubauen und Hemmnisse abzubauen, um die Lebensbedingungen für Menschen mit Migrationshintergrund in Rheinland-Pfalz zu verbessern (interkulturelle Öffnung).\n      </p>\n      <p class=\"text-lg leading-relaxed mb-8\">\n        Wir beraten andere Einrichtungen, Organisationen und Ehrenamtliche bei Fragen zu Migration, Integration und unterstützen bei der Antidiskriminierungsarbeit vor Ort. Netzwerkarbeit und Austausch sind ein wichtiger Bestandteil unserer Arbeit.\n      </p>\n\n      <div class=\"grid md:grid-cols-2 gap-10\">\n        <div class=\"bg-gray-50 p-8 rounded-xl border border-gray-100\">\n          <h3 class=\"text-xl font-bold mb-4\">Für Zugewanderte ab 27 Jahren & Familien</h3>\n          <p class=\"mb-4 italic text-gray-600\">Asylsuchende mit Bleibeperspektive</p>\n          <ul class=\"space-y-2 list-disc pl-5\">\n            <li>Begleitung rund um die Integrationskurse</li>\n            <li>Förderung der individuellen Integration</li>\n            <li>Beratung zu Fragen des Familiennachzuges</li>\n            <li>Informationen zur Anerkennung ausländischer Bildungsabschlüsse</li>\n            <li>Gruppenangebote und Infoveranstaltungen</li>\n            <li>Vermittlung an andere soziale Dienste und Institutionen</li>\n            <li>Netzwerkarbeit</li>\n            <li>Interkulturelle Öffnungsprozesse</li>\n          </ul>\n        </div>\n\n        <div class=\"bg-gray-50 p-8 rounded-xl border border-gray-100\">\n          <h3 class=\"text-xl font-bold mb-6\">Beratung für Personen mit Wohnsitz in:</h3>\n          <div class=\"mb-6\">\n            <h4 class=\"font-bold mb-2\">Verbandsgemeinde Rheinauen:</h4>\n            <ul class=\"grid grid-cols-2 gap-2 list-disc pl-5\">\n              <li>Altrip</li><li>Neuhofen</li><li>Waldsee</li><li>Otterstadt</li><li>Böhl-Iggelheim</li>\n            </ul>\n          </div>\n          <div>\n            <h4 class=\"font-bold mb-2\">Verbandsgemeinde Römerberg-Dudenhofen:</h4>\n            <ul class=\"grid grid-cols-2 gap-2 list-disc pl-5\">\n              <li>Dudenhofen</li><li>Hanhofen</li><li>Harthausen</li><li>Römerberg</li>\n            </ul>\n          </div>\n        </div>\n      </div>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 2
+      }
+    ]
+  },
+  {
+    "slug": "agb",
+    "title": "Allgemeine Geschäftsbedingungen (AGB)",
+    "description": "Allgemeine Geschäftsbedingungen des Lernzirkel Ludwigshafen e.V. für Kurse, Nachhilfe und Prüfungen.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": null,
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Allgemeine Geschäftsbedingungen",
+          "subtitle": "Bedingungen für die Teilnahme an Kursen, Nachhilfe, Prüfungen und Beratungsangeboten."
+        },
+        "design": {
+          "padding": "py-16",
+          "minHeight": "min-h-[260px]",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"space-y-10 max-w-4xl mx-auto\">\n      <p class=\"text-sm text-gray-400\">Stand: Oktober 2026</p>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">1.</span>Geltungsbereich</h2>\n        <p>Diese AGB gelten für alle Verträge zwischen dem Lernzirkel Ludwigshafen e.V., Ludwigsplatz 9A, 67059 Ludwigshafen (nachfolgend „Lernzirkel“) und Teilnehmenden bzw. Auftraggebern über Kurse, Nachhilfe, Prüfungen (z. B. telc) und sonstige Bildungs- und Beratungsangebote. Für staatlich geförderte Kurse (z. B. Integrationskurse des BAMF) gehen die jeweiligen gesetzlichen und förderrechtlichen Regelungen diesen AGB vor.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">2.</span>Anmeldung und Vertragsschluss</h2>\n        <p>Die Darstellung der Angebote auf der Website ist unverbindlich. Mit Ihrer Anmeldung (online, schriftlich oder persönlich) geben Sie ein Angebot zum Vertragsschluss ab. Der Vertrag kommt mit unserer Bestätigung in Textform oder mit Kursbeginn zustande. Voranmeldungen über den Förderungs-Rechner sind unverbindlich und begründen noch keinen Anspruch auf einen Kursplatz oder eine Förderung.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">3.</span>Geförderte Angebote</h2>\n        <p>Angebote wie Integrationskurse oder Nachhilfe über das Bildungs- und Teilhabepaket (BuT) sind für Berechtigte kostenfrei oder vergünstigt, sofern die zuständige Stelle (BAMF, Jobcenter, Kommune) die Förderung bewilligt. Der Lernzirkel unterstützt bei der Antragstellung, hat jedoch keinen Einfluss auf die Bewilligung.</p>\n        <p>Wird eine Förderung nicht oder nicht in voller Höhe bewilligt, informieren wir Sie vor Kursbeginn; Sie können dann kostenfrei von der Anmeldung zurücktreten.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">4.</span>Preise und Zahlung</h2>\n        <p>Es gelten die zum Zeitpunkt der Anmeldung veröffentlichten bzw. schriftlich mitgeteilten Preise. Als gemeinnütziger Verein erheben wir für Selbstzahler faire Gebühren; Ratenzahlung ist nach Absprache möglich. Rechnungen sind, sofern nicht anders vereinbart, innerhalb von 14 Tagen ohne Abzug zu zahlen. Bei Zahlungsverzug gelten die gesetzlichen Regelungen.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">5.</span>Widerrufsrecht für Verbraucher</h2>\n        <p>Verbraucher haben bei Fernabsatzverträgen ein gesetzliches Widerrufsrecht von 14 Tagen ohne Angabe von Gründen. Die Frist beginnt mit Vertragsschluss. Zur Ausübung genügt eine eindeutige Erklärung (z. B. per E-Mail an info@lernzirkel-online.de).</p>\n        <p>Beginnt der Kurs auf Ihren ausdrücklichen Wunsch vor Ablauf der Widerrufsfrist, haben Sie im Fall des Widerrufs den Wert der bis dahin erbrachten Leistungen anteilig zu vergüten (§ 357a BGB).</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">6.</span>Rücktritt und Kündigung</h2>\n        <ul class=\"list-disc pl-6 space-y-1\">\n          <li>Ein Rücktritt vor Kursbeginn ist in Textform möglich.</li>\n          <li>Bei Selbstzahlern kann bei späterem Rücktritt eine angemessene Bearbeitungsgebühr anfallen.</li>\n          <li>Das Recht zur Kündigung aus wichtigem Grund bleibt unberührt.</li>\n          <li>Bei unentschuldigtem Fehlen besteht kein Anspruch auf Erstattung von Kursgebühren.</li>\n        </ul>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">7.</span>Durchführung und Ausfall</h2>\n        <p>Wir behalten uns vor, Kurse bei zu geringer Teilnehmerzahl, Erkrankung der Lehrkraft oder aus anderen wichtigen Gründen zu verschieben, zusammenzulegen oder abzusagen. Bereits gezahlte Gebühren für nicht erbrachte Leistungen erstatten wir unverzüglich oder rechnen sie auf einen Ersatztermin an. Darüber hinausgehende Ansprüche bestehen nicht, soweit gesetzlich zulässig.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">8.</span>Prüfungen (telc)</h2>\n        <p>Für Prüfungen gelten zusätzlich die Prüfungsordnung und die Teilnahmebedingungen des jeweiligen Prüfungsanbieters (z. B. telc gGmbH). Die Anmeldung zur Prüfung ist verbindlich; Rücktritts- und Stornofristen werden mit der Anmeldebestätigung mitgeteilt. Ein Anspruch auf Bestehen oder ein bestimmtes Ergebnis besteht nicht.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">9.</span>Pflichten der Teilnehmenden und Hausordnung</h2>\n        <p>Teilnehmende sind zu regelmäßiger Teilnahme und rücksichtsvollem Verhalten verpflichtet. Unterrichtsmaterialien und Räumlichkeiten sind pfleglich zu behandeln. Bei erheblichen Störungen kann der Lernzirkel Teilnehmende vom Unterricht ausschließen. Unterrichtsmaterialien sind urheberrechtlich geschützt und dürfen nicht ohne Zustimmung vervielfältigt oder weitergegeben werden.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">10.</span>KI-Berater (Chatbot)</h2>\n        <p>Die Antworten des KI-Beraters sind automatisiert erstellte Informationen ohne Gewähr; sie stellen keine Rechts-, Steuer- oder verbindliche Zusage zu Förderleistungen dar. Verbindliche Auskünfte erteilt ausschließlich unser Fachpersonal.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">11.</span>Haftung</h2>\n        <p>Wir haften unbeschränkt bei Vorsatz und grober Fahrlässigkeit sowie bei Verletzung von Leben, Körper und Gesundheit. Bei leicht fahrlässiger Verletzung wesentlicher Vertragspflichten ist die Haftung auf den vorhersehbaren, vertragstypischen Schaden begrenzt. Im Übrigen ist die Haftung ausgeschlossen. Für mitgebrachte Gegenstände wird keine Haftung übernommen. Die Haftung nach dem Produkthaftungsgesetz bleibt unberührt.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">12.</span>Datenschutz</h2>\n        <p>Informationen zur Verarbeitung personenbezogener Daten finden Sie in unserer <a href=\"/datenschutz\" class=\"text-primary underline\">Datenschutzerklärung</a>.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">13.</span>Schlussbestimmungen</h2>\n        <p>Es gilt deutsches Recht unter Ausschluss des UN-Kaufrechts. Gerichtsstand ist, soweit zulässig, Ludwigshafen am Rhein. Sollten einzelne Bestimmungen unwirksam sein, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt. Änderungen und Ergänzungen bedürfen der Textform.</p>\n      </section>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      }
+    ]
+  },
+  {
+    "slug": "datenschutz",
+    "title": "Datenschutzerklärung",
+    "description": "Informationen zur Verarbeitung personenbezogener Daten beim Lernzirkel Ludwigshafen e.V. gemäß DSGVO.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": null,
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Datenschutzerklärung",
+          "subtitle": "Transparente Informationen darüber, welche Daten wir verarbeiten und welche Rechte Sie haben."
+        },
+        "design": {
+          "padding": "py-16",
+          "minHeight": "min-h-[260px]",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"space-y-10 max-w-4xl mx-auto\">\n      <p class=\"text-sm text-gray-400\">Stand: Oktober 2026</p>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">1.</span>Verantwortlicher</h2>\n        <p>Verantwortlich im Sinne der DSGVO ist: <strong>Lernzirkel Ludwigshafen e.V.</strong>, Ludwigsplatz 9A, 67059 Ludwigshafen, Telefon 0621 / 307 37 271, E-Mail info@lernzirkel-online.de. Vertreten durch den Vorstandsvorsitzenden Dr. Mustafa Degirmenci.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">2.</span>Hosting und Server-Logfiles</h2>\n        <p>Beim Aufruf unserer Website werden technisch notwendige Daten (IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browsertyp, Betriebssystem, Referrer-URL) in Server-Logfiles verarbeitet, um die Website auszuliefern und die Sicherheit und Stabilität zu gewährleisten.</p>\n        <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse am sicheren und fehlerfreien Betrieb). Logfiles werden nach kurzer Zeit automatisch gelöscht.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">3.</span>Kontaktaufnahme (Formulare, E-Mail, Telefon, WhatsApp)</h2>\n        <p>Wenn Sie uns über das Kontaktformular, den Förderungs-Rechner, per E-Mail, Telefon oder WhatsApp kontaktieren, verarbeiten wir die von Ihnen mitgeteilten Daten (z. B. Name, E-Mail, Telefonnummer, Wohnort, gewünschter Kurs, Nachricht), um Ihre Anfrage zu bearbeiten und Sie zu beraten.</p>\n        <p>Rechtsgrundlagen sind Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen) sowie Art. 6 Abs. 1 lit. a DSGVO (Einwilligung). Beim Klick auf den WhatsApp-Link wird eine Verbindung zu WhatsApp (Meta) hergestellt; es gelten deren Datenschutzhinweise.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">4.</span>Förderungs-Rechner und Dokumenten-Upload</h2>\n        <p>Im Förderungs-Rechner können Sie freiwillig Unterlagen (z. B. Bescheid, Berechtigungsschein) hochladen. Diese Dokumente und Ihre Angaben werden ausschließlich zur Prüfung Ihres Förderanspruchs und zur Antragstellung verarbeitet.</p>\n        <p><strong>Alle personenbezogenen Daten und hochgeladenen Dateien werden nach spätestens 60 Tagen automatisch und unwiderruflich gelöscht.</strong> Die Verarbeitung erfolgt auf Grundlage Ihrer ausdrücklichen Einwilligung (Art. 6 Abs. 1 lit. a, ggf. Art. 9 Abs. 2 lit. a DSGVO). Sie können die Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">5.</span>Kurs- und Prüfungsanmeldung, Teilnehmerverwaltung</h2>\n        <p>Bei Anmeldungen zu Integrationskursen, Sprachkursen, Nachhilfe oder telc-Prüfungen verarbeiten wir die zur Durchführung erforderlichen Daten. Soweit Kurse vom Bundesamt für Migration und Flüchtlinge (BAMF), dem Jobcenter oder anderen Stellen gefördert werden, übermitteln wir die gesetzlich vorgeschriebenen Daten an diese Stellen (Art. 6 Abs. 1 lit. b, c DSGVO). Gesetzliche Aufbewahrungsfristen bleiben unberührt.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">6.</span>Reichweitenmessung</h2>\n        <p>Wir nutzen eine datenschutzfreundliche, eigene Reichweitenmessung. Dabei werden keine Cookies gesetzt und keine IP-Adressen oder andere direkt personenbezogene Daten gespeichert; es werden lediglich anonyme Ereignisse (z. B. aufgerufene Seite, Abschluss des Förderungs-Rechners) gezählt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Wir setzen derzeit kein Google Analytics ein; sollte sich dies ändern, holen wir vorab Ihre Einwilligung ein und aktualisieren diese Erklärung.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">7.</span>Cookies und lokale Speicherung</h2>\n        <p>Informationen zu Cookies und Browser-Speicher finden Sie in unserer <a href=\"/cookies\" class=\"text-primary underline\">Cookie-Richtlinie</a>.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">8.</span>KI-Assistent</h2>\n        <p>Unser KI-Chatbot (\"Elite KI-Berater\") ist ein automatisiertes System und keine menschliche Beratung. Dies wird Ihnen gemäß Art. 50 Abs. 1 der KI-Verordnung (EU AI Act) im Chatfenster selbst dauerhaft angezeigt. Sofern Sie den KI-Assistenten nutzen, werden Ihre Eingaben zur Beantwortung an den jeweils konfigurierten KI-Anbieter übermittelt — aktuell Google (Gemini API); je nach Konfiguration im Adminbereich künftig ggf. auch andere Anbieter wie OpenAI. Bitte geben Sie dort keine sensiblen personenbezogenen Daten ein.</p>\n        <p>Die Verarbeitung kann hierbei auch außerhalb der EU/des EWR (z. B. in den USA) erfolgen. In diesem Fall stützen wir die Übermittlung auf geeignete Garantien nach Art. 46 DSGVO, insbesondere die EU-Standardvertragsklauseln der Europäischen Kommission mit dem jeweiligen Anbieter. Rechtsgrundlage der Verarbeitung ist Art. 6 Abs. 1 lit. f DSGVO bzw. Ihre Einwilligung durch die Nutzung.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">9.</span>Empfänger und Drittlandübermittlung</h2>\n        <p>Empfänger Ihrer Daten sind unsere IT-Dienstleister (Hosting, Datenbank, E-Mail) als Auftragsverarbeiter nach Art. 28 DSGVO sowie, soweit erforderlich, Fördergeber und Behörden. Eine Übermittlung in Drittländer erfolgt nur, wenn ein Angemessenheitsbeschluss oder geeignete Garantien (z. B. Standardvertragsklauseln) vorliegen.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">10.</span>Speicherdauer</h2>\n        <ul class=\"list-disc pl-6 space-y-1\">\n          <li>Anfragen und Förderrechner-Daten: höchstens 60 Tage.</li>\n          <li>Teilnehmerdaten: bis zum Ablauf gesetzlicher bzw. förderrechtlicher Aufbewahrungsfristen.</li>\n          <li>Server-Logfiles: kurzzeitig, danach automatische Löschung.</li>\n        </ul>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">11.</span>Ihre Rechte</h2>\n        <p>Sie haben gegenüber uns folgende Rechte hinsichtlich Ihrer personenbezogenen Daten:</p>\n        <ul class=\"list-disc pl-6 space-y-1\">\n          <li>Auskunft (Art. 15 DSGVO)</li>\n          <li>Berichtigung (Art. 16 DSGVO)</li>\n          <li>Löschung (Art. 17 DSGVO)</li>\n          <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>\n          <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>\n          <li>Widerspruch gegen die Verarbeitung (Art. 21 DSGVO)</li>\n          <li>Widerruf erteilter Einwilligungen (Art. 7 Abs. 3 DSGVO)</li>\n        </ul>\n        <p>Zur Ausübung Ihrer Rechte genügt eine E-Mail an info@lernzirkel-online.de.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">12.</span>Beschwerderecht bei der Aufsichtsbehörde</h2>\n        <p>Sie haben das Recht, sich bei einer Datenschutzaufsichtsbehörde zu beschweren. Zuständig ist der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Rheinland-Pfalz, Hintere Bleiche 34, 55116 Mainz, <a href=\"https://www.datenschutz.rlp.de\" target=\"_blank\" rel=\"noreferrer\" class=\"text-primary underline\">www.datenschutz.rlp.de</a>.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">13.</span>Datensicherheit und Änderungen</h2>\n        <p>Diese Website nutzt aus Sicherheitsgründen eine SSL/TLS-Verschlüsselung. Wir passen diese Datenschutzerklärung an, sobald Änderungen der Datenverarbeitung dies erforderlich machen.</p>\n      </section>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      }
+    ]
+  },
+  {
+    "slug": "impressum",
+    "title": "Impressum",
+    "description": "Anbieterkennzeichnung und rechtliche Hinweise des Lernzirkel Ludwigshafen e.V.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": null,
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Impressum",
+          "subtitle": "Anbieterkennzeichnung gemäß § 5 DDG und Haftungshinweise."
+        },
+        "design": {
+          "padding": "py-16",
+          "minHeight": "min-h-[260px]",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"space-y-10 max-w-4xl mx-auto\">\n      <p class=\"text-sm text-gray-400\">Stand: Oktober 2026</p>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">1.</span>Angaben gemäß § 5 DDG</h2>\n        <p><strong>Lernzirkel Ludwigshafen e.V.</strong><br/>Bildungszentrum<br/>Ludwigsplatz 9A<br/>67059 Ludwigshafen</p>\n        <p><strong>Vertreten durch den Vorstandsvorsitzenden:</strong> Dr. Mustafa Degirmenci</p>\n        <p><strong>Vereinsregister:</strong> Amtsgericht Ludwigshafen, VR 2429 LU<br/><strong>Steuernummer:</strong> 27/662/1175/9</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">2.</span>Kontakt</h2>\n        <p>\n          <strong>Telefon:</strong> <a href=\"tel:062130737271\" class=\"text-primary underline\">0621 / 307 37 271</a><br/>\n          <strong>Telefax:</strong> 0621 / 307 37 272<br/>\n          <strong>E-Mail:</strong> info@lernzirkel-online.de<br/>\n          <strong>Web:</strong> www.lernzirkel-online.de\n        </p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">3.</span>Verantwortlich für den Inhalt (§ 18 Abs. 2 MStV)</h2>\n        <p>Dr. Mustafa Degirmenci, Lernzirkel Ludwigshafen e.V., Ludwigsplatz 9A, 67059 Ludwigshafen</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">4.</span>Verbraucherstreitbeilegung</h2>\n        <p>Wir sind weder bereit noch verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen (§ 36 VSBG).</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">5.</span>Haftung für Inhalte</h2>\n        <p>Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich.</p>\n        <p>Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden entsprechender Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">6.</span>Haftung für Links</h2>\n        <p>Unser Angebot enthält Links zu externen Webseiten Dritter, auf deren Inhalte wir keinen Einfluss haben. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber verantwortlich. Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft; rechtswidrige Inhalte waren nicht erkennbar. Eine permanente inhaltliche Kontrolle ohne konkrete Anhaltspunkte einer Rechtsverletzung ist nicht zumutbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">7.</span>Urheberrecht</h2>\n        <p>Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers. Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet. Soweit Inhalte auf dieser Seite nicht vom Betreiber erstellt wurden, werden die Urheberrechte Dritter beachtet. Sollten Sie dennoch auf eine Urheberrechtsverletzung aufmerksam werden, bitten wir um einen entsprechenden Hinweis.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">8.</span>Widerspruch gegen Werbe-Mails</h2>\n        <p>Der Nutzung von im Rahmen der Impressumspflicht veröffentlichten Kontaktdaten zur Übersendung von nicht ausdrücklich angeforderter Werbung und Informationsmaterialien wird hiermit widersprochen. Die Betreiber der Seiten behalten sich ausdrücklich rechtliche Schritte im Falle der unverlangten Zusendung von Werbeinformationen, etwa durch Spam-Mails, vor.</p>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl md:text-2xl font-semibold mb-3\"><span class=\"text-primary mr-2\">9.</span>Rechtswirksamkeit dieses Haftungsausschlusses</h2>\n        <p>Sollten einzelne Regelungen oder Formulierungen dieses Haftungsausschlusses unwirksam sein oder werden, bleiben die übrigen Regelungen in ihrem Inhalt und ihrer Gültigkeit hiervon unberührt.</p>\n      </section>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      }
+    ]
+  },
+  {
+    "slug": "ueber-uns",
+    "title": "Über uns",
+    "description": "Erfahren Sie alles über das Leitbild, die Entstehungsgeschichte seit 2002, die Satzung, Räumlichkeiten und Spendenmöglichkeiten des Lernzirkel Ludwigshafen e.V.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": null,
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Über uns – Bildung, Integration & gesellschaftliche Verantwortung",
+          "eyebrow": "Lernzirkel Ludwigshafen e.V. · Seit 2002",
+          "subtitle": "Seit über zwei Jahrzehnten engagieren wir uns im Herzen von Ludwigshafen für Chancengleichheit, qualifizierte Sprachausbildung (BAMF & telc), gezielte Lernförderung (BuT) und ein solidarisches Miteinander aller Kulturen."
+        },
+        "design": {
+          "padding": "py-20",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "STATS",
+        "content": {
+          "items": [
+            {
+              "label": "Gegründet als gemeinnütziger Verein",
+              "number": "2002"
+            },
+            {
+              "label": "Nationen & Kulturen vereint",
+              "number": "25+",
+              "suffix": ""
+            },
+            {
+              "label": "Moderne Räume auf 2 Etagen",
+              "number": "12"
+            },
+            {
+              "label": "Gemeinnützig & unabhängig",
+              "number": "100",
+              "suffix": "%"
+            }
+          ]
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "Target",
+              "badge": "Werte & Vision",
+              "title": "Unser Leitbild & Profil",
+              "linkUrl": "/ueber-uns/leitbild",
+              "linkText": "Leitbild lesen",
+              "description": "Werte, Vision, Chancengleichheit und soziale Verantwortung seit 2002 im Dienst der Menschen in Ludwigshafen."
+            },
+            {
+              "icon": "Lightbulb",
+              "badge": "Geschichte seit 2002",
+              "title": "Entstehung und Intention",
+              "linkUrl": "/ueber-uns/philosophie",
+              "linkText": "Geschichte entdecken",
+              "description": "Von der Eltern- und Bürgerinitiative zum anerkannten Bildungsträger mit 12 Räumen und Menschen aus über 25 Nationen."
+            },
+            {
+              "icon": "FileText",
+              "badge": "Rechtliche Grundlagen",
+              "title": "Satzung & Organisation",
+              "linkUrl": "/ueber-uns/satzung",
+              "linkText": "Satzung aufrufen",
+              "description": "Gemeinnützigkeit nach § 52 AO, Vereinsregister beim Amtsgericht Ludwigshafen und transparente Vereinsstruktur."
+            },
+            {
+              "icon": "Camera",
+              "badge": "Einblicke vor Ort",
+              "title": "Bildergalerie & Räumlichkeiten",
+              "linkUrl": "/ueber-uns/galerie",
+              "linkText": "Zur Fotogalerie",
+              "description": "Erkunden Sie unsere 12 modernen Unterrichtsräume, die Bibliothek und den zentralen Standort am Ludwigsplatz 9a."
+            },
+            {
+              "icon": "Heart",
+              "badge": "Zukunft schenken",
+              "title": "Spenden & Unterstützen",
+              "linkUrl": "/spenden",
+              "linkText": "Jetzt unterstützen",
+              "description": "Helfen Sie mit, Bildungschancen für benachteiligte Kinder zu sichern. Werden Sie Fördermitglied oder spenden Sie gezielt."
+            },
+            {
+              "icon": "Building2",
+              "badge": "Team & Struktur",
+              "title": "Organigramm & Team",
+              "linkUrl": "/ueber-uns/organigramm",
+              "linkText": "Organigramm ansehen",
+              "description": "Die organisatorische Aufteilung unseres Vereins in Geschäftsführung, Pädagogik, Sprachbereich und Verwaltung."
+            }
+          ],
+          "title": "Unsere Angebote & Struktur zu „Über uns\"",
+          "columns": 3,
+          "eyebrow": "Bereiche & Themen im Überblick"
+        },
+        "design": {
+          "padding": "py-16",
+          "backgroundColor": "#f9fafb"
+        },
+        "order": 2
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"max-w-5xl mx-auto space-y-10\">\n\n      <section class=\"bg-white rounded-3xl p-8 md:p-12 border border-gray-200\">\n        <span class=\"inline-block px-3.5 py-1 bg-sky-100 text-sky-800 font-bold rounded-full text-xs uppercase tracking-wider mb-3\">Unser Profil & Werte</span>\n        <h2 class=\"text-2xl md:text-3xl font-extrabold text-gray-900 mb-3\">Unser Leitbild – Chancengleichheit und Vielfalt als Auftrag</h2>\n        <p class=\"text-gray-600 text-sm md:text-base leading-relaxed mb-6\">\n          Mit unseren Angeboten wollen wir unserer gesellschaftlichen Verantwortung in Ludwigshafen und in der Region gerecht werden.\n          Denn nur wenn Menschen ausreichend Möglichkeiten geboten werden, ihre Stärken und Potenziale zu entfalten, können sie aktiv am gesellschaftlichen Leben teilhaben.\n        </p>\n        <div class=\"grid grid-cols-1 md:grid-cols-3 gap-4 mb-6\">\n          <div class=\"p-5 rounded-2xl bg-slate-50 border border-slate-200/80\">\n            <h4 class=\"font-bold text-gray-900 text-sm mb-1\">Chancengleichheit & Vielfalt</h4>\n            <p class=\"text-xs text-gray-600 leading-relaxed\">Unsere Angebote stehen grundsätzlich allen Kindern, Jugendlichen und Erwachsenen offen – unabhängig von Herkunft, Religion, Status oder Vorbildung.</p>\n          </div>\n          <div class=\"p-5 rounded-2xl bg-slate-50 border border-slate-200/80\">\n            <h4 class=\"font-bold text-gray-900 text-sm mb-1\">Qualitätssicherung</h4>\n            <p class=\"text-xs text-gray-600 leading-relaxed\">Als lernende Organisation reflektieren wir unser Handeln fortlaufend durch Qualitätsaudits, Evaluationen und Feedback unserer Kursteilnehmer.</p>\n          </div>\n          <div class=\"p-5 rounded-2xl bg-slate-50 border border-slate-200/80\">\n            <h4 class=\"font-bold text-gray-900 text-sm mb-1\">Wirtschaftlichkeit</h4>\n            <p class=\"text-xs text-gray-600 leading-relaxed\">Effektiver Einsatz von Fördermitteln. Gemeinnützige Angebote werden umgesetzt, auch wenn sie betriebswirtschaftlich keine hohen Erträge erwarten lassen.</p>\n          </div>\n        </div>\n        <div class=\"p-4 rounded-2xl bg-sky-50/60 border border-sky-200 text-xs text-sky-900\">\n          Anerkannter Träger für BAMF-Integrationskurse und lizenziertes telc Sprachprüfungszentrum. <a href=\"/ueber-uns/leitbild\" class=\"font-semibold underline\">Vollständiges Leitbild lesen →</a>\n        </div>\n      </section>\n\n      <section class=\"bg-white rounded-3xl p-8 md:p-12 border border-gray-200\">\n        <span class=\"inline-block px-3.5 py-1 bg-amber-100 text-amber-800 font-bold rounded-full text-xs uppercase tracking-wider mb-3\">Unsere Geschichte & Philosophie</span>\n        <h2 class=\"text-2xl md:text-3xl font-extrabold text-gray-900 mb-3\">Entstehung und Intention des Lernzirkel e.V.</h2>\n        <p class=\"text-gray-600 text-sm leading-relaxed mb-3\">\n          Entstanden im <strong>Januar 2002</strong> aus einer Privatinitiative engagierter Eltern, Pädagogen, Studenten und Sozialarbeiter hat sich der Verein rasch zu einem unverzichtbaren Knotenpunkt für Bildung und Integration in Ludwigshafen entwickelt.\n        </p>\n        <p class=\"text-gray-600 text-sm leading-relaxed mb-4\">\n          Nach dem Umzug im Januar 2011 an den Ludwigsplatz 9a wurden aus ursprünglich 3 kleinen Räumen mittlerweile <strong>12 voll ausgestattete Unterrichtsräume</strong>. Im Jahr 2022 konnte eine komplette zweite Etage angemietet werden, um den steigenden Bedarf in der Erwachsenenbildung und bei telc Sprachprüfungen abzudecken.\n        </p>\n        <a href=\"/ueber-uns/philosophie\" class=\"inline-flex items-center px-5 py-2.5 bg-amber-600 hover:bg-amber-700 text-white font-semibold text-xs rounded-xl transition\">Vollständige Entstehungsgeschichte lesen →</a>\n      </section>\n\n      <section class=\"bg-white rounded-3xl p-8 md:p-12 border border-gray-200\">\n        <span class=\"inline-block px-3.5 py-1 bg-indigo-100 text-indigo-800 font-bold rounded-full text-xs uppercase tracking-wider mb-3\">Satzung & Struktur</span>\n        <h2 class=\"text-2xl md:text-3xl font-extrabold text-gray-900 mb-3\">Satzung und Vereinsorganisation</h2>\n        <p class=\"text-gray-600 text-sm leading-relaxed mb-3\">\n          Der Vereinszweck (§ 2) ist nicht auf wirtschaftlichen Geschäftsbetrieb ausgerichtet. Wir unterstützen Schüler und Eltern bei Bildungs-, Erziehungs- und Integrationsfragen und setzen uns für den Abbau von Vorurteilen ein.\n        </p>\n        <p class=\"text-gray-600 text-sm leading-relaxed mb-4\">\n          Die Vereinsorgane bestehen aus der Mitgliederversammlung und dem ehrenamtlichen Vorstand, unterstützt durch zwei gewählte Kassenprüfer zur Sicherstellung höchster Transparenz bei der Verwendung von Mitteln.\n        </p>\n        <div class=\"flex flex-wrap gap-3\">\n          <a href=\"/ueber-uns/satzung\" class=\"inline-flex items-center px-5 py-2.5 bg-indigo-700 hover:bg-indigo-800 text-white font-semibold text-xs rounded-xl transition\">Satzung (§§ 1–10) im Detail ansehen</a>\n          <a href=\"/ueber-uns/organigramm\" class=\"inline-flex items-center px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-xs rounded-xl transition\">Organigramm ansehen</a>\n        </div>\n      </section>\n\n      <section class=\"bg-white rounded-3xl p-8 md:p-12 border border-gray-200\">\n        <div class=\"flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6\">\n          <div>\n            <span class=\"inline-block px-3.5 py-1 bg-emerald-100 text-emerald-800 font-bold rounded-full text-xs uppercase tracking-wider mb-2\">Einblicke vor Ort</span>\n            <h2 class=\"text-2xl md:text-3xl font-extrabold text-gray-900\">Bildergalerie & Räumlichkeiten</h2>\n            <p class=\"text-gray-600 text-sm mt-1\">Zentral am Ludwigsplatz 9a gelegen – moderne Ausstattung für eine angenehme Lernatmosphäre.</p>\n          </div>\n          <a href=\"/ueber-uns/galerie\" class=\"text-xs font-bold text-emerald-700 hover:text-emerald-900 bg-emerald-50 hover:bg-emerald-100 px-4 py-2 rounded-xl transition shrink-0\">Alle Fotos in der Galerie →</a>\n        </div>\n        <div class=\"grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4\">\n        <div class=\"rounded-2xl overflow-hidden border border-gray-200 bg-slate-100\">\n          <img src=\"https://lernzirkel-online.de/wp-content/uploads/2016/09/DSC07796-1024x512.jpg\" alt=\"Haupteingang & Empfang\" class=\"w-full h-40 object-cover\" />\n          <div class=\"p-3\">\n            <h5 class=\"font-bold text-xs text-gray-900\">Haupteingang & Empfang</h5>\n            <p class=\"text-[11px] text-gray-500 mt-0.5\">Ludwigsplatz 9a, 67059 Ludwigshafen</p>\n          </div>\n        </div>\n        <div class=\"rounded-2xl overflow-hidden border border-gray-200 bg-slate-100\">\n          <img src=\"https://lernzirkel-online.de/wp-content/uploads/2016/09/durchLudwigsplatz2-1024x768.jpeg\" alt=\"Zentrale Innenstadtlage\" class=\"w-full h-40 object-cover\" />\n          <div class=\"p-3\">\n            <h5 class=\"font-bold text-xs text-gray-900\">Zentrale Innenstadtlage</h5>\n            <p class=\"text-[11px] text-gray-500 mt-0.5\">Beste Erreichbarkeit mit Bus & Bahn</p>\n          </div>\n        </div>\n        <div class=\"rounded-2xl overflow-hidden border border-gray-200 bg-slate-100\">\n          <img src=\"https://lernzirkel-online.de/wp-content/uploads/2016/09/Bibliothek-1024x768.jpeg\" alt=\"Bibliothek & Selbstlernbereich\" class=\"w-full h-40 object-cover\" />\n          <div class=\"p-3\">\n            <h5 class=\"font-bold text-xs text-gray-900\">Bibliothek & Selbstlernbereich</h5>\n            <p class=\"text-[11px] text-gray-500 mt-0.5\">Ruhiger Raum für Recherche & Vertiefung</p>\n          </div>\n        </div>\n        <div class=\"rounded-2xl overflow-hidden border border-gray-200 bg-slate-100\">\n          <img src=\"https://lernzirkel-online.de/wp-content/uploads/2016/09/Empfang-1024x768.jpeg\" alt=\"Beratung & Kundenbereich\" class=\"w-full h-40 object-cover\" />\n          <div class=\"p-3\">\n            <h5 class=\"font-bold text-xs text-gray-900\">Beratung & Kundenbereich</h5>\n            <p class=\"text-[11px] text-gray-500 mt-0.5\">Persönliche Einstufung & Betreuung</p>\n          </div>\n        </div>\n        </div>\n        <div class=\"mt-6 pt-4 border-t border-gray-100 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500\">\n          <span>Ludwigsplatz 9a, 67059 Ludwigshafen am Rhein (Eingang Ludwigsplatz & Bismarckstraße)</span>\n          <a href=\"/ueber-uns/raeumlichkeiten\" class=\"text-sky-700 font-semibold hover:underline\">Detaillierte Raumübersicht & Anfahrt →</a>\n        </div>\n      </section>\n\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-4",
+          "backgroundColor": "#f9fafb"
+        },
+        "order": 3
+      },
+      {
+        "type": "BANNER",
+        "content": {
+          "title": "Spenden & Unterstützen – Werden Sie Teil unserer Mission",
+          "eyebrow": "Bildungschancen für alle",
+          "subtitle": "Bildung darf keine Frage der sozialen Herkunft sein. Als gemeinnütziger Träger setzen wir Spenden und Mitgliedsbeiträge gezielt dafür ein, Kindern und Familien aus Ludwigshafen kostenlose Lernförderung, Prüfungsgebühren und Unterrichtsmaterialien zu ermöglichen.",
+          "buttonLink": "/spenden",
+          "buttonText": "Jetzt Spenden & Fördermitglied werden",
+          "secondaryButtonLink": "/kontakt",
+          "secondaryButtonText": "Kontakt für Kooperationen"
+        },
+        "design": {
+          "padding": "py-16",
+          "minHeight": "min-h-[320px]",
+          "textAlign": "text-left",
+          "textColor": "#ffffff",
+          "backgroundColor": "#8A1C29"
+        },
+        "order": 4
+      },
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "Phone",
+              "title": "Haben Sie Fragen zu unseren Angeboten oder unserem Verein?",
+              "linkUrl": "/kontakt",
+              "linkText": "Kontaktformular",
+              "description": "Besuchen Sie uns persönlich am Ludwigsplatz 9a oder rufen Sie uns direkt an (Mo–Fr: 09:00–17:00 Uhr). Telefon: <a href=\"tel:062130737271\">0621 30737271</a>"
+            }
+          ],
+          "columns": 1
+        },
+        "design": {
+          "padding": "py-10",
+          "backgroundColor": "bg-white"
+        },
+        "order": 5
+      }
+    ]
+  },
+  {
+    "slug": "ueber-uns/leitbild",
+    "title": "Leitbild des Lernzirkel Ludwigshafen e.V.",
+    "description": "Leitbild, Werte, Ziele und gesellschaftliche Verantwortung des gemeinnützigen Vereins Lernzirkel Ludwigshafen e.V. seit 2002.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "ueber-uns",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Unser Leitbild",
+          "eyebrow": "Lernzirkel Ludwigshafen e.V.",
+          "subtitle": "Der Lernzirkel Ludwigshafen e.V. wurde im Januar 2002 als gemeinnütziger Verein in Ludwigshafen am Rhein gegründet. Seit seiner Gründung bietet der Verein vielfältige Angebote für Kinder, Jugendliche und Erwachsene an."
+        },
+        "design": {
+          "padding": "py-20 md:py-32",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "TEXT",
+        "content": {
+          "text": "<p>Damit begegnen wir der Nachfrage in den Bereichen Kinder- und Jugendarbeit, Elternarbeit, Grundbildung für Erwachsene sowie Erziehungs- und Bildungsarbeit in der Metropolregion Rhein-Neckar.</p>",
+          "title": "Unsere Angebote",
+          "eyebrow": "Über Uns"
+        },
+        "design": {
+          "padding": "pt-16 pb-8",
+          "textAlign": "text-center",
+          "backgroundColor": "#ffffff"
+        },
+        "order": 1
+      },
+      {
+        "type": "FEATURES",
+        "content": {
+          "items": [
+            {
+              "icon": "User",
+              "text": "<ul><li>Intensive Nachhilfe in kleinen Gruppen oder im Einzelunterricht</li><li>Gezielte Vorbereitung auf Klassenarbeiten und Prüfungen</li><li>Hausaufgabenbetreuung</li><li>Freizeitangebote, Mentoring und Ferienprogramme</li></ul>",
+              "title": "Kinder- und Jugendarbeit"
+            },
+            {
+              "icon": "CheckCircle2",
+              "text": "<ul><li>BAMF-Integrationskurse</li><li>Landesgeförderte Sprachkurse</li><li>ESF-Plus-Alphabetisierungs- und Grundbildungskurse</li><li>telc-Prüfungen</li><li>Beratung durch den Migrationsfachdienst</li></ul>",
+              "title": "Erwachsenenbildung"
+            },
+            {
+              "icon": "Heart",
+              "text": "<ul><li>Patenschaftsprojekt „Menschen stärken Menschen“</li><li>Sprachcafé</li><li>Projekte für Ehrenamtliche und Demokratiebildung</li></ul>",
+              "title": "Kulturelle und soziale Projekte"
+            }
+          ]
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "#fbfbfb"
+        },
+        "order": 2
+      },
+      {
+        "type": "TEXT",
+        "content": {
+          "text": "\n            <h3 class=\"text-2xl font-bold mb-4 text-[#0F4761]\">Unser Selbstverständnis und unsere Ziele</h3>\n            <p class=\"mb-4\">Mit unseren Angeboten wollen wir unserer gesellschaftlichen Verantwortung in Ludwigshafen und in der Region gerecht werden. Denn nur wenn Kindern, Jugendlichen und Erwachsenen ausreichend Möglichkeiten geboten werden, ihre Stärken und Potenziale zu entwickeln und bestehende Defizite abzubauen, können sie aktiv am gesellschaftlichen Leben teilhaben und ihren Beitrag zu einem friedlichen Miteinander leisten.</p>\n            <p class=\"mb-4\">Im Bereich der Erwachsenenbildung bieten wir Angebote an, die gezielt die Interessen und Bedürfnisse von Frauen, Jugendlichen, Eltern sowie Bürgerinnen und Bürgern mit und ohne Migrationshintergrund berücksichtigen. Dabei ist uns wichtig, dass der Zugang zu Bildungsangeboten allen Bevölkerungsgruppen, insbesondere auch sozial benachteiligten Teilnehmerinnen und Teilnehmern, ermöglicht wird.</p>\n            <p class=\"mb-4\">Der Lernzirkel Ludwigshafen e.V. steht Personen und Institutionen in Fragen der Bildung und Weiterbildung beratend zur Verfügung.</p>\n            <p class=\"mb-10\">Ausgangspunkt unserer Angebote sind aktuelle gesellschaftliche Entwicklungen. Dementsprechend reagieren wir auf politische, soziale, kulturelle sowie bildungs- und arbeitsmarktpolitische Veränderungen. Wir entwickeln und verbessern unser Angebot kontinuierlich weiter und orientieren uns dabei an den Bedarfen und der Nachfrage vor Ort.</p>\n\n            <h3 class=\"text-2xl font-bold mb-4 text-[#0F4761]\">Wirtschaftlichkeit und Kundenorientierung</h3>\n            <p class=\"mb-4\">Wirtschaftlichkeit bedeutet für uns, die zur Verfügung stehenden finanziellen Mittel möglichst effektiv und effizient einzusetzen und gleichzeitig neue Aufgabenfelder zu erschließen, die für die Gesellschaft von Bedeutung sind.</p>\n            <p class=\"mb-4\">Wirtschaftlichkeit bedeutet für uns jedoch nicht, ausschließlich Angebote durchzuführen, die einen wirtschaftlichen Erfolg versprechen. Bildungs-, sozial- oder gesellschaftspolitisch wichtige Angebote können ebenfalls umgesetzt werden, auch wenn sie aus rein betriebswirtschaftlicher Sicht keine hohen Erträge erwarten lassen.</p>\n            <p class=\"mb-4\">Mit Kundenorientierung und Qualitätsbewusstsein arbeitet der Lernzirkel Ludwigshafen e.V. für Bildung und Weiterbildung in Ludwigshafen und der Metropolregion Rhein-Neckar und leistet damit einen Beitrag zur gesellschaftlichen Teilhabe und Lebensqualität der Bürgerinnen und Bürger.</p>\n            <p class=\"mb-10\">Insbesondere im Bereich der beruflichen Bildung und Weiterbildung orientiert der Lernzirkel Ludwigshafen e.V. seine Angebote an den aktuellen Anforderungen des Ausbildungs- und Arbeitsmarktes.</p>\n\n            <h3 class=\"text-2xl font-bold mb-4 text-[#0F4761]\">Qualitätssicherung und kontinuierliche Verbesserung</h3>\n            <p class=\"mb-4\">Wir arbeiten nach den Grundsätzen der Qualitätssicherung. Unser Qualitätsmanagementsystem erstreckt sich insbesondere auf Service, Beratung, Programmplanung, Angebotsentwicklung, Fortbildung sowie regelmäßige Evaluationen.</p>\n            <p class=\"mb-10\">Wir verstehen uns als lernende Organisation, die ihr eigenes Handeln regelmäßig durch Evaluationen und Qualitätsaudits reflektiert und ihre Angebote und Prozesse im Interesse der Teilnehmerinnen und Teilnehmer kontinuierlich weiterentwickelt.</p>\n\n            <div class=\"flex flex-col sm:flex-row items-start gap-5 mb-10\">\n              <img src=\"/images/certqua-azav-siegel.png\" alt=\"CERTQUA-Siegel: Qualitätsmanagement, zugelassener Träger nach AZAV\" width=\"150\" height=\"76\" class=\"shrink-0 mx-auto sm:mx-0\" />\n              <div>\n                <h3 class=\"text-2xl font-bold mb-4 text-[#0F4761]\">Unser Qualitätsversprechen</h3>\n                <p class=\"mb-4\">Der Lernzirkel Ludwigshafen e.V. ist im Besitz des CERTQUA-Zertifikats und als Bildungsträger nach AZAV (Akkreditierungs- und Zulassungsverordnung Arbeitsförderung) des Bundesministeriums für Arbeit und Soziales zugelassen. Auch unsere Bildungs- und Coachingangebote sind nach AZAV zertifiziert.</p>\n                <p>Unsere Qualitätsstandards werden regelmäßig durch die Fachkundige Stelle CERTQUA überprüft.</p>\n              </div>\n            </div>\n\n            <h3 class=\"text-2xl font-bold mb-4 text-[#0F4761]\">Chancengleichheit und Vielfalt</h3>\n            <p class=\"mb-4\">Die Angebote des Vereins richten sich an alle Kinder, Jugendlichen und Erwachsenen, unabhängig von Geschlecht, nationaler, ethnischer, religiöser, kultureller oder sozialer Herkunft.</p>\n            <p class=\"mb-4\">Unsere Bildungsangebote stehen grundsätzlich allen geeigneten Teilnehmerinnen und Teilnehmern offen. Eine zielgruppenspezifische Ausrichtung einzelner Angebote ist möglich, wenn dies aufgrund der jeweiligen Konzeption oder Förderbedingungen vorgesehen ist.</p>\n            <p class=\"mb-4\">Bei der Planung und Durchführung unserer Angebote achten wir auf Chancengleichheit, Vielfalt und einen respektvollen Umgang miteinander.</p>\n            <p class=\"mb-10\">Bei der Planung von Kursen und Bildungsangeboten berücksichtigen wir nach Möglichkeit familienfreundliche Rahmenbedingungen und Kurszeiten für Teilnehmerinnen und Teilnehmer sowie für unsere Mitarbeiterinnen und Mitarbeiter.</p>\n\n            <h3 class=\"text-2xl font-bold mb-4 text-[#0F4761]\">Gesellschaftliche Verantwortung</h3>\n            <p class=\"mb-4\">Wir sehen unsere Aufgabe nicht nur darin, Menschen bei Bildungsfragen und alltäglichen Herausforderungen zu unterstützen. Darüber hinaus engagieren wir uns im sozialen und gesellschaftlichen Bereich und möchten Menschen dazu ermutigen, Verantwortung für sich selbst und ihre Mitmenschen zu übernehmen.</p>\n            <p class=\"mb-10\">Unser Ziel ist es, durch Bildung, Beratung, Unterstützung und gesellschaftliches Engagement die persönliche Entwicklung, Chancengleichheit und gesellschaftliche Teilhabe der Menschen in Ludwigshafen und der Metropolregion Rhein-Neckar nachhaltig zu fördern.</p>\n\n            <div class=\"mt-8 pt-8 border-t border-gray-200\">\n              <p class=\"italic text-gray-500\">Ludwigshafen am Rhein, 13.08.2026<br><strong class=\"not-italic text-gray-900\">Lernzirkel Ludwigshafen e.V.</strong></p>\n            </div>\n          "
+        },
+        "design": {
+          "padding": "py-16",
+          "containerWidth": "max-w-4xl",
+          "backgroundColor": "#ffffff"
+        },
+        "order": 3
+      }
+    ]
+  },
+  {
+    "slug": "ueber-uns/philosophie",
+    "title": "Entstehung und Intension des Lernzirkel Ludwigshafen e.V.",
+    "description": "Geschichte, Entstehung und Leitidee des Lernzirkel Ludwigshafen e.V.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "ueber-uns",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Entstehung und Intension des Lernzirkel Ludwigshafen e.V.",
+          "eyebrow": "Unsere Geschichte"
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"max-w-4xl mx-auto space-y-10\">\n      <section>\n        <h3 class=\"text-2xl font-bold mt-8 mb-4\">Der gemeinnützige Verein</h3>\n        <p class=\"text-lg leading-relaxed\">\n          Entstanden aus einer Privatinitiative engagierter Eltern, Studenten, Pädagogen sowie Sozialarbeitern und ehrenamtlichen Bürgern der Stadt im <strong>Januar 2002</strong> hat sich „der Lernzirkel\" (wie er mittlerweile von allen gekürzt bezeichnet wird) schnell zu einem Knotenpunkt für bildungsnahe, als auch bildungsferne Bürger entwickelt.\n        </p>\n      </section>\n\n      <section>\n        <h3 class=\"text-2xl font-bold mt-4 mb-4\">Ein Ort des Lernens und interkulturellen Austausches</h3>\n        <p class=\"leading-relaxed\">\n          Sowohl in der Jugendarbeit als auch in der Erwachsenenbildung hat er sich von Jahr zu Jahr weiter entwickelt. Nach dem Umzug des Vereins im Januar 2011 sind aus ehemals 3 nun mittlerweile 12 Unterrichtsräume geworden. Im Jahr 2022 konnte zu den bestehenden Räumlichkeiten eine vollständige zweite Etage angemietet werden. Diese dienen vor allem dem Ausbau der Erwachsenenbildung.\n        </p>\n      </section>\n\n      <div class=\"bg-gray-50 p-8 rounded-xl border border-gray-100\">\n        <h4 class=\"text-xl font-bold mb-4\">Wir betreuen Menschen aus über 25 Ländern</h4>\n        <p class=\"mb-0\">\n          Unser Team bestehend aus ehrenamtlichen Helfern, Pädagogen, Dozenten und Studenten gibt jeden Tag sein Bestes, um den Menschen, die unsere Hilfe suchen, ein Weiterkommen zu sichern. Das Angebot ist offen und richtet sich an alle Menschen, die wir auf ihrem Weg in eine bessere Zukunft verhelfen wollen.\n        </p>\n      </div>\n\n      <section>\n        <h3 class=\"text-2xl font-bold mt-4 mb-4\">Die Schwerpunkte unserer Arbeit</h3>\n        <p class=\"leading-relaxed mb-4\">\n          Die Schwerpunkte unserer Arbeit bestehen heute in der <strong>Jugendarbeit, Erwachsenenbildung und in sozialen Projekten</strong>. Sowohl im Bereich der Nachhilfe als auch in der Sprachausbildung ist der Lernzirkel eine wichtige Stütze des Ludwigshafener Bildungswesens geworden.\n        </p>\n        <p class=\"leading-relaxed\">\n          Auch das Engagement innerhalb verschiedenster kultureller und sozialer Projekte zeigt den hohen Stellenwert, den sich der Verein nach nun fast zwanzigjährigem Bestehen erarbeitet hat.\n        </p>\n      </section>\n\n      <section class=\"border-t border-gray-200 pt-8\">\n        <h3 class=\"text-2xl font-bold mb-4\">Historie</h3>\n        <ul class=\"list-disc pl-6 space-y-1\">\n          <li>Lernzirkel wurde im Januar 2002 als gemeinnütziger, d.h. nicht gewinnorientierter Verein gegründet.</li>\n          <li>Die Kurse begannen am 14.09.2002.</li>\n          <li>Eröffnung einer Filiale im Stadtteil Oggersheim zur Beginn des Schuljahres 2005-2006 (2015 geschlossen).</li>\n          <li>Umzug des Vereins im Januar 2011, Ausbau von 3 auf 12 Unterrichtsräume.</li>\n          <li>Anmietung einer vollständigen zweiten Etage im Jahr 2022 zum Ausbau der Erwachsenenbildung.</li>\n        </ul>\n      </section>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      }
+    ]
+  },
+  {
+    "slug": "ueber-uns/satzung",
+    "title": "Satzung & Organisation",
+    "description": "Rechtliche Grundlagen, Vereinsstruktur, Gemeinnützigkeit und Organisation des Lernzirkel Ludwigshafen e.V.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "ueber-uns",
+    "sections": [
+      {
+        "type": "TEXT",
+        "content": {
+          "text": "<p>\n§ 1 Name und Sitz:\n(1) Der Verein führt den Namen „Lernzirkel Ludwigshafen e.V.“\n(2) Der Verein hat seinen Sitz in Ludwigshafen.\n(3) Der Verein soll in das Vereinsregister beim Amtsgericht Ludwigshafen eingetragen werden.\n§ 2 Zweck des Vereins:\n(1) Der Zweck des Vereins ist nicht auf wirtschaftlichen Geschäftsbetrieb ausgerichtet. Der Verein hat sich zum Ziel gesetzt, Schülern und Eltern bei deren Bildungs-, Erziehungs- und sozialen Problemen zu helfen.\n(2) Um gegenseitige Vorurteile abzubauen, setzt sich der Verein für mehr Toleranz zwischen den Menschen untereinander ein. Ein weiteres Ziel ist die Förderung der Integration der in Deutschland lebender Mitbürger.\n(3) Der Verein verfolgt seine Vereinszwecke unter anderem dadurch, dass er\n– Gründung und Betrieb von Schulen und schulischen Einrichtungen in privater Trägerschaft\n– Gründung und Betrieb von gemeinnützigen Bildungseinrichtungen\n– Nachhilfe- und Stützkurse für Schüler und Erwachsene\n– Seminare, Tagungen und sportliche Veranstaltungen\n– Kultur-, Volks- und Elternabende,\n– Schüler- und Studentenaustauschprogramme\n– Schüler- und Studienreisen\n– Straßenfeste\norganisiert und durchführt.\n\n(4) Um die deutschen Sprachkenntnisse der Mitbürger und Bürger zu erweitern, bietet der Verein Sprachkurse an.\n(5) Der Verein kann im Rahmen der Möglichkeiten Stipendien an Schüler und Studenten vergeben.\n(6) Der Verein ist politisch ungebunden und neutral.\n(7) Für die Erfüllung dieser Zwecke sollen Beiträge/Umlagen, Spenden, Zuschüsse und sonstige Zuwendungen eingesetzt werden.\n§ 3 Gemeinnützigkeit des Vereins:\n(1) Der Verein ist gemeinnützig und verfolgt ausschließlich und unmittelbar gemeinnützige Zwecke im Sinne des Abschnitts „steuerbegünstigte Zwecke“ der Abgabenordnung (§§ 51 bis 68 AO) in der jeweils gültigen Fassung.\n(2) Der Verein ist selbstlos tätig; er verfolgt keine eigenwirtschaftlichen Zwecke. Die Mittel des Vereins dürfen nur für satzungsmäßige Zwecke verwendet werden. Mitglieder erhalten keine Zuwendungen aus Mitteln des Vereins. Es darf keine Person durch Ausgaben, die dem Zwecke des Vereins fremd sind oder durch unverhältnismäßig hohe Vergütung begünstigt werden.\n§ 4 Geschäftsjahr:\nDas Geschäftsjahr ist das Kalenderjahr.\n§ 5 Mitgliedschaft:\n(1) Mitglied des Vereins kann jede voll geschäftsfähige, natürliche Person und juristische Person werden. Der Antrag auf Aufnahme in den Verein ist schriftlich an den Vorstand zu richten, der über die Aufnahme entscheidet.\nEs gibt zwei Formen der Mitgliedschaft:\n(a) Ordentliches Mitglied\n(b) Fördermitglied\nDer Antragsteller kann bei der Aufnahme zur Mitgliedschaft zwischen den beiden Formen wählen. Als Fördermitglied unterstützt er mit seinen Beiträgen die\nAktivitäten des Vereins. Zur Mitgliederversammlung werden nur die ordentlichen Mitglieder eingeladen.\n\n(2) Der Mitgliedsbeitrag wird durch die Mitgliederversammlung festgesetzt.\n(3) Die Mitgliedschaft endet\na) durch den Tod – bei juristischen Personen – durch Auflösung\nb) durch Austritt\nc) durch Ausschluss\nDer Austritt aus dem Verein erfolgt durch schriftliche Erklärung gegenüber dem Vorstand mit einer Frist von drei Monaten. Das Schriftformerfordernis ist Voraussetzung für die Wirksamkeit der Austrittserklärung.\nWenn ein Mitglied gegen die Ziele und Interessen des Vereins schwer verstoßen hat oder trotz Mahnung mit dem Beitrag für drei Monate im Rückstand bleibt, so kann es mit dem Beschluss vom Vorstand mit sofortiger Wirkung ausgeschlossen werden. Dem Mitglied muss vor Beschlussfassung Gelegenheit zur Rechtfertigung bzw. zur Stellungnahme gegeben werden.\nBis zur Entscheidung der Mitgliederversammlung ruhen die Rechte des Mitgliedes.\n§ 6 Organe des Vereins:\nDie Organe des Vereins sind:\na) Mitgliederversammlung\nb) Der Vorstand\n§ 7 Die Mitgliederversammlung:\n(1) Einmal im Jahr findet mindestens eine ordentliche Mitgliederversammlung statt. Sie ist vom Vorsitzenden einzuberufen. Die Einberufung erfolgt mindestens vierzehn Tage zuvor, schriftlich unter Angabe der Tagesordnung\n(2) Die Aufgaben der Mitgliederversammlung sind insbesondere:\na) Die Wahl des Vorstandes\nb) Entgegennahme des Jahres- und Kassenberichtes\nc) Entlastung des Vorstandes\nd) Wahl der Rechnungsprüfer\ne) Beschlussfassung über Anträge\nf) Entscheidung über die Berufung eines ausgeschlossenen Mitgliedes\ng) Änderung der Satzung\nh) Auflösung des Vereines\ni) Festlegung des Mitgliedsbeitrages\n(3) Die Mitgliederversammlung wird von dem Vorsitzenden geleitet.\n(4) Die Beschlüsse werden mit einfacher Mehrheit gefasst. Für Satzungsänderungen ist eine Mehrheit von ¾ der erschienenen Mitglieder erforderlich.\n(5) Über den Ablauf der Versammlung ist ein Protokoll zu führen, das vom Schriftführer und dem Vorsitzenden zu unterschreiben ist.\n(6) Der Vorstand hat das Recht, bei Bedarf jederzeit eine Mitgliederversammlung einzuberufen, wenn er dies im Interesse des Vereins für erforderlich hält. Ferner ist eine Mitgliederversammlung einzuberufen, wenn 1/3 der Mitglieder die Einberufung schriftlich und unter Angabe des Zwecks und der Gründe verlangen.\n§ 8 Der Vorstand:\n(1) Der Vorstand wird von der Mitgliederversammlung auf die Dauer von zwei Jahren gewählt. Die Wahl ist nicht geheim. Auf Wunsch eines Mitgliedes kann die Wahl auch geheim durchgeführt werden. Gewählt ist, wer die einfache Mehrheit der Stimmen erhält.\n(2) Der Vorstand besteht aus dem ersten Vorsitzenden, seinem Stellvertreter, dem Schriftführer und dem Kassierer sowie weiteren nicht stimmberechtigten Beisitzern, deren Anzahl nach den Erfordernissen durch den Vorstand bestimmt werden.\n(3) Der Vorsitzende wird vom stellvertretenden Vorsitzenden vertreten.\n(4) Der Vorsitzende, der stellvertretende Vorsitzende, Schriftführer und der Kassierer sind Vorstand im Sinne § 26 BGB. Vertretungsberechtigt sind immer jeweils 2 Vorstandsmitglieder zusammen.\n(5) Die unbegrenzte Wiederwahl von Vorstandsmitgliedern ist zulässig. Nach Fristablauf bleiben die Vorstandsmitglieder bis zum Amtsantritt ihrer Nachfolger im Amt.\n(6) Scheidet ein Vorstandsmitglied vorzeitig aus dem Amt aus, ist der Restvorstand befugt, bis zur Neubestellung durch die nächste Mitgliederversammlung ein Ersatzmitglied zu bestellen.\n(7) Der Vorstand kann für die Geschäfte der laufenden Verwaltung einen Geschäftsführer bestellen. Dieser ist berechtigt, an den Sitzungen des Vorstandes mit beratender Stimme teilzunehmen.\n(8) Vorstandssitzungen finden jährlich zweimal alle sechs Monate statt gegebenenfalls auch öfters bei Bedarf. Die Einladung zur Vorstandssitzungen erfolgt durch den Vorsitzenden, bei dessen Verhinderung durch den stellvertretenden Vorsitzenden, schriftlich unter Einhaltung einer Einladungsfrist von 14 Tagen. Vorstandssitzungen sind beschlussfähig, wenn satzungsgemäß eingeladen wurde und mindestens drei Vorstandsmitglieder – darunter der Vorsitzende oder der stellvertretenden Vorsitzende – anwesend sind.\n(9) Beschlüsse des Vorstandes können bei Eilbedürftigkeit schriftlich oder fernmündlich gefasst werden, wenn alle Vorstandsmitglieder ihre Zustimmung zu diesem Verfahren schriftlich oder fernmündlich erklären. Schriftlich oder fernmündlich erfasste Vorstandsbeschlüsse sind schriftlich niederzulegen und vom Vorsitzenden zu unterzeichnen.\n(10) Der Vorstand fasst seine Beschlüsse mit einfacher Mehrheit.\n§ 9 Der Kassenprüfer:\n(1) Die Mitgliederversammlung wählt auf die Dauer von zwei Jahren zwei Kassenprüfer. Sie haben vor dem Rechnungsschluss eine ordentliche Kassenprüfung vorzunehmen und darüber in der Mitgliederversammlung Bericht zu erstatten.\n(2) Die Mitgliederversammlung kann auch einem Nichtmitglied, mit der notwendigen Sachkenntnis, die Kassenprüfung übertragen.\n§ 10 Auflösung des Vereins\n(1) Die Auflösung des Vereins kann nur in einer Mitgliederversammlung beschlossen werden, auf deren Tagesordnung die Beschlussfassung über die Vereinsauflösung den Mitgliedern angekündigt worden ist. Der Beschluss bedarf einer Mehrheit von ¾ der gesamten Mitglieder. Wird diese Mehrheit nicht erreicht, entscheidet in der 2. Sitzung ¾ der gesamten Mitglieder. Wird diese Mehrheit nicht erreicht, entscheidet in der 2. Sitzung ¾ der anwesenden Mitglieder über die Auflösung.\n(2) Für den Fall der Auflösung bestellt die Mitgliederversammlung zwei Liquidatoren, die die Geschäfte des Vereins abzuwickeln haben.\n(3) Bei Auflösung oder Aufhebung des Vereins oder bei Wegfall steuerbegünstigter Zwecke fällt das Vereinsvermögen an den Paritätischen Landesverband Rheinland Pfalz/ Saarland e.V., die es ausschließlich und unmittelbar für steuerbegünstigte Zwecke im Sinne des § 2 dieser Satzung zu verwenden hat.\nLudwigshafen, den 01.01.2013\n– letzte geänderte Fassung vom 28.11.2014\n– letzte geänderte Fassung vom 10.10.2015\n– letzte geänderte Fassung vom 18.05.2017\n– letzte geänderte Fassung vom 18.10.2018</p>",
+          "title": "Satzung des Vereins Lernzirkel Ludwigshafen e.V.",
+          "eyebrow": "",
+          "leadText": ""
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-left",
+          "textColor": "text-gray-900",
+          "containerWidth": "max-w-7xl",
+          "backgroundColor": "bg-white"
+        },
+        "order": 0
+      },
+      {
+        "type": "TEXT",
+        "content": {
+          "text": "<div class=\"mt-8 mb-8 flex justify-center\"><img src=\"/uploads/organigramm.png\" alt=\"Organigramm\" class=\"max-w-full h-auto rounded-lg border border-gray-200 shadow-md\" /></div>",
+          "title": "Organigramm des Lernzirkel Ludwigshafen e.V."
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "backgroundColor": "#fbfbfb"
+        },
+        "order": 1
+      },
+      {
+        "type": "BANNER",
+        "content": {
+          "title": "Werden Sie Teil unserer Mission",
+          "eyebrow": "Duyuru",
+          "imageUrl": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&q=80",
+          "subtitle": "Wir, die Mitglieder des Lernzirkel Ludwigshafen e.V., fördern die Integration und Bildung.",
+          "buttonLink": "/spenden",
+          "buttonText": "Spenden"
+        },
+        "design": {
+          "padding": "py-20",
+          "buttonBg": "#e63946",
+          "minHeight": "min-h-[480px]",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "buttonColor": "#ffffff",
+          "containerWidth": "max-w-6xl",
+          "overlayOpacity": "bg-black/50",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 2
+      }
+    ]
+  },
+  {
+    "slug": "ueber-uns/raeumlichkeiten",
+    "title": "Räumlichkeiten",
+    "description": "Rundgang durch die Räumlichkeiten des Lernzirkel Ludwigshafen e.V. am Ludwigsplatz.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "ueber-uns",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Räumlichkeiten",
+          "eyebrow": "Rundgang",
+          "subtitle": "Machen Sie sich ein Bild von unseren Räumlichkeiten. Hier lernen, arbeiten und begegnen sich Menschen jeden Alters in einer einladenden und motivierenden Atmosphäre."
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "title": "Eingang",
+              "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/09/DSC07796-1024x512.jpg"
+            },
+            {
+              "title": "Eingang durch Bismarckstr.",
+              "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/09/innenhof-1024x768.jpeg"
+            },
+            {
+              "title": "Eingang durch Ludwigsplatz",
+              "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/09/durchLudwigsplatz2-1024x768.jpeg"
+            },
+            {
+              "title": "Eingang durch Ludwigsplatz",
+              "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/09/durchLudwigsplatz1-1024x768.jpeg"
+            },
+            {
+              "title": "Eingang durch Bismarckstr.",
+              "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/09/RichtungRathaus-1024x768.jpeg"
+            },
+            {
+              "title": "Bibliothek",
+              "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/09/Bibliothek-1024x768.jpeg"
+            },
+            {
+              "title": "Empfang",
+              "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/09/Empfang-1024x768.jpeg"
+            },
+            {
+              "title": "Warteraum hinten",
+              "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/09/Warteraum_hinten-1024x768.jpeg"
+            },
+            {
+              "title": "Flur",
+              "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/09/Flur_hinten-1024x768.jpeg"
+            },
+            {
+              "title": "",
+              "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/09/signal-2024-09-21-132053_009-1024x683.jpeg"
+            },
+            {
+              "title": "Projekt: Fit fürs Ehrenamt",
+              "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/09/WhatsApp-Image-2026-09-07-at-17.34.41-1024x768.jpeg"
+            },
+            {
+              "title": "Freizeitraum",
+              "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/09/Freizeitraum-09-2024-1024x768.jpg"
+            }
+          ],
+          "columns": 3
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      }
+    ]
+  },
+  {
+    "slug": "projekte/future-connect",
+    "title": "Future Connect – Generationen vernetzen für morgen",
+    "description": "Ein generationenübergreifender Lern- und Begegnungsraum in Ludwigshafen: Jugendliche und Senior:innen lernen gemeinsam digitale Alltagsthemen.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "projekte",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Future Connect – Generationen vernetzen für morgen",
+          "eyebrow": "Gesellschaftliches Projekt · Laufzeit 2026",
+          "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2026/05/KI-generiert-750x458.jpg",
+          "subtitle": "Mit „Future Connect\" schaffen der Lernzirkel Ludwigshafen e.V., Ela Frauennetzwerk e.V., Fontäne Kulturzentrum e.V. sowie der Seniorenrat Ludwigshafen einen generationenübergreifenden Lern- und Begegnungsraum in Ludwigshafen."
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"max-w-4xl mx-auto space-y-8\">\n      <p>\n        Die Projektidee entstand aus Gesprächen mit Jugendlichen und Studierenden, die ihr digitales Wissen nicht nur privat nutzen,\n        sondern aktiv gesellschaftlich einbringen möchten – als Beitrag zu Solidarität, Nachbarschaft und einer zukunftsfähigen Stadtgesellschaft.\n      </p>\n\n      <div class=\"bg-sky-50/70 rounded-2xl p-6 border border-sky-100 space-y-3\">\n        <h3 class=\"text-base font-bold text-sky-900\">Lernen auf Augenhöhe in Tandem-Workshops</h3>\n        <p class=\"text-sm text-sky-950/90 leading-relaxed\">\n          Im Mittelpunkt des Projekts stehen regelmäßige Tandem-Workshops in Kleingruppen. Jugendliche und junge Erwachsene\n          unterstützen Senior:innen praxisnah bei digitalen Alltagsthemen wie Smartphone-Nutzung, Online-Kommunikation,\n          digitalen Anwendungen und Sicherheit im Internet. Gleichzeitig bringen ältere Teilnehmende ihre Lebens-,\n          Berufs- und Alltagserfahrungen ein. Dadurch entsteht ein gegenseitiges Lernen auf Augenhöhe.\n        </p>\n      </div>\n\n      <p>\n        „Future Connect\" greift zudem ein aktuelles gesellschaftliches Thema auf: die zunehmende Einsamkeit sowohl älterer als auch\n        jüngerer Menschen. Durch regelmäßige Begegnungen, gemeinsame Lernprozesse und persönliche Gespräche entstehen neue soziale\n        Kontakte und langfristige Verbindungen.\n      </p>\n\n      <p>\n        Ein weiterer Schwerpunkt des Projekts ist die <strong>interkulturelle Öffnung</strong>. Viele beteiligte junge Menschen sind mehrsprachig\n        und bringen unterschiedliche kulturelle Hintergründe mit. Dadurch entstehen neue Perspektiven, gegenseitiges Verständnis und ein\n        respektvoller Dialog zwischen Generationen und Kulturen.\n      </p>\n\n      <div class=\"bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200/80 space-y-4\">\n        <h3 class=\"text-lg font-bold text-gray-900\">Unsere Maßnahmen</h3>\n        <ul class=\"space-y-2 text-sm text-gray-700 list-disc pl-6\">\n          <li>Vorbereitung und Qualifizierung junger Lernbegleiter:innen</li>\n          <li>Gewinnung und Begleitung der Senior:innen</li>\n          <li>Regelmäßige Tandem-Workshops zu digitalen Alltagsthemen</li>\n          <li>Reflexions- und Austauschrunden</li>\n          <li>Öffentlicher „Zukunftstag der Generationen\" in Ludwigshafen</li>\n          <li>Evaluation, Dokumentation und nachhaltige Weiterentwicklung des Projekts</li>\n        </ul>\n      </div>\n\n      <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4\">\n        <div class=\"p-5 rounded-2xl bg-amber-50/60 border border-amber-200/80\">\n          <span class=\"text-xs font-bold uppercase tracking-wider text-amber-800 block mb-1\">Projektdauer</span>\n          <p class=\"text-sm font-semibold text-gray-900\">Das Projekt findet im Laufe des Jahres 2026 statt.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl bg-emerald-50/60 border border-emerald-200/80\">\n          <span class=\"text-xs font-bold uppercase tracking-wider text-emerald-800 block mb-1\">Ziel</span>\n          <p class=\"text-sm font-semibold text-gray-900\">Digitale Teilhabe stärken, gesellschaftlichen Zusammenhalt fördern und nachhaltige Begegnungsräume schaffen.</p>\n        </div>\n      </div>\n\n      <div class=\"pt-6 border-t border-gray-100\">\n        <span class=\"text-xs font-bold uppercase tracking-wider text-gray-500 block mb-3\">Förderung & Unterstützung</span>\n        <div class=\"p-6 rounded-2xl bg-white border border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-6\">\n          <div>\n            <h4 class=\"font-bold text-gray-900 text-sm\">Gefördert mit freundlicher Unterstützung durch die BASF</h4>\n            <p class=\"text-xs text-gray-500 mt-0.5\">Gemeinsam für digitale Bildung, interkulturellen Dialog und gesellschaftliche Teilhabe in Ludwigshafen.</p>\n          </div>\n          <img src=\"https://lernzirkel-online.de/wp-content/uploads/2026/05/BASF-Logo-300x78.png\" alt=\"BASF Logo\" class=\"h-10 w-auto object-contain shrink-0\" />\n        </div>\n      </div>\n\n      <div class=\"pt-6 border-t border-gray-100 space-y-4\">\n        <h3 class=\"text-lg font-bold text-gray-900\">Impressionen aus den Future Connect Workshops</h3>\n        <div class=\"grid grid-cols-2 sm:grid-cols-3 gap-4\">\n      <div class=\"rounded-2xl overflow-hidden border border-gray-200 bg-slate-100\">\n        <div class=\"aspect-square relative w-full overflow-hidden\">\n          <img src=\"https://lernzirkel-online.de/wp-content/uploads/2026/05/GNS_5599-Gruppe-246x246.jpg\" alt=\"Tandem-Gruppe\" class=\"w-full h-full object-cover\" />\n        </div>\n        <div class=\"p-2.5 bg-white text-center\">\n          <p class=\"text-xs font-semibold text-gray-800\">Tandem-Gruppe</p>\n        </div>\n      </div>\n      <div class=\"rounded-2xl overflow-hidden border border-gray-200 bg-slate-100\">\n        <div class=\"aspect-square relative w-full overflow-hidden\">\n          <img src=\"https://lernzirkel-online.de/wp-content/uploads/2026/05/GNS_5603-Gruppe-Jubel-246x246.jpg\" alt=\"Erfolgreicher Abschluss\" class=\"w-full h-full object-cover\" />\n        </div>\n        <div class=\"p-2.5 bg-white text-center\">\n          <p class=\"text-xs font-semibold text-gray-800\">Erfolgreicher Abschluss</p>\n        </div>\n      </div>\n      <div class=\"rounded-2xl overflow-hidden border border-gray-200 bg-slate-100\">\n        <div class=\"aspect-square relative w-full overflow-hidden\">\n          <img src=\"https://lernzirkel-online.de/wp-content/uploads/2026/05/MS26_32_-Premierungsveranstaltung-246x246.jpg\" alt=\"Prämierungsveranstaltung\" class=\"w-full h-full object-cover\" />\n        </div>\n        <div class=\"p-2.5 bg-white text-center\">\n          <p class=\"text-xs font-semibold text-gray-800\">Prämierungsveranstaltung</p>\n        </div>\n      </div>\n      <div class=\"rounded-2xl overflow-hidden border border-gray-200 bg-slate-100\">\n        <div class=\"aspect-square relative w-full overflow-hidden\">\n          <img src=\"https://lernzirkel-online.de/wp-content/uploads/2026/05/MS26_Workshop_73-246x246.jpg\" alt=\"Digital-Workshop\" class=\"w-full h-full object-cover\" />\n        </div>\n        <div class=\"p-2.5 bg-white text-center\">\n          <p class=\"text-xs font-semibold text-gray-800\">Digital-Workshop</p>\n        </div>\n      </div>\n      <div class=\"rounded-2xl overflow-hidden border border-gray-200 bg-slate-100\">\n        <div class=\"aspect-square relative w-full overflow-hidden\">\n          <img src=\"https://lernzirkel-online.de/wp-content/uploads/2026/05/MS26_Workshop_74-246x246.jpg\" alt=\"Austausch auf Augenhöhe\" class=\"w-full h-full object-cover\" />\n        </div>\n        <div class=\"p-2.5 bg-white text-center\">\n          <p class=\"text-xs font-semibold text-gray-800\">Austausch auf Augenhöhe</p>\n        </div>\n      </div>\n        </div>\n      </div>\n\n      <div class=\"pt-6 border-t border-gray-100\">\n        <h4 class=\"text-xs font-bold uppercase tracking-wider text-gray-500 mb-3\">Kooperationspartner</h4>\n        <ul class=\"grid sm:grid-cols-2 gap-3 text-sm\">\n          <li class=\"p-3 rounded-xl bg-slate-50 border border-slate-100\"><strong>Lernzirkel Ludwigshafen e.V.</strong> – Projektträger & Koordination</li>\n          <li class=\"p-3 rounded-xl bg-slate-50 border border-slate-100\"><strong>Ela Frauennetzwerk e.V.</strong> – Kooperationspartner</li>\n          <li class=\"p-3 rounded-xl bg-slate-50 border border-slate-100\"><strong>Fontäne Kulturzentrum e.V.</strong> – Kooperationspartner</li>\n          <li class=\"p-3 rounded-xl bg-slate-50 border border-slate-100\"><strong>Seniorenrat Ludwigshafen</strong> – Kooperationspartner</li>\n        </ul>\n      </div>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "MapPin",
+              "email": "info@lernzirkel-online.de",
+              "title": "Ort der Workshops",
+              "description": "Lernzirkel Ludwigshafen e.V.<br/>Ludwigsplatz 9a, 67059 Ludwigshafen<br/>Telefon: 0621 30737271"
+            },
+            {
+              "icon": "ArrowRight",
+              "title": "Jetzt anmelden",
+              "linkUrl": "/kontakt",
+              "linkText": "Kontakt aufnehmen",
+              "description": "Kontaktieren Sie uns für weitere Informationen zur Teilnahme."
+            }
+          ],
+          "title": "Interesse an Future Connect?",
+          "columns": 2,
+          "eyebrow": "Mitmachen & Fragen",
+          "subtitle": "Ob als junger Lernbegleiter oder als teilnehmender Senior – wir freuen uns über Ihre Kontaktaufnahme!"
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "#f9fafb"
+        },
+        "order": 2
+      }
+    ]
+  },
+  {
+    "slug": "projekte/konfliktmanagement",
+    "title": "Projekt: „Stark im Umgang mit Konflikten und Krisen – Kompetenzen für Engagierte“",
+    "description": "Qualifizierungsworkshops in Ludwigshafen: Resilienz, Gewaltfreie Kommunikation, Deeskalation und Krisenkompetenz für ehrenamtlich Engagierte – gefördert durch die Deutsche Postcode Lotterie.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "projekte",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Projekt: „Stark im Umgang mit Konflikten und Krisen – Kompetenzen für Engagierte“",
+          "eyebrow": "Qualifizierung & Resilienz · Workshop-Reihe Herbst 2026 · Kostenlos",
+          "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2026/05/KI-generiertes-Symbolbild-750x458.jpg",
+          "subtitle": "Psychosoziale Kompetenzen, Deeskalation und Resilienz für ehrenamtlich Engagierte in Ludwigshafen."
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"max-w-4xl mx-auto space-y-8\">\n      <div class=\"p-6 rounded-2xl bg-gradient-to-r from-purple-50 to-sky-50 border border-purple-100\">\n        <p class=\"text-base sm:text-lg font-medium leading-relaxed\">\n          Der <strong>Lernzirkel Ludwigshafen e.V.</strong> setzt gemeinsam mit dem <strong>Ela Frauennetzwerk e.V.</strong> das\n          Projekt <em>„Stark im Umgang mit Konflikten und Krisen – Kompetenzen für Engagierte\"</em> um.\n        </p>\n        <p class=\"mt-2 text-sm text-slate-600\">\n          Das Projekt richtet sich an ehrenamtlich engagierte Menschen, die sich aktiv für Integration, Bildung,\n          gesellschaftliche Teilhabe und sozialen Zusammenhalt einsetzen – insbesondere an Menschen mit eigener\n          Migrationsgeschichte in Vereinen, Initiativen und Nachbarschaftsprojekten.\n        </p>\n      </div>\n\n      <section>\n        <h2 class=\"text-xl font-bold text-gray-900 mb-3\">Herausforderungen im ehrenamtlichen Alltag begegnen</h2>\n        <p class=\"mb-3\">\n          Ehrenamtliches Engagement ist eine tragende Säule unserer Gesellschaft. Viele engagierte Menschen unterstützen\n          Geflüchtete, begleiten Kinder und Jugendliche, organisieren Bildungsangebote oder schaffen Begegnungsräume für\n          unterschiedliche Kulturen und Generationen. Gleichzeitig steigen die Herausforderungen im sozialen Alltag stetig an.\n          Konflikte innerhalb von Gruppen, emotionale Belastungen, Kommunikationsprobleme oder der Umgang mit Menschen in\n          Krisensituationen gehören mittlerweile häufig zum Alltag vieler Engagierter.\n        </p>\n        <p>\n          Gerade Menschen, die sich langfristig ehrenamtlich einsetzen, stoßen dabei oft an persönliche Grenzen. Fehlende\n          Strategien im Umgang mit Konflikten, Stress oder psychischer Belastung führen nicht selten zu Überforderung,\n          Unsicherheit oder Rückzug aus dem Engagement. Das Projekt möchte deshalb gezielt psychosoziale Kompetenzen stärken\n          und ehrenamtlich Engagierte nachhaltig unterstützen.\n        </p>\n      </section>\n\n      <section class=\"space-y-3\">\n        <span class=\"text-xs font-bold uppercase tracking-wider text-purple-700 block\">Qualifizierungsprogramm</span>\n        <h3 class=\"text-xl font-bold text-gray-900\">6 interaktive Module unter fachkundiger Leitung</h3>\n        <p class=\"text-sm text-gray-600\">In 6 praxisnahen Workshops lernen Sie, Konflikte frühzeitig zu erkennen, Gelassenheit in Krisen zu bewahren und Ihre persönliche Resilienz zu stärken:</p>\n        <div class=\"grid grid-cols-1 gap-3.5\">\n        <div class=\"p-5 rounded-2xl border border-l-4 border-l-purple-500 bg-purple-50/40\">\n          <div class=\"flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2\">\n            <div class=\"flex items-center gap-2\">\n              <span class=\"text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-white\">Modul 1</span>\n              <h4 class=\"font-bold text-base text-gray-900\">Konflikte verstehen & konstruktiv lösen</h4>\n            </div>\n            <div class=\"text-xs font-semibold text-slate-600\">05.09.2026 · 12:00 – 15:30 Uhr</div>\n          </div>\n          <p class=\"text-sm text-gray-600 leading-relaxed mt-1\">Konfliktdynamiken analysieren, Ursachen und Eskalationsstufen frühzeitig erkennen sowie deeskalierende Handlungsmethoden erarbeiten.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-l-4 border-l-purple-500 bg-purple-50/40\">\n          <div class=\"flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2\">\n            <div class=\"flex items-center gap-2\">\n              <span class=\"text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-white\">Modul 2</span>\n              <h4 class=\"font-bold text-base text-gray-900\">Resilienz & Selbstfürsorge stärken</h4>\n            </div>\n            <div class=\"text-xs font-semibold text-slate-600\">18.09.2026 · 16:00 – 19:30 Uhr</div>\n          </div>\n          <p class=\"text-sm text-gray-600 leading-relaxed mt-1\">Wahrnehmung eigener Belastungsgrenzen, Burnout-Prävention, emotionale Stabilität und gesunde Grenzziehung im anspruchsvollen Ehrenamt.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-l-4 border-l-purple-500 bg-purple-50/40\">\n          <div class=\"flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2\">\n            <div class=\"flex items-center gap-2\">\n              <span class=\"text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-white\">Modul 3</span>\n              <h4 class=\"font-bold text-base text-gray-900\">Gewaltfreie Kommunikation (GFK)</h4>\n            </div>\n            <div class=\"text-xs font-semibold text-slate-600\">26.09.2026 · 12:00 – 15:30 Uhr</div>\n          </div>\n          <p class=\"text-sm text-gray-600 leading-relaxed mt-1\">Bedürfnisorientierte Gesprächsführung nach Marshall Rosenberg: Beobachten ohne zu bewerten, Gefühle klären und lösungsorientierte Bitten formulieren.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-l-4 border-l-purple-500 bg-purple-50/40\">\n          <div class=\"flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2\">\n            <div class=\"flex items-center gap-2\">\n              <span class=\"text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-white\">Modul 4</span>\n              <h4 class=\"font-bold text-base text-gray-900\">Krisenbewältigung & Handlungssicherheit</h4>\n            </div>\n            <div class=\"text-xs font-semibold text-slate-600\">10.10.2026 · 12:00 – 15:30 Uhr</div>\n          </div>\n          <p class=\"text-sm text-gray-600 leading-relaxed mt-1\">Souveränes, klares Handeln in akuten Not- und Krisensituationen, emotionale Erste Hilfe und Kooperation mit professionellen Unterstützungsstrukturen.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-l-4 border-l-purple-500 bg-purple-50/40\">\n          <div class=\"flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2\">\n            <div class=\"flex items-center gap-2\">\n              <span class=\"text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-white\">Modul 5</span>\n              <h4 class=\"font-bold text-base text-gray-900\">Praxisorientiertes Lernen durch Interaktion</h4>\n            </div>\n            <div class=\"text-xs font-semibold text-slate-600\">17.10.2026 · 12:00 – 15:30 Uhr</div>\n          </div>\n          <p class=\"text-sm text-gray-600 leading-relaxed mt-1\">Praxisnahe Rollenspiele, Simulation realer Alltagssituationen und die Bearbeitung konkreter Fallbeispiele direkt aus dem Engagement der Teilnehmenden.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-l-4 border-l-purple-500 bg-purple-50/40\">\n          <div class=\"flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 mb-2\">\n            <div class=\"flex items-center gap-2\">\n              <span class=\"text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-white\">Modul 6</span>\n              <h4 class=\"font-bold text-base text-gray-900\">Peer-Coaching, Vernetzung & Engagement</h4>\n            </div>\n            <div class=\"text-xs font-semibold text-slate-600\">24.10.2026 · 12:00 – 15:30 Uhr</div>\n          </div>\n          <p class=\"text-sm text-gray-600 leading-relaxed mt-1\">Kollegiale Beratung unter Engagierten, nachhaltiger Netzwerkaufbau zwischen Initiativen und Weitergabe von Kompetenzen als Multiplikator:innen.</p>\n        </div>\n        </div>\n      </section>\n\n      <div class=\"bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200/80 space-y-4\">\n        <h3 class=\"text-lg font-bold text-gray-900\">Praxisorientiertes Lernen statt trockener Theorie</h3>\n        <p class=\"text-sm text-gray-700 leading-relaxed\">\n          Die Workshops orientieren sich stark an den Erfahrungen und Herausforderungen der Teilnehmenden. Statt rein theoretischer\n          Wissensvermittlung setzt das Projekt bewusst auf interaktive Methoden: Durch Rollenspiele, Gruppenarbeiten,\n          reale Fallbeispiele und gemeinsame Reflexionsphasen werden alltägliche Situationen bearbeitet und konkrete Handlungsoptionen entwickelt.\n        </p>\n        <p class=\"text-sm text-gray-700 leading-relaxed\">\n          Ein besonderer Schwerpunkt liegt auf der Förderung einer <strong>wertschätzenden Kommunikationskultur</strong> und der Stärkung\n          sozialer Handlungssicherheit. Die Teilnehmenden lernen, Konflikte frühzeitig zu erkennen, Eskalationen vorzubeugen und schwierige\n          Gespräche respektvoll und lösungsorientiert zu führen.\n        </p>\n      </div>\n\n      <div class=\"p-6 rounded-2xl bg-sky-900 text-white\">\n        <span class=\"text-xs font-bold uppercase tracking-wider text-sky-300 block mb-2\">Nachhaltiger Ansatz & Multiplikation</span>\n        <p class=\"text-sm sm:text-base leading-relaxed text-sky-100\">\n          Die Teilnehmenden sollen die erworbenen Kompetenzen nicht nur für sich persönlich nutzen, sondern diese auch in ihre Vereine,\n          Initiativen und Netzwerke weitertragen. Durch den Aufbau von <strong>Peer-Coaching-Strukturen</strong> und regelmäßigen Austauschformaten\n          entsteht ein nachhaltiger Multiplikationseffekt, der weit über die eigentliche Projektlaufzeit hinauswirkt.\n        </p>\n      </div>\n\n      <section>\n        <h3 class=\"text-lg font-bold text-gray-900 mb-3\">Ziele und Nutzen für Teilnehmende</h3>\n        <ul class=\"space-y-2 text-sm text-gray-700\"><li class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Praxisnahe Workshops statt trockener Theorie (Rollenspiele, Fallbeispiele & Reflexion)</span></li><li class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Vermittlung konkreter Deeskalations- und Kommunikationsstrategien</span></li><li class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Stärkung der mentalen Widerstandskraft und Burnout-Prävention im Ehrenamt</span></li><li class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Interkultureller Austausch auf Augenhöhe zwischen Aktiven unterschiedlicher Initiativen</span></li><li class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Nachhaltiger Multiplikationseffekt durch kollegiales Peer-Coaching</span></li><li class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Vollständig kostenlose Teilnahme durch die Förderung der Postcode Lotterie</span></li></ul>\n      </section>\n\n      <div class=\"pt-6 border-t border-gray-100\">\n        <span class=\"text-xs font-bold uppercase tracking-wider text-gray-500 block mb-2\">Förderung & Unterstützung</span>\n        <div class=\"p-6 rounded-2xl bg-white border border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-6\">\n          <div>\n            <h4 class=\"font-bold text-sm text-gray-900\">Diese Maßnahme wird mit Unterstützung der Deutschen Postcode Lotterie durchgeführt</h4>\n            <p class=\"text-xs text-gray-500 mt-0.5\">Förderung von sozialem Zusammenhalt, Chancengleichheit, Demokratieförderung und interkulturellem Dialog.</p>\n          </div>\n          <img src=\"https://lernzirkel-online.de/wp-content/uploads/2026/05/PL_Foerderlogo_rot-1024x337.png\" alt=\"Förderlogo Deutsche Postcode Lotterie\" class=\"h-14 w-auto object-contain shrink-0\" />\n        </div>\n      </div>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "Calendar",
+              "email": "projekt@lernzirkel-online.de",
+              "title": "Umfang, Ort & Kosten",
+              "description": "6 Module von September bis Oktober 2026 · 100% kostenlos (vollständig gefördert)<br/>Bad-Aussee-Straße 51, 67069 Oppau / Ludwigshafen<br/>Zielgruppe: Ehrenamtlich Engagierte, Multiplikatoren & Aktive<br/>Telefon: 0621 30737271"
+            },
+            {
+              "icon": "ArrowRight",
+              "title": "Jetzt Platz sichern",
+              "linkUrl": "/kontakt",
+              "linkText": "Zur Anmeldung / Kontakt",
+              "description": "Da die Teilnehmerzahl begrenzt ist, bitten wir um vorherige Anmeldung per E-Mail oder Kontaktformular."
+            }
+          ],
+          "title": "Workshop-Details",
+          "columns": 2,
+          "eyebrow": "Eckdaten & Anmeldung"
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "#f9fafb"
+        },
+        "order": 2
+      }
+    ]
+  },
+  {
+    "slug": "projekte/menschen-staerken",
+    "title": "Patenschaft „MENSCHEN STÄRKEN MENSCHEN“",
+    "description": "Das Patenschaftsprogramm „Menschen stärken Menschen“ beim Lernzirkel Ludwigshafen e.V. begleitet Menschen mit Flucht- und Migrationshintergrund bei Arbeit, Bildung und gesellschaftlicher Teilhabe.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "projekte",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Patenschaft „MENSCHEN STÄRKEN MENSCHEN“",
+          "eyebrow": "Patenschaftsprogramm · Bundesprogramm & fortlaufend · Kostenlos",
+          "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/09/Slide_Integration.jpg",
+          "subtitle": "Gemeinsam Perspektiven schaffen: Miteinander lernen, Kultur erleben und verlässliche Partnerschaften aufbauen."
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"max-w-4xl mx-auto space-y-8\">\n      <div class=\"p-6 rounded-2xl bg-gradient-to-r from-sky-50 to-emerald-50 border border-sky-100\">\n        <p class=\"text-base sm:text-lg font-medium leading-relaxed\"><strong>„Mit Unterstützung schafft man alles. Deshalb spielt das Miteinander eine große Rolle.\"</strong></p>\n        <p class=\"mt-2 text-sm text-slate-600\">\n          Das bundesweite Programm <strong>„Menschen stärken Menschen\"</strong> bringt Menschen mit\n          Flucht- und Migrationshintergrund mit engagierten Bürgerinnen und Bürgern zusammen, um individuelle\n          Patenschaften auf Augenhöhe zu stiften.\n        </p>\n      </div>\n\n      <section>\n        <h2 class=\"text-xl font-bold text-gray-900 mb-2\">Worin unterstützt das Programm?</h2>\n        <p class=\"text-sm text-gray-600 mb-4\">Eine Patenschaft orientiert sich ganz flexibel an den konkreten Lebensbedürfnissen der Geflüchteten und Neuzugewanderten:</p>\n        <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-4\">\n        <div class=\"p-5 rounded-2xl border border-sky-100 bg-sky-50/40\">\n          <h3 class=\"font-bold text-base text-gray-900 mb-2\">Suche nach Arbeit</h3>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">Praktische Orientierung auf dem Arbeitsmarkt, Hilfe bei Bewerbungsunterlagen und Vorbereitung auf Vorstellungsgespräche.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-sky-100 bg-sky-50/40\">\n          <h3 class=\"font-bold text-base text-gray-900 mb-2\">Gesellschaftliche Teilhabe</h3>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">Teilhabe am städtischen Leben durch gemeinsame Freizeit-, Kultur- und Sportaktivitäten in Ludwigshafen und der Region.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-sky-100 bg-sky-50/40\">\n          <h3 class=\"font-bold text-base text-gray-900 mb-2\">Kulturelle Umgangsformen</h3>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">Kennenlernen von Gepflogenheiten, Alltagskultur und behördlichen Abläufen in einer offenen und respektvollen Atmosphäre.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-sky-100 bg-sky-50/40\">\n          <h3 class=\"font-bold text-base text-gray-900 mb-2\">Freundschaften knüpfen</h3>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">Begegnungen auf Augenhöhe, offener Erfahrungsaustausch und das Entstehen stabiler, bereichernder persönlicher Kontakte.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-sky-100 bg-sky-50/40\">\n          <h3 class=\"font-bold text-base text-gray-900 mb-2\">Gemeinsam lernen</h3>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">Unterstützung beim Deutschlernen, in der Schule oder in Ausbildungsfragen für dauerhaften Bildungserfolg.</p>\n        </div>\n        </div>\n      </section>\n\n      <div class=\"bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200/80 space-y-4\">\n        <h3 class=\"text-lg font-bold text-gray-900\">Wie funktioniert das Tandem-Modell?</h3>\n        <p class=\"text-sm text-gray-700 leading-relaxed\">\n          Hierbei bilden wir als <strong>Lernzirkel Ludwigshafen e.V.</strong> passgenaue Paten-Pärchen\n          und führen Pat(inn)en und Menschen mit Flucht- und Migrationshintergrund zusammen.\n          Gemeinsam bestimmen die Tandems, wie oft sie sich treffen und welche Ziele sie verfolgen möchten –\n          ob Unterstützung bei Behördengängen, das gemeinsame Üben der deutschen Sprache oder\n          die Begleitung bei schulischen und beruflichen Fragen.\n        </p>\n      </div>\n\n      <div class=\"bg-amber-50/70 rounded-2xl p-6 sm:p-8 border border-amber-200/80 space-y-3\">\n        <h3 class=\"text-lg font-bold text-amber-950\">Kostenlose Veranstaltungen & Freizeitangebote</h3>\n        <p class=\"text-sm text-amber-950/90 leading-relaxed\">\n          Die Tandems können im Rahmen des Programms regelmäßige gemeinsame Ausflüge und Freizeitaktivitäten unternehmen –\n          vollkommen kostenlos! Dazu gehören beispielsweise gemeinsame Besuche im\n          <strong> Holiday Park, Kinonachmittage, Museumsbesuche</strong> und weitere kulturelle Unternehmungen.\n        </p>\n      </div>\n\n      <div class=\"p-6 rounded-2xl bg-sky-900 text-white\">\n        <span class=\"text-xs font-bold uppercase tracking-wider text-sky-300 block mb-2\">Erfahrungen & Wirkung</span>\n        <blockquote class=\"text-sm sm:text-base italic leading-relaxed text-sky-100\">\n          „Wir erhalten sowohl von den Pat(inn)en als auch von den Mentees eine tolle Rückmeldung.\n          Viele von ihnen erzählten von den vielen positiven Auswirkungen der Patenschaft auf ihr Leben und ihren Alltag.\"\n        </blockquote>\n        <p class=\"text-xs text-sky-300 font-medium mt-2\">— Lernzirkel Ludwigshafen e.V. Begleitteam</p>\n      </div>\n\n      <section>\n        <h3 class=\"text-lg font-bold text-gray-900 mb-3\">Ihre Vorteile auf einen Blick</h3>\n        <ul class=\"space-y-2 text-sm text-gray-700\"><li class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Bildung von individuellen Paten-Pärchen passend zu Interessen und Bedürfnissen</span></li><li class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Kostenlose gemeinsame Ausflüge und Veranstaltungen (z. B. Holiday Park, Kino, Museum etc.)</span></li><li class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Feste Begleitung und Ansprechpartner durch das erfahrene Team des Lernzirkel Ludwigshafen e.V.</span></li><li class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Persönlicher Gewinn und Horizonterweiterung für Pat:innen wie auch Mentees</span></li><li class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>100 % kostenlose Teilnahme für alle Beteiligten</span></li></ul>\n      </section>\n\n      <div class=\"p-5 rounded-2xl bg-slate-100/80 border border-slate-200 text-sm\">\n        <h4 class=\"font-bold text-gray-900 mb-2\">Kosten & Voraussetzungen</h4>\n        <p class=\"text-xs sm:text-sm text-gray-600 leading-relaxed\">\n          Für die offizielle Teilnahme muss lediglich eine standardisierte <strong>Patenschaftsvereinbarung</strong> ausgefüllt werden.\n          Das gesamte Programm ist <strong>vollständig kostenlos</strong> für alle Teilnehmenden.\n        </p>\n      </div>\n\n      <div class=\"pt-6 border-t border-gray-100 space-y-4\">\n        <span class=\"text-xs font-bold uppercase tracking-wider text-gray-500 block\">Dieses Projekt wird unterstützt und gefördert durch</span>\n        <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-4\">\n          <div class=\"p-6 rounded-2xl bg-white border border-gray-200 flex flex-col items-center text-center gap-3\">\n            <img src=\"https://lernzirkel-online.de/wp-content/uploads/2020/01/der-paritaetische-v2_LOGO-300x150.jpg\" alt=\"Der Paritätische Wohlfahrtsverband\" class=\"h-16 w-auto object-contain\" />\n            <h4 class=\"font-bold text-xs text-gray-900\">Der Paritätische Wohlfahrtsverband</h4>\n          </div>\n          <div class=\"p-6 rounded-2xl bg-white border border-gray-200 flex flex-col items-center text-center gap-3\">\n            <img src=\"https://lernzirkel-online.de/wp-content/uploads/2020/04/Bafza-300x124.png\" alt=\"BAFzA\" class=\"h-16 w-auto object-contain\" />\n            <h4 class=\"font-bold text-xs text-gray-900\">Bundesamt für Familie und zivilgesellschaftliche Aufgaben (BAFzA)</h4>\n          </div>\n        </div>\n      </div>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "MapPin",
+              "email": "info@lernzirkel-online.de",
+              "title": "Adresse & Kontakt",
+              "description": "Lernzirkel Ludwigshafen e.V.<br/>Ludwigsplatz 9a, 67059 Ludwigshafen<br/>Telefon: 0621 30737271"
+            },
+            {
+              "icon": "ArrowRight",
+              "title": "Jetzt Patenschaft anfragen",
+              "linkUrl": "/kontakt",
+              "linkText": "Pate werden / Kontakt",
+              "description": "Ob als Pate oder als Mentee – nehmen Sie Kontakt mit uns auf, wir vermitteln passgenau."
+            }
+          ],
+          "title": "Interesse an einer Patenschaft?",
+          "columns": 2,
+          "eyebrow": "Mitmachen & Anfragen",
+          "subtitle": "Wenn Sie Unterstützung brauchen oder selbst Pate bzw. Patin werden möchten, freuen wir uns auf Ihre Nachricht oder Ihren Anruf!"
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "#f9fafb"
+        },
+        "order": 2
+      }
+    ]
+  },
+  {
+    "slug": "projekte/sprach-cafe",
+    "title": "Sprach Café – Deutsch sprechen, begegnen & austauschen",
+    "description": "In entspannter Atmosphäre bei Kaffee und Kuchen Deutschkenntnisse üben und neue Leute kennenlernen. Immer montags von 15:00 bis 16:30 Uhr im Lernzirkel Ludwigshafen e.V. Kostenlos!",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "projekte",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Sprach Café Ludwigshafen",
+          "eyebrow": "Offener Begegnungsort · Montags 15:00–16:30 Uhr · Kostenlos · Ab Niveau A2",
+          "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2021/11/Design-ohne-Titel-3.png",
+          "subtitle": "Deutschkenntnisse im Alltag vertiefen, neue Leute kennenlernen und Erfahrungen austauschen – bei Kaffee und Kuchen."
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"max-w-4xl mx-auto space-y-8\">\n      <div class=\"p-6 rounded-2xl bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200\">\n        <div class=\"flex items-center gap-2 text-amber-900 font-bold text-base sm:text-lg mb-2\">\n          <span>Das Sprach Café findet immer montags von 15:00 bis 16:30 Uhr statt!</span>\n        </div>\n        <p class=\"text-sm text-slate-700 leading-relaxed\">\n          Sie haben die Möglichkeit, in gemütlicher Runde bei Kaffee und Kuchen neue Menschen aus der Region kennenzulernen und Ihre Deutschkenntnisse aktiv im Alltag zu üben und zu verbessern.\n        </p>\n      </div>\n\n      <div class=\"grid grid-cols-1 sm:grid-cols-3 gap-3.5\">\n        <div class=\"p-4 rounded-xl bg-slate-50 border border-slate-200/80 text-center\">\n          <span class=\"text-[11px] font-bold uppercase tracking-wider text-emerald-700 block\">Teilnahme</span>\n          <p class=\"text-sm font-bold text-gray-900\">Vollständig kostenlos</p>\n        </div>\n        <div class=\"p-4 rounded-xl bg-slate-50 border border-slate-200/80 text-center\">\n          <span class=\"text-[11px] font-bold uppercase tracking-wider text-sky-700 block\">Voraussetzung</span>\n          <p class=\"text-sm font-bold text-gray-900\">Mindestens Niveau A2</p>\n        </div>\n        <div class=\"p-4 rounded-xl bg-slate-50 border border-slate-200/80 text-center\">\n          <span class=\"text-[11px] font-bold uppercase tracking-wider text-amber-700 block\">Teilnahmeform</span>\n          <p class=\"text-sm font-bold text-gray-900\">Anmeldung erbeten</p>\n        </div>\n      </div>\n\n      <div class=\"p-5 rounded-2xl bg-white border border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-4\">\n        <div>\n          <h4 class=\"font-bold text-sm text-gray-900\">Offizieller SprachCafé Flyer</h4>\n          <p class=\"text-xs text-gray-500\">Alle Informationen und Termine auf einen Blick</p>\n        </div>\n        <a href=\"https://lernzirkel-online.de/wp-content/uploads/2024/12/Sprach-Cafe-flyer.jpg\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"inline-flex items-center gap-2 px-4 py-2 bg-amber-600 hover:bg-amber-700 text-white font-semibold text-xs rounded-xl transition\">Flyer ansehen / herunterladen</a>\n      </div>\n\n      <section>\n        <span class=\"text-xs font-bold uppercase tracking-wider text-amber-800 block mb-1\">Inhalte & Gesprächsthemen</span>\n        <h2 class=\"text-xl sm:text-2xl font-bold text-gray-900 mb-2\">Vielfältige Themenschwerpunkte im Sprach Café</h2>\n        <p class=\"text-sm text-gray-600 mb-4\">In jeder Sitzung widmen wir uns alltagsnahen, spannenden Themen, die Sie unmittelbar in Ihrem Leben in Deutschland unterstützen:</p>\n        <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-4\">\n        <div class=\"p-5 rounded-2xl border border-amber-100 bg-amber-50/40\">\n          <h3 class=\"font-bold text-sm text-gray-900 mb-2\">Land, Leute & Region</h3>\n          <ul class=\"space-y-1 text-xs text-gray-700 list-disc pl-4\">\n            <li>Ludwigshafen und die Metropolregion – Vom Odenwald in die Pfalz</li>\n            <li>Geschichtliches, Sehenswürdigkeiten & Ausflugsmöglichkeiten</li>\n            <li>Besonderheiten von Stadt- und Landleben in der Region</li>\n          </ul>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-amber-100 bg-amber-50/40\">\n          <h3 class=\"font-bold text-sm text-gray-900 mb-2\">Politik, Freiheit & Demokratie</h3>\n          <ul class=\"space-y-1 text-xs text-gray-700 list-disc pl-4\">\n            <li>Einbürgerungstest als Weg, sich mit Deutschland vertraut zu machen</li>\n            <li>Demokratie, Rechtsstaat und das Wahlsystem verstehen</li>\n            <li>„Frei sein oder Frei haben?\"</li>\n          </ul>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-amber-100 bg-amber-50/40\">\n          <h3 class=\"font-bold text-sm text-gray-900 mb-2\">Familie, Sitten & Bräuche</h3>\n          <ul class=\"space-y-1 text-xs text-gray-700 list-disc pl-4\">\n            <li>Feste und Feiertage im Jahreskreis (Weihnachten, Ostern, Advent etc.)</li>\n            <li>Bedeutung von Bräuchen und wie sie gefeiert werden</li>\n            <li>Interkultureller Austausch über Traditionen der Herkunftsländer</li>\n          </ul>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-amber-100 bg-amber-50/40\">\n          <h3 class=\"font-bold text-sm text-gray-900 mb-2\">Alltagsleben & Soziales Miteinander</h3>\n          <ul class=\"space-y-1 text-xs text-gray-700 list-disc pl-4\">\n            <li>Familie, Kindererziehung und Generationendialog</li>\n            <li>Freunde, Nachbarschaft & Gemeinschaftsleben in Ludwigshafen</li>\n            <li>Haustiere und das Zusammenleben im Wohnumfeld</li>\n          </ul>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-amber-100 bg-amber-50/40\">\n          <h3 class=\"font-bold text-sm text-gray-900 mb-2\">Rollenbilder: Mann & Frau</h3>\n          <ul class=\"space-y-1 text-xs text-gray-700 list-disc pl-4\">\n            <li>Erwartungen, Hoffnungen und Rollenverständnis im Wandel</li>\n            <li>Frauen im Alltag und Beruf</li>\n            <li>Konstruktiver Umgang mit Missverständnissen und Konflikten</li>\n          </ul>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-amber-100 bg-amber-50/40\">\n          <h3 class=\"font-bold text-sm text-gray-900 mb-2\">Gesundheit & Versorgung</h3>\n          <ul class=\"space-y-1 text-xs text-gray-700 list-disc pl-4\">\n            <li>Das deutsche Gesundheitssystem und Krankenversicherung</li>\n            <li>Der richtige Ablauf beim Arztbesuch und in der Apotheke</li>\n            <li>Notfallkontakte, Vorsorgeuntersuchungen und Medikamente</li>\n          </ul>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-amber-100 bg-amber-50/40\">\n          <h3 class=\"font-bold text-sm text-gray-900 mb-2\">Wohnen & Mietkultur</h3>\n          <ul class=\"space-y-1 text-xs text-gray-700 list-disc pl-4\">\n            <li>Mietverträge, Rechte und Pflichten als Mieter:in</li>\n            <li>Hausordnungen, Ruhezeiten und gutes Nachbarschaftsverhältnis</li>\n            <li>Wohnungssuche, Mülltrennung und Recycling</li>\n          </ul>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-amber-100 bg-amber-50/40\">\n          <h3 class=\"font-bold text-sm text-gray-900 mb-2\">Essen & Trinken</h3>\n          <ul class=\"space-y-1 text-xs text-gray-700 list-disc pl-4\">\n            <li>Einkäufe: Supermarkt, Wochenmärkte und Hofläden</li>\n            <li>Regionale Spezialitäten der Pfalz und internationale Küche</li>\n            <li>Ernährungsgewohnheiten und kulinarischer Austausch</li>\n          </ul>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-amber-100 bg-amber-50/40\">\n          <h3 class=\"font-bold text-sm text-gray-900 mb-2\">Kommunikation & Digitale Welt</h3>\n          <ul class=\"space-y-1 text-xs text-gray-700 list-disc pl-4\">\n            <li>Umgangsformen, Höflichkeit und alltägliche Sprachgewohnheiten</li>\n            <li>Digitalisierung im Alltag, Internetnutzung & E-Mails</li>\n            <li>Datenschutz und sicheres Verhalten im Netz</li>\n          </ul>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-amber-100 bg-amber-50/40\">\n          <h3 class=\"font-bold text-sm text-gray-900 mb-2\">Bildung, Kita & Schule</h3>\n          <ul class=\"space-y-1 text-xs text-gray-700 list-disc pl-4\">\n            <li>Das Schulsystem in Rheinland-Pfalz und individuelle Förderung</li>\n            <li>Ausbildungsmöglichkeiten und weiterführende Bildungswege</li>\n            <li>Kindertagesstätte (Kita), Vorschule und Frühförderung</li>\n          </ul>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-amber-100 bg-amber-50/40\">\n          <h3 class=\"font-bold text-sm text-gray-900 mb-2\">Beruf, Arbeitswelt & Karriere</h3>\n          <ul class=\"space-y-1 text-xs text-gray-700 list-disc pl-4\">\n            <li>Arbeitsmarkt, Berufseinstieg und Arbeitsplatzkultur</li>\n            <li>Eigene Talente, Begabungen und berufliche Qualifikationen</li>\n            <li>Karrierechancen, Weiterbildung und Zertifizierungen</li>\n          </ul>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-amber-100 bg-amber-50/40\">\n          <h3 class=\"font-bold text-sm text-gray-900 mb-2\">Umwelt, Natur & Mobilität</h3>\n          <ul class=\"space-y-1 text-xs text-gray-700 list-disc pl-4\">\n            <li>Mülltrennung, Umweltschutz und Energiesparen im Haushalt</li>\n            <li>ÖPNV (Bus & Bahn in Ludwigshafen/Mannheim) und Fernreisen</li>\n            <li>Fahrradfahren, Verkehrsregeln und umweltfreundliche Fortbewegung</li>\n          </ul>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-amber-100 bg-amber-50/40\">\n          <h3 class=\"font-bold text-sm text-gray-900 mb-2\">Freizeit, Kultur & Reisen</h3>\n          <ul class=\"space-y-1 text-xs text-gray-700 list-disc pl-4\">\n            <li>Sport, Vereine, Theater, Konzerte, Kino und Ausstellungen</li>\n            <li>Lokale Feste und Kulturangebote in Ludwigshafen</li>\n            <li>Reisen, Urlaubsziele und der Austausch schöner Erinnerungen</li>\n          </ul>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-amber-100 bg-amber-50/40\">\n          <h3 class=\"font-bold text-sm text-gray-900 mb-2\">Prävention & Sicherheit</h3>\n          <ul class=\"space-y-1 text-xs text-gray-700 list-disc pl-4\">\n            <li>Suchtprävention und gesunder Umgang mit Smartphone & Internet</li>\n            <li>Schutz vor Kostenfallen, Abofallen und Überschuldung</li>\n            <li>Wichtige Beratungsstellen und Unterstützung in Notlagen</li>\n          </ul>\n        </div>\n        </div>\n      </section>\n\n      <div class=\"bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200/80 space-y-4\">\n        <h3 class=\"text-lg font-bold text-gray-900\">Warum sich der Besuch im Sprach Café lohnt</h3>\n        <p class=\"text-sm text-gray-700 leading-relaxed\">\n          Sprache lernt man am nachhaltigsten durch aktives Sprechen und Zuhören! Im Sprach Café bieten wir Ihnen einen geschützten Raum, in dem Sie frei sprechen können, ohne Angst vor grammatikalischen Fehlern haben zu müssen. Unsere ehrenamtlichen Moderator:innen unterstützen Sie einfühlsam und helfen bei Wortschatzfragen.\n        </p>\n        <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-gray-700 pt-2\"><div class=\"flex items-start gap-2\"><span class=\"text-emerald-600\">✓</span><span>Lockere, freundliche Atmosphäre bei Kaffee, Tee und Gebäck</span></div><div class=\"flex items-start gap-2\"><span class=\"text-emerald-600\">✓</span><span>Kein Notendruck, keine Prüfungen – freies Sprechen ohne Angst vor Fehlern</span></div><div class=\"flex items-start gap-2\"><span class=\"text-emerald-600\">✓</span><span>Neue Kontakte zu Menschen aus über 25 verschiedenen Nationen</span></div><div class=\"flex items-start gap-2\"><span class=\"text-emerald-600\">✓</span><span>Erweiterung des Alltagswortschatzes und interkulturelle Wissensvermittlung</span></div><div class=\"flex items-start gap-2\"><span class=\"text-emerald-600\">✓</span><span>Erfahrene Moderator:innen leiten die Gesprächsrunden an</span></div><div class=\"flex items-start gap-2\"><span class=\"text-emerald-600\">✓</span><span>Vollständig kostenlos – barrierefreier Zugang für alle</span></div></div>\n      </div>\n\n      <div class=\"p-6 rounded-2xl bg-amber-900 text-white\">\n        <h3 class=\"text-lg font-bold text-amber-100 mb-2\">Wir freuen uns auf Sie!</h3>\n        <p class=\"text-sm text-amber-200/90 leading-relaxed\">\n          Egal ob Sie neu in Ludwigshafen angekommen sind oder schon länger hier leben und Ihr Deutsch für Alltag und Beruf auffrischen möchten: Bei uns sind Sie herzlich willkommen. Kommen Sie vorbei und bringen Sie gute Laune mit!\n        </p>\n      </div>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "MapPin",
+              "email": "info@lernzirkel-online.de",
+              "title": "Treffpunkt & Zeit",
+              "description": "Lernzirkel Ludwigshafen e.V.<br/>Ludwigsplatz 9a, 67059 Ludwigshafen<br/>Jeden Montag, 15:00–16:30 Uhr<br/>Telefon: 0621 30737271"
+            },
+            {
+              "icon": "ArrowRight",
+              "title": "Jetzt anmelden",
+              "linkUrl": "/kontakt",
+              "linkText": "Kontakt aufnehmen",
+              "description": "Melden Sie sich vorab per Kontaktformular oder Telefon an."
+            }
+          ],
+          "title": "Machen Sie mit!",
+          "columns": 2,
+          "eyebrow": "Anmeldung & Fragen",
+          "subtitle": "Wir bitten um kurze vorherige Anmeldung per E-Mail oder Telefon, damit wir Kaffee und Plätze vorbereiten können."
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "#f9fafb"
+        },
+        "order": 2
+      }
+    ]
+  },
+  {
+    "slug": "projekte/wettbewerbe",
+    "title": "Wettbewerbe & Schülerinitiativen",
+    "description": "Entdecken Sie die Wettbewerbe des Lernzirkel Ludwigshafen e.V.: „Wir sind Vielfalt“ zur Stärkung von Toleranz und die jährliche „Bildungsmesse“ für Forschergeist und Experimentierfreude.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "projekte",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Wettbewerbe beim Lernzirkel",
+          "eyebrow": "Wettbewerbe & Schülerinitiativen · Jährliche Highlights · Kostenfreie Teilnahme",
+          "subtitle": "Der Lernzirkel Ludwigshafen e.V. initiiert und begleitet jedes Jahr zwei herausragende Wettbewerbsformate für junge Menschen: den gesellschaftlichen Kreativwettbewerb „Wir sind Vielfalt\" und die naturwissenschaftliche „Bildungsmesse\"."
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "Heart",
+              "badge": "Demokratie & Vielfalt",
+              "title": "Wir sind Vielfalt",
+              "linkUrl": "/projekte/wettbewerbe/wir-sind-vielfalt",
+              "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/08/Beitragsbild.jpg",
+              "linkText": "Zum Wettbewerb „Wir sind Vielfalt\"",
+              "description": "Schüler- und Jugendwettbewerb für Toleranz & gesellschaftlichen Zusammenhalt. Ein jährlicher Wettbewerb mit partizipativ festgelegtem Motto: Kunstwerke, Texte, Filme oder Schulhof-Aktionen, feierlich prämiert."
+            },
+            {
+              "icon": "Beaker",
+              "badge": "MINT & Forschergeist",
+              "title": "Bildungsmesse",
+              "linkUrl": "/projekte/wettbewerbe/bildungsmesse",
+              "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/08/Download-2-1.jpg",
+              "linkText": "Zur Projektseite „Bildungsmesse\"",
+              "description": "Lernen, Forschen & Experimentieren: Schülerteams bereiten in Kleingruppen Experimente vor, präsentieren sie an eigenen Ständen, das beste Projekt wird gekürt."
+            }
+          ],
+          "title": "Zwei Wege, ein Ziel",
+          "columns": 2,
+          "eyebrow": "Unsere beiden Wettbewerbsformate",
+          "subtitle": "Jugendliche stärken, Talente sichtbar machen und den Dialog in Ludwigshafen und der Metropolregion Rhein-Neckar fördern."
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"max-w-4xl mx-auto space-y-10\">\n      <section>\n        <h2 class=\"text-xl font-bold text-gray-900 mb-1\">Warum Wettbewerbe beim Lernzirkel?</h2>\n        <p class=\"text-sm text-gray-600 mb-4\">Wettbewerbe sind bei uns keine Ausgrenzung, sondern eine Plattform für gemeinsame Spitzenleistungen und gelebte Wertschätzung.</p>\n        <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-4\">\n        <div class=\"p-5 rounded-2xl border border-gray-100 bg-gray-50\">\n          <h4 class=\"font-bold text-sm text-gray-900 mb-1\">Begeisterung & Motivation</h4>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">Lernen macht Spaß, wenn junge Menschen selbst aktiv gestalten, forschen und ihre eigenen Ideen verwirklichen dürfen.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-gray-100 bg-gray-50\">\n          <h4 class=\"font-bold text-sm text-gray-900 mb-1\">Chancengleichheit</h4>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">Offen für alle Schulformen, Altersstufen und Hintergründe – 100% kostenlose Teilnahme ohne finanzielle Barrieren.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-gray-100 bg-gray-50\">\n          <h4 class=\"font-bold text-sm text-gray-900 mb-1\">Teamgeist & Verantwortung</h4>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">In Kleingruppen gemeinsam an einem Ziel arbeiten, Aufgaben verteilen und soziale Verantwortung im Miteinander lernen.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-gray-100 bg-gray-50\">\n          <h4 class=\"font-bold text-sm text-gray-900 mb-1\">Öffentliche Wertschätzung</h4>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">Große Abschlussveranstaltungen mit Auszeichnungen, Urkunden und öffentlicher Sichtbarkeit für das Engagement.</p>\n        </div>\n        </div>\n      </section>\n\n      <section>\n        <h2 class=\"text-xl font-bold text-gray-900 mb-1\">Die Formate im direkten Vergleich</h2>\n        <p class=\"text-xs text-gray-600 mb-4\">Auf einen Blick: Welches Format passt zu Ihrer Klasse oder Jugendgruppe?</p>\n        <div class=\"overflow-x-auto\">\n          <table class=\"w-full border-collapse\">\n            <thead>\n              <tr class=\"border-b-2 border-gray-200 text-left\">\n                <th class=\"py-2 pr-4 text-xs font-bold uppercase text-gray-500\">Merkmal</th>\n                <th class=\"py-2 pr-4 text-xs font-bold uppercase text-gray-500\">Wir sind Vielfalt</th>\n                <th class=\"py-2 text-xs font-bold uppercase text-gray-500\">Bildungsmesse</th>\n              </tr>\n            </thead>\n            <tbody>\n        <tr class=\"border-b border-gray-100\">\n          <td class=\"py-2.5 pr-4 font-semibold text-gray-900 text-xs sm:text-sm\">Zielgruppe</td>\n          <td class=\"py-2.5 pr-4 text-gray-600 text-xs sm:text-sm\">Schüler:innen & Jugendliche aller Schulformen</td>\n          <td class=\"py-2.5 text-gray-600 text-xs sm:text-sm\">Schüler:innen & Teams in Kleingruppen</td>\n        </tr>\n        <tr class=\"border-b border-gray-100\">\n          <td class=\"py-2.5 pr-4 font-semibold text-gray-900 text-xs sm:text-sm\">Schwerpunkte</td>\n          <td class=\"py-2.5 pr-4 text-gray-600 text-xs sm:text-sm\">Toleranz, gegenseitige Achtung, Zivilcourage, Vielfalt</td>\n          <td class=\"py-2.5 text-gray-600 text-xs sm:text-sm\">Experimentieren, MINT, Naturwissenschaft & Technik</td>\n        </tr>\n        <tr class=\"border-b border-gray-100\">\n          <td class=\"py-2.5 pr-4 font-semibold text-gray-900 text-xs sm:text-sm\">Format</td>\n          <td class=\"py-2.5 pr-4 text-gray-600 text-xs sm:text-sm\">Kunst, Text, Video, Medien & Schulaktionen</td>\n          <td class=\"py-2.5 text-gray-600 text-xs sm:text-sm\">Eigene Messestände mit Live-Experimenten</td>\n        </tr>\n        <tr class=\"border-b border-gray-100\">\n          <td class=\"py-2.5 pr-4 font-semibold text-gray-900 text-xs sm:text-sm\">Turnus</td>\n          <td class=\"py-2.5 pr-4 text-gray-600 text-xs sm:text-sm\">Jährlich mit partizipativem Motto</td>\n          <td class=\"py-2.5 text-gray-600 text-xs sm:text-sm\">Einmal im Jahr</td>\n        </tr>\n        <tr class=\"border-b border-gray-100\">\n          <td class=\"py-2.5 pr-4 font-semibold text-gray-900 text-xs sm:text-sm\">Prämierung</td>\n          <td class=\"py-2.5 pr-4 text-gray-600 text-xs sm:text-sm\">Öffentliche Auszeichnungsfeier & Urkunden</td>\n          <td class=\"py-2.5 text-gray-600 text-xs sm:text-sm\">Jurybewertung & Kür des besten Projekts</td>\n        </tr>\n        <tr class=\"border-b border-gray-100\">\n          <td class=\"py-2.5 pr-4 font-semibold text-gray-900 text-xs sm:text-sm\">Kosten</td>\n          <td class=\"py-2.5 pr-4 text-gray-600 text-xs sm:text-sm\">100% kostenfrei</td>\n          <td class=\"py-2.5 text-gray-600 text-xs sm:text-sm\">100% kostenfrei</td>\n        </tr>\n            </tbody>\n          </table>\n        </div>\n      </section>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "#f9fafb"
+        },
+        "order": 2
+      }
+    ]
+  },
+  {
+    "slug": "projekte/wettbewerbe/bildungsmesse",
+    "title": "Bildungsmesse – Jährliche Messe für Schüler-Experimente & Projekte",
+    "description": "Die Bildungsmesse des Lernzirkel Ludwigshafen e.V. findet einmal im Jahr statt: Schülerteams präsentieren eigene Experimente an Messeständen und forschen gemeinsam mit anschließender Prämierung.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "projekte/wettbewerbe",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Bildungsmesse",
+          "eyebrow": "Bildungsmesse & Wettbewerb · 1x jährlich · Kostenlos",
+          "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/08/Download-2-1.jpg",
+          "subtitle": "Begeisterung für Lernen, Forschen und Experimentieren – Schülerteams präsentieren eigene Entdeckungen an interaktiven Messeständen."
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"max-w-4xl mx-auto space-y-8\">\n      <div class=\"p-6 rounded-2xl bg-gradient-to-r from-amber-50 to-orange-50 border border-amber-200\">\n        <p class=\"text-base sm:text-lg font-medium leading-relaxed\">\n          Unsere <strong>Bildungsmesse</strong> findet <strong>einmal im Jahr</strong> statt. Ziel dieser Veranstaltung ist es, die <strong>Motivation am Lernen und Experimentieren</strong> nachhaltig zu fördern.\n        </p>\n        <p class=\"text-sm text-slate-600 mt-2\">\n          Schüler und Schülerinnen bereiten in kleinen Gruppen Experimente und Projekte vor, die sie dann auf der Bildungsmesse an eigenen Ständen präsentieren.\n        </p>\n      </div>\n\n      <section>\n        <h2 class=\"text-xl font-bold text-gray-900 mb-3\">Lernen durch Erleben und Ausprobieren</h2>\n        <p class=\"mb-3\">Auf der Bildungsmesse stehen die Kinder und Jugendlichen im Mittelpunkt: Sie werden selbst zu Forscherinnen und Forschern. Statt reiner Theorie lernen sie wissenschaftliche Zusammenhänge durch eigene Versuche kennen und erfahren, wie spannend und alltagsnah Bildung sein kann.</p>\n        <p>Dafür werden einzelne Messestände aufgebaut, die von den Besucherinnen und Besuchern bestaunt und interaktiv erkundet werden können. Mitschüler:innen, Eltern, Lehrkräfte und Interessierte aus der Stadtgesellschaft sind herzlich eingeladen, mitzumachen und sich inspirieren zu lassen.</p>\n      </section>\n\n      <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-4\">\n        <div class=\"p-5 rounded-2xl border border-amber-200/70 bg-amber-50/40\">\n          <h3 class=\"font-bold text-base text-gray-900 mb-2\">Experimentieren & Forschen</h3>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">Naturwissenschaftliche Phänomene und technische Zusammenhänge werden durch anschauliche Versuche begreifbar gemacht.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-amber-200/70 bg-amber-50/40\">\n          <h3 class=\"font-bold text-base text-gray-900 mb-2\">Teamarbeit in Kleingruppen</h3>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">Schülerinnen und Schüler erarbeiten ihre Projekte gemeinsam in Teams, verteilen Aufgaben und stärken ihre Kooperationsfähigkeit.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-amber-200/70 bg-amber-50/40\">\n          <h3 class=\"font-bold text-base text-gray-900 mb-2\">Eigene Messestände</h3>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">Jede Gruppe gestaltet einen eigenen Stand, präsentiert ihre Versuche live vor Publikum und beantwortet neugierige Fragen.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-amber-200/70 bg-amber-50/40\">\n          <h3 class=\"font-bold text-base text-gray-900 mb-2\">Würdigung & Prämierung</h3>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">Eine Jury bewertet alle Einreichungen. Zum Abschluss wird die Gruppe mit dem besten Projekt feierlich als Gewinner gekürt.</p>\n        </div>\n      </div>\n\n      <section>\n        <h3 class=\"text-lg font-bold text-gray-900 mb-1\">Der Ablauf: Vom Einfall zur Auszeichnung</h3>\n        <p class=\"text-sm text-gray-600 mb-3\">So entsteht ein erfolgreicher Beitrag für die Bildungsmesse:</p>\n        <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3.5\">\n        <div class=\"p-4 rounded-xl bg-white border border-gray-200 flex items-start gap-3.5\">\n          <span class=\"text-lg font-extrabold text-amber-600 font-mono shrink-0\">01</span>\n          <div>\n            <h4 class=\"font-bold text-xs text-gray-900\">Themenfindung & Projektentwicklung</h4>\n            <p class=\"text-[11px] text-gray-500 mt-0.5 leading-relaxed\">Schüler:innen wählen ein spannendes Thema aus Naturwissenschaft, Technik oder Umwelt und planen in Kleingruppen ihren Versuchsaufbau.</p>\n          </div>\n        </div>\n        <div class=\"p-4 rounded-xl bg-white border border-gray-200 flex items-start gap-3.5\">\n          <span class=\"text-lg font-extrabold text-amber-600 font-mono shrink-0\">02</span>\n          <div>\n            <h4 class=\"font-bold text-xs text-gray-900\">Vorbereitung & Versuchsaufbau</h4>\n            <p class=\"text-[11px] text-gray-500 mt-0.5 leading-relaxed\">Mit Unterstützung von Lehrkräften und Betreuern werden Experimente getestet, Anschauungsmaterialien erstellt und Messestände vorbereitet.</p>\n          </div>\n        </div>\n        <div class=\"p-4 rounded-xl bg-white border border-gray-200 flex items-start gap-3.5\">\n          <span class=\"text-lg font-extrabold text-amber-600 font-mono shrink-0\">03</span>\n          <div>\n            <h4 class=\"font-bold text-xs text-gray-900\">Der Messetag & Live-Vorführungen</h4>\n            <p class=\"text-[11px] text-gray-500 mt-0.5 leading-relaxed\">Die Stände öffnen für Besucher:innen, Familien, Mitschüler:innen und Gäste. Die Gruppen führen ihre Experimente live vor.</p>\n          </div>\n        </div>\n        <div class=\"p-4 rounded-xl bg-white border border-gray-200 flex items-start gap-3.5\">\n          <span class=\"text-lg font-extrabold text-amber-600 font-mono shrink-0\">04</span>\n          <div>\n            <h4 class=\"font-bold text-xs text-gray-900\">Jurybewertung & Feierliche Siegerehrung</h4>\n            <p class=\"text-[11px] text-gray-500 mt-0.5 leading-relaxed\">Eine unabhängige Jury begutachtet jedes Projekt. Das überzeugendste Team gewinnt den Hauptpreis, und alle Teilnehmenden erhalten eine Urkunde.</p>\n          </div>\n        </div>\n        </div>\n      </section>\n\n      <div class=\"p-6 rounded-2xl bg-amber-900 text-white\">\n        <span class=\"text-xs font-bold uppercase tracking-wider text-amber-300 block mb-2\">Höhepunkt der Bildungsmesse</span>\n        <h3 class=\"text-lg font-bold text-white mb-2\">Feierliche Prämierung des Siegerprojekts</h3>\n        <p class=\"text-sm sm:text-base leading-relaxed text-amber-100\">\n          Zum krönenden Abschluss der Messe wird <strong>die Gruppe mit dem besten Projekt zum Gewinner gekürt</strong>. Neben dem begehrten Siegerpreis erhalten alle beteiligten Kinder und Jugendlichen Anerkennung und Urkunden für ihren engagierten Einsatz.\n        </p>\n      </div>\n\n      <div class=\"bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200/80 space-y-4\">\n        <h3 class=\"text-lg font-bold text-gray-900\">Vielfältige Themenwelten auf der Messe</h3>\n        <p class=\"text-sm text-gray-700 leading-relaxed\">Die Experimente und Projekte umfassen ein breites Spektrum an alltagsnahen und naturwissenschaftlichen Fachgebieten:</p>\n        <div class=\"flex flex-wrap gap-2 pt-1\">\n          <span class=\"px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-xs font-medium text-slate-700\">Naturwissenschaften & Chemie</span>\n          <span class=\"px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-xs font-medium text-slate-700\">Physik & Mechanik</span>\n          <span class=\"px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-xs font-medium text-slate-700\">Biologie & Ökologie</span>\n          <span class=\"px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-xs font-medium text-slate-700\">Umweltschutz & Nachhaltigkeit</span>\n          <span class=\"px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-xs font-medium text-slate-700\">Technik, Elektronik & Robotik</span>\n          <span class=\"px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-xs font-medium text-slate-700\">Kreative Erfindungen im Alltag</span>\n        </div>\n      </div>\n\n      <section>\n        <h3 class=\"text-lg font-bold text-gray-900 mb-3\">Die Bildungsmesse auf einen Blick</h3>\n        <div class=\"space-y-2 text-sm text-gray-700\"><div class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Einmal im Jahr stattfindende Leistungsschau und Bildungsfest</span></div><div class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Aktive Förderung der Freude am Lernen, Forschen und Experimentieren</span></div><div class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Praktische Erfahrung im Präsentieren vor Publikum und Jury</span></div><div class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Stärkung von Selbstvertrauen, Teamgeist und Sprachkompetenz</span></div><div class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Feierliche Kür des besten Projekts mit Auszeichnungen und Urkunden</span></div><div class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>100% kostenfreie Teilnahme für alle Schülerinnen und Schüler</span></div></div>\n      </section>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "MapPin",
+              "email": "info@lernzirkel-online.de",
+              "title": "Kontaktstelle",
+              "description": "Lernzirkel Ludwigshafen e.V.<br/>Ludwigsplatz 9a, 67059 Ludwigshafen<br/>Telefon: 0621 30737271"
+            },
+            {
+              "icon": "ArrowRight",
+              "title": "Jetzt anmelden",
+              "linkUrl": "/kontakt",
+              "linkText": "Kontakt aufnehmen",
+              "description": "Kontaktieren Sie uns für weitere Informationen zur Teilnahme."
+            }
+          ],
+          "title": "Fragen zur Bildungsmesse?",
+          "columns": 2,
+          "eyebrow": "Mitmachen & Besuchen",
+          "subtitle": "Möchten Sie mit einer Schülergruppe teilnehmen oder als Besucher dabei sein? Unser Team berät Sie gerne."
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "#f9fafb"
+        },
+        "order": 2
+      }
+    ]
+  },
+  {
+    "slug": "projekte/wettbewerbe/wir-sind-vielfalt",
+    "title": "Wir sind Vielfalt – Jährlicher Wettbewerb für Schüler & Jugendliche",
+    "description": "Der Schüler- und Jugendwettbewerb „Wir sind Vielfalt“ stärkt Toleranz, gegenseitige Achtung und soziales Miteinander in Ludwigshafen und der Region. Jährlich mit wechselnden Mottos und feierlicher Preisverleihung.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "projekte/wettbewerbe",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Wir sind Vielfalt",
+          "eyebrow": "Wettbewerb & Jugendinitiative · Jährliche Auszeichnung · Kostenlos",
+          "imageUrl": "https://lernzirkel-online.de/wp-content/uploads/2016/08/Beitragsbild.jpg",
+          "subtitle": "Der Wettbewerb für Schüler:innen und Jugendliche zur Förderung von Toleranz, sozialer Verantwortung und Zusammenleben in Vielfalt."
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"max-w-4xl mx-auto space-y-8\">\n      <div class=\"p-6 rounded-2xl bg-gradient-to-r from-rose-50 to-amber-50 border border-rose-100\">\n        <p class=\"text-base sm:text-lg font-medium leading-relaxed\">\n          Der Wettbewerb unter dem Titel <strong>„Wir sind Vielfalt\"</strong> richtet sich an Schüler und Jugendliche. Er wird jährlich ausgetragen.\n        </p>\n        <p class=\"text-sm text-slate-600 mt-2\">\n          Die Wettbewerbsreihe zielt darauf ab, sowohl das pluralistische Verständnis als auch das Gemeinsame in der Gesellschaft weiter zu fördern.\n        </p>\n      </div>\n\n      <section>\n        <h2 class=\"text-xl font-bold text-gray-900 mb-3\">Werte für ein gelebtes Miteinander</h2>\n        <p>Dazu sollen Werte, die wichtig für das Miteinander der Bürger sind und dem Zusammenleben in Vielfalt dienen, vermittelt bzw. gestärkt werden – wie z.B. <strong>Toleranz, Verständnis, gegenseitige Achtung und soziale Verantwortung</strong>.</p>\n      </section>\n\n      <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-4\">\n        <div class=\"p-5 rounded-2xl border border-rose-100 bg-rose-50/40\">\n          <h3 class=\"font-bold text-base text-gray-900 mb-2\">Toleranz & Akzeptanz</h3>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">Vorurteile abbauen, unterschiedliche Lebensentwürfe und kulturelle Hintergründe wertschätzend als Bereicherung verstehen.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-rose-100 bg-rose-50/40\">\n          <h3 class=\"font-bold text-base text-gray-900 mb-2\">Gegenseitiges Verständnis</h3>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">Perspektiven wechseln, einander aufmerksam zuhören und das Verbindende über das Trennende stellen.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-rose-100 bg-rose-50/40\">\n          <h3 class=\"font-bold text-base text-gray-900 mb-2\">Gegenseitige Achtung</h3>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">Die unantastbare Würde jedes Einzelnen als festes Fundament eines respektvollen und friedlichen Miteinanders.</p>\n        </div>\n        <div class=\"p-5 rounded-2xl border border-rose-100 bg-rose-50/40\">\n          <h3 class=\"font-bold text-base text-gray-900 mb-2\">Soziale Verantwortung</h3>\n          <p class=\"text-xs text-gray-600 leading-relaxed\">Zivilcourage im Alltag zeigen, Mitverantwortung für die Gemeinschaft übernehmen und schwächere Mitschüler:innen stärken.</p>\n        </div>\n      </div>\n\n      <div class=\"bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200/80 space-y-3\">\n        <h3 class=\"text-lg font-bold text-gray-900\">Partizipatives Konzept & Jährlich wechselndes Motto</h3>\n        <p class=\"text-sm text-gray-700 leading-relaxed\">Der Name <strong>„Wir sind Vielfalt\"</strong> stellt den verlässlichen Rahmen für ein sich jährlich änderndes Wettbewerbsthema bzw. Motto dar.</p>\n        <p class=\"text-sm text-gray-700 leading-relaxed\">Besonderer Wert wird auf Partizipation gelegt: <strong>Die Themen werden unter aktiver Beteiligung der Schüler und Jugendlichen festgelegt</strong>, sodass Fragen verhandelt werden, die junge Menschen in ihrem Alltag und Lebensumfeld wirklich bewegen.</p>\n      </div>\n\n      <div class=\"p-6 rounded-2xl bg-sky-900 text-white\">\n        <span class=\"text-xs font-bold uppercase tracking-wider text-sky-300 block mb-2\">Anerkennung & Festliche Prämierung</span>\n        <p class=\"text-sm sm:text-base leading-relaxed text-sky-100\">\n          Dieser Wettbewerb soll mit der Beteiligung insbesondere der jugendlichen Bürger ein fester Bestandteil der Kultur- und Bildungslandschaft in der Region Ludwigshafen, Mainz und Umgebung sein. <strong>Die Teilnehmer werden im Rahmen einer festlichen Prämierungsveranstaltung öffentlich für ihre Bemühungen geehrt.</strong>\n        </p>\n      </div>\n\n      <section>\n        <h3 class=\"text-lg font-bold text-gray-900 mb-1\">Mögliche Beitragsformate</h3>\n        <p class=\"text-sm text-gray-600 mb-3\">Jugendliche können ihre Ideen in den unterschiedlichsten Formen einreichen:</p>\n        <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-3.5\">\n        <div class=\"p-4 rounded-xl bg-white border border-gray-200 flex items-start gap-3\">\n          <div>\n            <h4 class=\"font-bold text-xs text-gray-900\">Kreativ & Bildende Kunst</h4>\n            <p class=\"text-[11px] text-gray-500 mt-0.5 leading-relaxed\">Zeichnungen, Gemälde, Skulpturen, Collagen oder Fotoreihen zu den jeweiligen Jahresthemen.</p>\n          </div>\n        </div>\n        <div class=\"p-4 rounded-xl bg-white border border-gray-200 flex items-start gap-3\">\n          <div>\n            <h4 class=\"font-bold text-xs text-gray-900\">Wort & Text</h4>\n            <p class=\"text-[11px] text-gray-500 mt-0.5 leading-relaxed\">Gedichte, Essays, Poetry Slam Texte, Kurzgeschichten oder Reportagen.</p>\n          </div>\n        </div>\n        <div class=\"p-4 rounded-xl bg-white border border-gray-200 flex items-start gap-3\">\n          <div>\n            <h4 class=\"font-bold text-xs text-gray-900\">Digitale Medien & Film</h4>\n            <p class=\"text-[11px] text-gray-500 mt-0.5 leading-relaxed\">Kurzfilme, Podcasts, Video-Interviews, Social-Media-Kampagnen oder Web-Projekte.</p>\n          </div>\n        </div>\n        <div class=\"p-4 rounded-xl bg-white border border-gray-200 flex items-start gap-3\">\n          <div>\n            <h4 class=\"font-bold text-xs text-gray-900\">Aktionen & Projekte</h4>\n            <p class=\"text-[11px] text-gray-500 mt-0.5 leading-relaxed\">Gemeinsame Schulhof-Initiativen, interkulturelle Begegnungstage und Solidaritätsaktionen.</p>\n          </div>\n        </div>\n        </div>\n      </section>\n\n      <section>\n        <h3 class=\"text-lg font-bold text-gray-900 mb-3\">Der Wettbewerb auf einen Blick</h3>\n        <div class=\"space-y-2 text-sm text-gray-700\"><div class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Jährlich wechselndes Motto unter direkter Mitbestimmung der Jugendlichen</span></div><div class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Offen für alle Schulformen, Jugendgruppen und Altersstufen</span></div><div class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Feierliche Prämierungsveranstaltung mit öffentlicher Auszeichnung und Urkunden</span></div><div class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Stärkung demokratischer Werte und Förderung des interkulturellen Dialogs</span></div><div class=\"flex items-start gap-3\"><span class=\"text-emerald-600\">✓</span><span>Kostenlose Teilnahme für alle teilnehmenden Schüler:innen</span></div></div>\n      </section>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "MapPin",
+              "email": "info@lernzirkel-online.de",
+              "title": "Kontaktstelle",
+              "description": "Lernzirkel Ludwigshafen e.V.<br/>Ludwigsplatz 9a, 67059 Ludwigshafen<br/>Telefon: 0621 30737271"
+            },
+            {
+              "icon": "ArrowRight",
+              "title": "Kontakt aufnehmen",
+              "linkUrl": "/kontakt",
+              "linkText": "Jetzt anfragen",
+              "description": "Anfragen zur Teilnahme oder Einreichung gerne über unser Kontaktformular."
+            }
+          ],
+          "title": "Fragen zum Wettbewerb?",
+          "columns": 2,
+          "eyebrow": "Mitmachen & Einreichen",
+          "subtitle": "Ob als teilnehmende Gruppe, Lehrkraft oder Schule – wenden Sie sich gerne jederzeit an unser Organisationsteam."
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "#f9fafb"
+        },
+        "order": 2
+      }
+    ]
+  },
+  {
+    "slug": "projekte/dsee",
+    "title": "DSEE Projekt: Ehrenamt stärken",
+    "description": "Ein Projekt in Kooperation mit der Deutschen Stiftung für Engagement und Ehrenamt (DSEE) zur Stärkung lokaler Ehrenamtsstrukturen in Ludwigshafen.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "projekte",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "DSEE Projekt: Ehrenamt stärken",
+          "eyebrow": "Aktuelles Projekt",
+          "imageUrl": "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop",
+          "subtitle": "Ein Projekt in Kooperation mit der Deutschen Stiftung für Engagement und Ehrenamt zur Stärkung lokaler Ehrenamtsstrukturen."
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"max-w-4xl mx-auto space-y-8\">\n      <section>\n        <h3 class=\"text-2xl font-bold text-primary mb-4\">Über das Projekt</h3>\n        <p class=\"mb-4\">\n          Im Rahmen unseres Projekts, gefördert durch die <strong>Deutsche Stiftung für Engagement und Ehrenamt (DSEE)</strong>,\n          setzen wir uns aktiv für den Aufbau und die Stärkung lokaler Ehrenamtsstrukturen in Ludwigshafen ein.\n        </p>\n        <p>\n          Ohne das Engagement von Freiwilligen wären viele unserer Angebote nicht möglich. Wir suchen stetig nach motivierten Menschen,\n          die sich im Rahmen des DSEE-Projekts bei uns einbringen möchten – sei es als Mentor, im Sprachcafé oder bei der Nachhilfe.\n        </p>\n      </section>\n\n      <section>\n        <h3 class=\"text-2xl font-bold text-primary mb-4\">Unsere Ziele</h3>\n        <div class=\"grid sm:grid-cols-2 gap-6\">\n          <div class=\"bg-white p-6 rounded-xl border border-gray-100\">\n            <h4 class=\"font-bold text-primary mb-2\">Strukturen schaffen</h4>\n            <p class=\"text-sm leading-relaxed text-gray-600\">Aufbau von nachhaltigen Netzwerken zwischen Freiwilligen und Hilfesuchenden im Bildungsbereich.</p>\n          </div>\n          <div class=\"bg-white p-6 rounded-xl border border-gray-100\">\n            <h4 class=\"font-bold text-primary mb-2\">Qualifizierung</h4>\n            <p class=\"text-sm leading-relaxed text-gray-600\">Begleitung, Schulung und Weiterbildung der ehrenamtlichen Helferinnen und Helfer.</p>\n          </div>\n        </div>\n      </section>\n\n      <div class=\"bg-amber-50/50 p-8 rounded-xl border border-amber-100\">\n        <h4 class=\"font-bold text-primary text-xl mb-4\">Schwerpunkte:</h4>\n        <ul class=\"space-y-2\">\n          <li class=\"flex items-start gap-2\"><span class=\"text-accent font-bold\">✓</span> Stärkung ehrenamtlicher Strukturen</li>\n          <li class=\"flex items-start gap-2\"><span class=\"text-accent font-bold\">✓</span> Förderung von Integration und Teilhabe</li>\n          <li class=\"flex items-start gap-2\"><span class=\"text-accent font-bold\">✓</span> Qualifizierung von Engagierten</li>\n        </ul>\n      </div>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "Users",
+              "title": "Projekt-Infos",
+              "description": "Zielgruppe: Ehrenamtliche & Engagierte<br/>Förderer: DSEE<br/>Status: Aktiv"
+            },
+            {
+              "icon": "HeartHandshake",
+              "title": "Jetzt engagieren",
+              "linkUrl": "/kontakt",
+              "linkText": "Kontakt aufnehmen",
+              "description": "Interesse geweckt? Kontaktieren Sie uns unverbindlich für weitere Informationen zur Mitarbeit."
+            }
+          ],
+          "columns": 2
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "#f9fafb"
+        },
+        "order": 2
+      }
+    ]
+  },
+  {
+    "slug": "aol-yoes",
+    "title": "AÖL-YÖS-Beratung",
+    "description": "Beratung und Vorbereitung für die YÖS-Prüfung (Studium in der Türkei) und offenes Gymnasium (AÖL).",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": null,
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "AÖL-YÖS-Beratung",
+          "subtitle": "Ihr Weg zum Studium in der Türkei"
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "TEXT",
+        "content": {
+          "text": "<p>Träumen Sie davon, in der Türkei zu studieren? Wir bieten umfassende Beratung und Vorbereitungskurse für die YÖS-Prüfung (Yabancı Uyruklu Öğrenci Sınavı) sowie Unterstützung für das offene Gymnasium (Açık Öğretim Lisesi - AÖL).</p><p>Die YÖS-Prüfung ist die zentrale Aufnahmeprüfung für ausländische Studenten an türkischen Universitäten. Sie prüft vor allem grundlegende Lernfähigkeiten und Mathematik. Eine gezielte Vorbereitung ist der Schlüssel zum Erfolg.</p>",
+          "title": "Was ist YÖS?"
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "GraduationCap",
+              "title": "Umfassende Beratung",
+              "description": "Welche Universitäten kommen in Frage? Welche Fristen gelten? Wir klären all Ihre Fragen rund um das Studium in der Türkei."
+            },
+            {
+              "icon": "BookOpen",
+              "title": "YÖS-Vorbereitungskurse",
+              "description": "Gezieltes Training in Mathematik und Logik (IQ), basierend auf aktuellen Prüfungsfragen der türkischen Universitäten."
+            },
+            {
+              "icon": "School",
+              "title": "AÖL (Açık Lise)",
+              "description": "Unterstützung und Nachhilfe für Schüler des türkischen Fern-Gymnasiums (Açık Öğretim Lisesi), um den Schulabschluss erfolgreich zu meistern."
+            },
+            {
+              "icon": "FileCheck",
+              "title": "Bewerbungshilfe",
+              "description": "Wir unterstützen Sie aktiv bei der Anmeldung zur YÖS-Prüfung und bei der späteren Bewerbung an Ihren Wunschuniversitäten."
+            }
+          ],
+          "title": "Unser Angebot",
+          "columns": 2
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "#f9fafb"
+        },
+        "order": 2
+      },
+      {
+        "type": "BANNER",
+        "content": {
+          "title": "Starten Sie jetzt Ihre Vorbereitung!",
+          "subtitle": "Ein gutes YÖS-Ergebnis öffnet Ihnen die Türen zu den besten Universitäten der Türkei.",
+          "buttonLink": "/kontakt",
+          "buttonText": "Beratungstermin vereinbaren"
+        },
+        "design": {
+          "padding": "py-16",
+          "buttonBg": "#e63946",
+          "minHeight": "min-h-[280px]",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "buttonColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 3
+      }
+    ]
+  },
+  {
+    "slug": "jugendbetreuung",
+    "title": "Jugendbetreuung",
+    "description": "Unsere Angebote zur Jugendbetreuung, Freizeitgestaltung und sozialen Entwicklung.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": null,
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Jugendbetreuung",
+          "subtitle": "Gemeinsam wachsen, lernen und Freizeit sinnvoll gestalten"
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "TEXT",
+        "content": {
+          "text": "<p>Jugendbetreuung bedeutet für uns mehr als nur eine Aufsicht nach der Schule. Es geht um die Schaffung eines sicheren Raums, in dem sich Jugendliche entfalten, soziale Kompetenzen stärken und ihre Freizeit sinnvoll verbringen können.</p>"
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "FEATURES",
+        "content": {
+          "items": [
+            {
+              "icon": "Users",
+              "text": "Unsere erfahrenen Pädagogen und Betreuer stehen den Jugendlichen als Ansprechpartner bei alltäglichen Herausforderungen zur Seite. Wir hören zu und unterstützen.",
+              "title": "Pädagogische Begleitung"
+            },
+            {
+              "icon": "Puzzle",
+              "text": "Ob Ausflüge, kreative Workshops oder sportliche Aktivitäten – wir fördern den Teamgeist und bieten spannende Alternativen zum Medienkonsum.",
+              "title": "Gemeinsame Aktivitäten"
+            }
+          ]
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "#f9fafb"
+        },
+        "order": 2
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"max-w-3xl mx-auto space-y-6\">\n      <div class=\"bg-gray-50 border-l-4 border-accent p-6 rounded-r-xl\">\n        <h3 class=\"text-xl font-bold mb-2\">Unsere Ziele</h3>\n        <ul class=\"list-disc pl-6 space-y-1\">\n          <li>Stärkung des Selbstbewusstseins</li>\n          <li>Förderung sozialer Kompetenzen und Toleranz</li>\n          <li>Sinnvolle Freizeitgestaltung</li>\n          <li>Gewaltprävention</li>\n        </ul>\n      </div>\n      <p>Interesse an unseren Jugendangeboten? Wir freuen uns über jede neue Teilnehmerin und jeden neuen Teilnehmer!</p>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-8",
+          "backgroundColor": "bg-white"
+        },
+        "order": 3
+      },
+      {
+        "type": "BANNER",
+        "content": {
+          "title": "Jetzt mitmachen",
+          "subtitle": "Wir freuen uns über jede neue Teilnehmerin und jeden neuen Teilnehmer!",
+          "buttonLink": "/kontakt",
+          "buttonText": "Kontakt aufnehmen"
+        },
+        "design": {
+          "padding": "py-16",
+          "buttonBg": "#e63946",
+          "minHeight": "min-h-[260px]",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "buttonColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 4
+      }
+    ]
+  },
+  {
+    "slug": "kinder-jugendliche",
+    "title": "Kinder- & Jugendarbeit",
+    "description": "Nachhilfe, Prüfungsvorbereitung, Hausaufgabenbetreuung und Jugendbetreuung beim Lernzirkel Ludwigshafen e.V.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": null,
+    "sections": [
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "Pencil",
+              "title": "Intensive Nachhilfe",
+              "description": "In kleinen Gruppen oder im Einzelunterricht. Für alle Fächer von der 2. bis zur 13. Klasse. Individuelle Förderung für bessere Noten."
+            },
+            {
+              "icon": "Trophy",
+              "title": "Prüfungsvorbereitung",
+              "description": "Gezielte und intensive Vorbereitung auf Klassenarbeiten, die Mittlere Reife oder das Abitur. Angstfrei in die Prüfung gehen."
+            },
+            {
+              "icon": "Puzzle",
+              "title": "Hausaufgabenbetreuung",
+              "description": "Ruhige Atmosphäre und pädagogische Betreuung, damit die Hausaufgaben vollständig und richtig erledigt werden."
+            },
+            {
+              "icon": "Lightbulb",
+              "title": "Mentoring & Freizeit",
+              "description": "Jugendbetreuung, Mentoring-Programme sowie abwechslungsreiche Ferienprogramme und Freizeitangebote."
+            }
+          ],
+          "title": "Kinder- & Jugendarbeit",
+          "columns": 2,
+          "eyebrow": "Für die Zukunft",
+          "subtitle": "Wir unterstützen Schülerinnen und Schüler auf ihrem Bildungsweg. Mit gezielter Förderung, Geduld und modernen Lehrmethoden helfen wir dabei, schulische Defizite abzubauen und neue Potenziale zu wecken."
+        },
+        "design": {
+          "padding": "py-16",
+          "backgroundColor": "#f9fafb"
+        },
+        "order": 0
+      },
+      {
+        "type": "BANNER",
+        "content": {
+          "title": "Kostenlose Förderung möglich (BuT)",
+          "subtitle": "Wussten Sie schon? Über das Bildungs- und Teilhabepaket (BuT) können die Kosten für Nachhilfe unter bestimmten Voraussetzungen zu 100% übernommen werden. Wir beraten Sie gerne bei der Antragstellung!",
+          "buttonLink": "/kontakt",
+          "buttonText": "Jetzt Platz sichern"
+        },
+        "design": {
+          "padding": "py-16",
+          "buttonBg": "#e63946",
+          "minHeight": "min-h-[280px]",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "buttonColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 1
+      }
+    ]
+  },
+  {
+    "slug": "spenden",
+    "title": "Spenden & Mitgliedschaft",
+    "description": "Unterstützen Sie den Lernzirkel Ludwigshafen e.V. durch eine Spende oder werden Sie Mitglied unseres gemeinnützigen Vereins.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "ueber-uns",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Werden Sie Teil unserer Mission",
+          "eyebrow": "Unterstützen Sie uns",
+          "subtitle": "Wir, die Mitglieder des Lernzirkel Ludwigshafen e.V., fördern die Integration und Bildung."
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "TEXT",
+        "content": {
+          "text": "<p>Unser Verein hat im Moment in der Region Rheinland-Pfalz viele Mitglieder und Fördermitglieder, die sich alle ehrenamtlich und unbezahlt für dieses Ziel einsetzen.</p><p>Wenn wir uns die Arbeit anschauen, die noch zu leisten ist, dann finden wir: <strong>Es müssen mehr Mitglieder werden.</strong> Deshalb fordern wir Sie auf: Unterstützen Sie unsere Idee einer Integration und Bildung durch Ihre Zugehörigkeit zu unserem Verein.</p><div class=\"bg-blue-50 p-6 rounded-lg border border-blue-100 my-6\"><h3 class=\"text-xl font-bold mb-3\">Wie Sie uns unterstützen können:</h3><ul class=\"list-disc pl-6 space-y-1\"><li>Durch Ihre ehrenamtliche Mitarbeit an unseren Veranstaltungen und Projekten</li><li>Als Sponsor</li><li>Durch Ihre Mitgliedschaft in unserem Verein</li></ul></div><p class=\"font-medium bg-gray-50 p-4 rounded-lg border border-gray-200\">Das geht ganz einfach und kostet Sie nur <strong>60 Euro jährlich</strong>, die Sie von Ihrer Steuer absetzen können.</p>",
+          "title": "Mitgliedschaft im Lernzirkel"
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "Phone",
+              "email": "info@lernzirkel-online.de",
+              "title": "Jetzt mitmachen!",
+              "description": "Sie möchten Mitglied werden oder uns unterstützen? Rufen Sie uns an: <a href=\"tel:062130737271\">0621 30 73 72 71</a>"
+            },
+            {
+              "icon": "CreditCard",
+              "title": "Spendenkonto",
+              "description": "Kontoinhaber: Lernzirkel Ludwigshafen e.V.<br/>Bankinstitut: wird auf Anfrage mitgeteilt<br/>Verwendungszweck: Spende + Ihr Name<br/><br/><em>Als gemeinnütziger Verein sind wir berechtigt, Spendenbescheinigungen auszustellen. Ihre Mitgliedsbeiträge und Spenden sind steuerlich absetzbar.</em>"
+            }
+          ],
+          "columns": 2
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "#f9fafb"
+        },
+        "order": 2
+      }
+    ]
+  },
+  {
+    "slug": "telc-pruefungen",
+    "title": "telc Prüfungen A1-C1",
+    "description": "Offizielles telc Prüfungszentrum in Ludwigshafen: Anmeldung, Hinweise und Informationen zu den Sprachprüfungen A1 bis C1.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "kurse",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "telc Prüfungen A1-C1",
+          "eyebrow": "Zertifizierung"
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"max-w-3xl mx-auto space-y-8\">\n      <div class=\"bg-red-50 border-l-4 border-red-500 p-6 rounded-r-lg\">\n        <h3 class=\"font-bold text-red-800 text-lg mb-1\">Jetzt einen Platz sichern!</h3>\n        <p class=\"text-red-700 m-0\">Anmeldung vor Ort oder Online möglich.</p>\n      </div>\n\n      <div class=\"bg-gray-50 p-8 rounded-xl border border-gray-200 text-center\">\n        <h3 class=\"text-2xl font-bold text-primary mb-4\">Online Anmeldung</h3>\n        <p class=\"mb-6 text-gray-600\">Sichern Sie sich Ihren Prüfungsplatz bequem von zu Hause aus über das offizielle Prüfungscenter.</p>\n        <a href=\"https://pruefungscenter.de/#/de/classes?location=Ludwigshafen%20am%20Rhein\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"inline-flex items-center justify-center bg-accent text-white hover:bg-accent/90 font-bold py-4 px-8 rounded-lg transition-colors text-lg\">\n          Hier zur Online Anmeldung ↗\n        </a>\n      </div>\n\n      <section>\n        <h3 class=\"text-2xl font-bold mb-4\">Wichtige Hinweise zur Anmeldung</h3>\n        <div class=\"grid sm:grid-cols-2 gap-6\">\n          <div class=\"bg-white p-6 rounded-lg border border-gray-100\">\n            <p class=\"text-sm font-medium m-0\">Die Anmeldung ist erst nach Erhalt der <strong>vollständigen Anmeldegebühr</strong> gültig.</p>\n          </div>\n          <div class=\"bg-white p-6 rounded-lg border border-gray-100\">\n            <p class=\"text-sm font-medium m-0\">Bei vor Ort Anmeldungen ist <strong>nur Barzahlung</strong> möglich.</p>\n          </div>\n        </div>\n      </section>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "Mail",
+              "email": "exams@lernzirkel-online.de",
+              "title": "Haben Sie Fragen zu den Prüfungen?",
+              "description": "Schreiben Sie uns gerne eine E-Mail."
+            }
+          ],
+          "columns": 1
+        },
+        "design": {
+          "padding": "py-12",
+          "textAlign": "text-center",
+          "backgroundColor": "#f9fafb"
+        },
+        "order": 2
+      }
+    ]
+  },
+  {
+    "slug": "deutsch-grundbildung",
+    "title": "Deutsch & Grundbildung",
+    "description": "Integrationskurse, ESF+ Alphabetisierung, landesgeförderte Sprachkurse und Privat-/Firmenkurse beim Lernzirkel Ludwigshafen e.V.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": null,
+    "sections": [
+      {
+        "type": "CARD_GRID",
+        "content": {
+          "items": [
+            {
+              "icon": "BookOpen",
+              "title": "Integrationskurse",
+              "linkUrl": "/deutsch-grundbildung/integrationskurse",
+              "linkText": "Weitere Informationen",
+              "description": "Allgemeine Integrationskurse sowie Kurse mit Alphabetisierung, gefördert durch das BAMF. Der Fokus liegt auf Sprache und Orientierung in Deutschland."
+            },
+            {
+              "icon": "GraduationCap",
+              "title": "ESF+ Alphabetisierung",
+              "linkUrl": "/esfplusalpha",
+              "linkText": "Weitere Informationen",
+              "description": "Grundbildung und Alphabetisierung für Erwachsene, die Lesen und Schreiben neu erlernen möchten. Kostenfreie Teilnahme möglich."
+            },
+            {
+              "icon": "Users",
+              "title": "Landesgeförderte Sprachkurse",
+              "linkUrl": "/deutsch-grundbildung/sprachkurse",
+              "linkText": "Weitere Informationen",
+              "description": "Berufsbezogene Deutschkurse und Förderprogramme des Landes Rheinland-Pfalz für spezifische Zielgruppen."
+            },
+            {
+              "icon": "Briefcase",
+              "title": "Privat- und Firmenkurse",
+              "linkUrl": "/deutsch-grundbildung/privatkurse",
+              "linkText": "Weitere Informationen",
+              "description": "Maßgeschneiderte Sprachkurse für Unternehmen oder Einzelpersonen. Flexible Zeiten und individuelle Lehrpläne."
+            }
+          ],
+          "title": "Deutsch & Grundbildung",
+          "columns": 2,
+          "eyebrow": "Erwachsenenbildung",
+          "subtitle": "Bildung ist der Schlüssel zur gesellschaftlichen Teilhabe. Wir bieten maßgeschneiderte Kurse für Anfänger und Fortgeschrittene – zertifiziert, praxisnah und flexibel."
+        },
+        "design": {
+          "padding": "py-16",
+          "backgroundColor": "bg-white"
+        },
+        "order": 0
+      },
+      {
+        "type": "BANNER",
+        "content": {
+          "title": "Welcher Kurs ist der richtige für Sie?",
+          "subtitle": "Lassen Sie sich unverbindlich von unserem Team beraten. Wir helfen Ihnen auch bei der Beantragung von Fördermitteln (z.B. BAMF).",
+          "buttonLink": "/kontakt",
+          "buttonText": "Beratungstermin vereinbaren"
+        },
+        "design": {
+          "padding": "py-16",
+          "buttonBg": "#e63946",
+          "minHeight": "min-h-[260px]",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "buttonColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 1
+      }
+    ]
+  },
+  {
+    "slug": "deutsch-grundbildung/integrationskurse",
+    "title": "Allgemeine Integrationskurse",
+    "description": "Aufbau, Einstufungstest, Sprachkurs und Orientierungskurs der allgemeinen Integrationskurse beim Lernzirkel Ludwigshafen e.V.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "deutsch-grundbildung",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Allgemeine Integrationskurse",
+          "eyebrow": "Integrationskurse"
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"max-w-3xl mx-auto space-y-8\">\n      <div class=\"bg-blue-50 border-l-4 border-blue-400 p-6 rounded-r-lg\">\n        <h3 class=\"font-bold text-blue-900 mb-2\">Aufbau des Kurses</h3>\n        <p class=\"text-blue-800 m-0\">Jeder Integrationskurs besteht aus einem Sprachkurs und einem Orientierungskurs. Der allgemeine Integrationskurs dauert <strong>700 Unterrichtseinheiten (UE)</strong>.</p>\n      </div>\n\n      <section>\n        <h3 class=\"text-2xl font-bold mb-3\">Einstufungstest</h3>\n        <p>Vor Beginn des Integrationskurses führen wir einen <strong>Einstufungstest</strong> durch. Das Ergebnis hilft uns, zu entscheiden, mit welchem Kursabschnitt Sie beginnen sollten und ob ein spezieller Integrationskurs sinnvoll wäre.</p>\n      </section>\n\n      <section>\n        <h3 class=\"text-2xl font-bold mb-3\">Sprachkurs (600 UE)</h3>\n        <p class=\"mb-3\">Der Sprachkurs besteht aus 6 Modulen mit jeweils 100 UE (1 UE = 45 Minuten). Die ersten 3 Module bilden den Basiskurs, die letzten 3 Module den Aufbaukurs.</p>\n        <p class=\"font-medium mb-3\">Im Sprachkurs werden wichtige Themen aus dem alltäglichen Leben behandelt, zum Beispiel:</p>\n        <div class=\"grid sm:grid-cols-2 gap-2 mb-4\">\n          <div>✓ Arbeit und Beruf</div>\n          <div>✓ Aus- und Weiterbildung</div>\n          <div>✓ Betreuung und Erziehung von Kindern</div>\n          <div>✓ Einkaufen / Handel / Konsum</div>\n          <div>✓ Freizeit und soziale Kontakte</div>\n          <div>✓ Gesundheit und Hygiene</div>\n          <div>✓ Medien und Mediennutzung</div>\n          <div>✓ Wohnen</div>\n        </div>\n        <p class=\"mb-3\">Außerdem lernen Sie, auf Deutsch Briefe und E-Mails zu schreiben, Formulare auszufüllen, zu telefonieren oder sich auf eine Arbeitsstelle zu bewerben.</p>\n        <div class=\"bg-gray-50 p-4 rounded-lg font-medium border border-gray-100\">Der Sprachkurs schließt mit der telc Prüfung <strong>„Deutsch-Test für Zuwanderer\" (DTZ)</strong> ab.</div>\n      </section>\n\n      <section>\n        <h3 class=\"text-2xl font-bold mb-3\">Orientierungskurs (100 UE)</h3>\n        <p class=\"mb-3\">Im Anschluss an den Sprachkurs besuchen Sie den Orientierungskurs. Er umfasst 100 Unterrichtseinheiten (UE).</p>\n        <p class=\"font-medium mb-2\">Im Orientierungskurs sprechen Sie zum Beispiel über:</p>\n        <ul class=\"list-disc pl-6 space-y-1 mb-4\">\n          <li>die deutsche Rechtsordnung, Geschichte und Kultur</li>\n          <li>Rechte und Pflichten in Deutschland</li>\n          <li>Formen des Zusammenlebens in der Gesellschaft</li>\n          <li>Werte, die in Deutschland wichtig sind, zum Beispiel Religionsfreiheit, Toleranz und Gleichberechtigung von Frauen und Männern.</li>\n        </ul>\n        <div class=\"bg-gray-50 p-4 rounded-lg font-medium border border-gray-100\">Den Orientierungskurs schließen Sie mit dem Abschlusstest <strong>„Leben in Deutschland\" (LiD)</strong> ab.</div>\n      </section>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "BANNER",
+        "content": {
+          "title": "Möchten Sie sich anmelden?",
+          "subtitle": "Vereinbaren Sie einen Termin für den Einstufungstest.",
+          "buttonLink": "/kontakt",
+          "buttonText": "Kontakt aufnehmen"
+        },
+        "design": {
+          "padding": "py-16",
+          "buttonBg": "#e63946",
+          "minHeight": "min-h-[240px]",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "buttonColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 2
+      }
+    ]
+  },
+  {
+    "slug": "deutsch-grundbildung/privatkurse",
+    "title": "Sprachtraining Deutsch für den Beruf",
+    "description": "Individuelles Sprachcoaching für Beruf und Alltag — Einzel- und Gruppentraining beim Lernzirkel Ludwigshafen e.V.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "deutsch-grundbildung",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Sprachtraining Deutsch für den Beruf",
+          "eyebrow": "Privat & Firmen"
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"max-w-3xl mx-auto space-y-8\">\n      <section>\n        <h3 class=\"text-2xl font-bold mb-3\">Sprachcoaching</h3>\n        <p class=\"mb-3\">Im Sprachcoaching liegt der Schwerpunkt auf der Kommunikation und der praktischen Anwendung der deutschen Sprache. Sie werden dabei nicht nur sprachlich, sondern auch inhaltlich und persönlich fit gemacht.</p>\n        <p>Der Lernzirkel Ludwigshafen e.V. setzt Sprachcoaches ein, die einen Hochschulabschluss und langjährige Lehrerfahrung im Bereich Deutsch als Zweitsprache besitzen. Die Sprachtrainer gehen auf die individuellen Wünsche und Bedürfnisse der Teilnehmenden ein und unterstützen diese gezielt bei der Erreichung ihrer Lernziele.</p>\n      </section>\n\n      <div class=\"grid md:grid-cols-2 gap-6\">\n        <div class=\"bg-gray-50 p-6 rounded-xl border border-gray-200\">\n          <h4 class=\"font-bold text-primary mb-3\">Einzeltraining</h4>\n          <ul class=\"space-y-1 text-sm\">\n            <li>✓ Individuelle Betreuung</li>\n            <li>✓ Maßgeschneiderte Inhalte</li>\n            <li>✓ Flexible Terminabsprache</li>\n            <li>✓ Intensives Sprachtraining</li>\n          </ul>\n        </div>\n        <div class=\"bg-gray-50 p-6 rounded-xl border border-gray-200\">\n          <h4 class=\"font-bold text-primary mb-3\">Gruppentraining</h4>\n          <ul class=\"space-y-1 text-sm\">\n            <li>✓ Lernen im Team</li>\n            <li>✓ Praxisnahe Konversation</li>\n            <li>✓ Austausch mit anderen</li>\n            <li>✓ Kosteneffizient</li>\n          </ul>\n        </div>\n      </div>\n\n      <section>\n        <h3 class=\"text-2xl font-bold mb-2\">Inhalte des Coachings</h3>\n        <p class=\"mb-3\">Wir bereiten Sie gezielt auf Ihren Berufsalltag vor. Mögliche Themengebiete sind:</p>\n        <ul class=\"space-y-2\">\n          <li><strong>Fachvokabular:</strong> Branchenspezifische Begriffe (z.B. für Pflegekräfte, Ingenieure, Kaufleute)</li>\n          <li><strong>Kommunikation:</strong> Telefonate führen, E-Mails schreiben, Meetings und Präsentationen</li>\n          <li><strong>Bewerbungstraining:</strong> Erstellung von Bewerbungsunterlagen und Vorbereitung auf Vorstellungsgespräche</li>\n          <li><strong>Interkulturelle Kompetenz:</strong> Umgangsformen und Arbeitskultur in Deutschland</li>\n        </ul>\n      </section>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "BANNER",
+        "content": {
+          "title": "Interessiert?",
+          "subtitle": "Kontaktieren Sie uns für ein unverbindliches Angebot oder einen Beratungstermin.",
+          "buttonLink": "/kontakt",
+          "buttonText": "Angebot anfragen"
+        },
+        "design": {
+          "padding": "py-16",
+          "buttonBg": "#e63946",
+          "minHeight": "min-h-[240px]",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "buttonColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 2
+      }
+    ]
+  },
+  {
+    "slug": "deutsch-grundbildung/sprachkurse",
+    "title": "Landeskurse „Sprachziel: Deutsch\"",
+    "description": "Landesgeförderte Sprachkurse Rheinland-Pfalz: Voraussetzungen, Niveaustufen und sozialpädagogische Beratung beim Lernzirkel Ludwigshafen e.V.",
+    "isPublished": true,
+    "ogImage": null,
+    "noIndex": false,
+    "parentSlug": "deutsch-grundbildung",
+    "sections": [
+      {
+        "type": "HERO",
+        "content": {
+          "title": "Landeskurse „Sprachziel: Deutsch\"",
+          "eyebrow": "Sprachkurse"
+        },
+        "design": {
+          "padding": "py-16",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 0
+      },
+      {
+        "type": "HTML",
+        "content": {
+          "code": "\n    <div class=\"max-w-3xl mx-auto space-y-8\">\n      <p class=\"text-lg leading-relaxed\">\n        Das Land Rheinland-Pfalz gewährt seit 2002 eine Förderung zur Durchführung von <strong>Sprachkursen</strong> zur sprachlichen, persönlichen, kulturellen, beruflichen und sozialen Integration für Migrantinnen und Migranten. Teilnehmen können alle erwachsenen Menschen mit Migrationshintergrund, unabhängig von Herkunft, rechtlichem Status oder bisheriger Aufenthaltsdauer.\n      </p>\n      <p>Sie richten sich insbesondere an diejenigen, die keinen Zugang zum Integrationskurs des Bundesamtes für Migration und Flüchtlinge (BAMF) haben und stehen auch Flüchtlingen und Asylsuchenden offen.</p>\n\n      <div class=\"bg-blue-50 p-8 rounded-xl border border-blue-100\">\n        <h3 class=\"text-xl font-bold text-blue-900 mb-3\">Förderung & Landeszuwendungen</h3>\n        <p class=\"text-blue-800 mb-3\">Die Landeszuwendungen für die Kurse werden vom Ministerium für Familie, Frauen, Kultur und Integration (MFFKI) durch die Aufsichts- und Dienstleistungsdirektion (ADD) gewährt. Auf folgendes wird hingewiesen:</p>\n        <div class=\"bg-white p-4 rounded-lg border border-blue-200\">\n          <p class=\"text-blue-900 m-0\">Personen mit einer Teilnahmeberechtigung für einen Bundeskurs (Bestätigung nach dem Zuwanderungsgesetz) dürfen auch ergänzend an vom Land geförderten Kursen teilnehmen. Die Anzahl dieser Personen darf maximal die Hälfte der Kursteilnehmer und nicht mehr als 8 Personen pro Kurs umfassen.</p>\n          <a href=\"https://add.rlp.de/de/themen/foerderungen/im-sozialen-bereich/integrations-und-migrationsfoerderung/landeskurse-sprachziel-deutsch/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-sm text-accent hover:underline mt-2 inline-block\">Weitere Informationen bei der ADD</a>\n        </div>\n      </div>\n\n      <div class=\"grid md:grid-cols-2 gap-6\">\n        <div class=\"bg-white p-6 rounded-lg border border-gray-200\">\n          <h4 class=\"font-bold text-primary mb-2\">Niveaustufen</h4>\n          <p class=\"text-sm m-0\">Angeboten werden Kurse in den Niveaustufen <strong>A1, A2, B1, B2</strong>.</p>\n        </div>\n        <div class=\"bg-white p-6 rounded-lg border border-gray-200\">\n          <h4 class=\"font-bold text-primary mb-2\">Zusatzangebote</h4>\n          <p class=\"text-sm m-0\">Neben den Kursen haben die Teilnehmer auch die Chance auf eine <strong>kostenlose sozialpädagogische Beratung</strong>.</p>\n        </div>\n      </div>\n\n      <section>\n        <h3 class=\"text-2xl font-bold mb-3\">Voraussetzungen</h3>\n        <ul class=\"space-y-2\">\n          <li>Die Landeskurse werden vom Land Rheinland-Pfalz gefördert. Die Kurse sind daher vorrangig für Teilnehmer mit <strong>Wohnsitz in Rheinland-Pfalz</strong>.</li>\n          <li>Teilnehmer, die einen A2, B1 oder B2 Kurs besuchen möchten, müssen entweder ein <strong>Zertifikat des Vorgänger Kurses</strong> vorzeigen oder einen <strong>Einstufungstest</strong> ablegen.</li>\n        </ul>\n      </section>\n    </div>\n  "
+        },
+        "design": {
+          "padding": "py-12",
+          "backgroundColor": "bg-white"
+        },
+        "order": 1
+      },
+      {
+        "type": "BANNER",
+        "content": {
+          "title": "Aktuelle Deutschkurse A1-B2",
+          "subtitle": "Informieren Sie sich über unsere aktuell laufenden und geplanten Kurse.",
+          "buttonLink": "/kurse",
+          "buttonText": "Zu den aktuellen Kursen"
+        },
+        "design": {
+          "padding": "py-16",
+          "buttonBg": "#e63946",
+          "minHeight": "min-h-[240px]",
+          "textAlign": "text-center",
+          "textColor": "#ffffff",
+          "buttonColor": "#ffffff",
+          "backgroundColor": "#0F4761"
+        },
+        "order": 2
+      }
+    ]
+  }
+]
