@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Users, Calendar, PlusCircle, ClipboardCheck } from "lucide-react";
 import AccountsPanel from "@/components/admin/social/AccountsPanel";
+import NewPostForm from "@/components/admin/social/NewPostForm";
 import type { SocialAccountDTO } from "@/actions/social-accounts";
 import type { ImageGenSettings } from "@/actions/social-image-settings";
 
@@ -78,9 +79,11 @@ export default function SocialMediaClient({
       )}
 
       {activeTab === "new-post" && (
-        <div className="bg-white rounded-xl border border-gray-200 p-8 text-center text-sm text-gray-500">
-          Yeni post formu yakında eklenecek.
-        </div>
+        <NewPostForm
+          accounts={initialAccounts}
+          canEdit={canEdit}
+          onCreated={() => setActiveTab("approval-queue")}
+        />
       )}
 
       {activeTab === "approval-queue" && (

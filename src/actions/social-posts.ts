@@ -210,6 +210,39 @@ export async function retryFailedTarget(targetId: string): Promise<{ success: bo
   }
 }
 
+export async function listGalleryPhotosForPicker(): Promise<
+  Array<{ id: string; title: string; imageUrl: string }>
+> {
+  await requireAreaPermission("marketing", "view");
+  const media = await prisma.galleryMedia.findMany({
+    where: { type: "PHOTO", imageUrl: { not: null } },
+    orderBy: { createdAt: "desc" },
+    select: { id: true, title: true, imageUrl: true },
+  });
+  return media.map((m) => ({ id: m.id, title: m.title, imageUrl: m.imageUrl as string }));
+}
+
+export async function createGalleryMediaFromUpload(
+  input: { title: string; imageUrl: string }
+): Promise<{ success: boolean; id?: string; imageUrl?: string; error?: string }> {
+  await requireAreaPermission("marketing", "edit");
+  try {
+    const media = await prisma.galleryMedia.create({
+      data: {
+        title: input.title,
+        type: "PHOTO",
+        imageUrl: input.imageUrl,
+        category: "Sosyal Medya",
+        isPublished: false,
+      },
+    });
+    return { success: true, id: media.id, imageUrl: media.imageUrl ?? undefined };
+  } catch (error) {
+    console.error("Error creating gallery media from upload:", error);
+    return { success: false, error: "Görsel galeriye kaydedilirken hata oluştu." };
+  }
+}
+
 export async function createGalleryDraft(input: CreateGalleryDraftInput): Promise<DraftResult> {
   const session = await requireAreaPermission("marketing", "edit");
 
