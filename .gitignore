@@ -38,6 +38,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# git worktrees (isolated task workspaces)
+/.worktrees/
+
 # typescript
 /src/generated/prisma
 
