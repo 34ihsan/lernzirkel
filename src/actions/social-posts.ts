@@ -77,6 +77,139 @@ export async function createAiGeneratedDraft(input: CreateAiGeneratedDraftInput)
   }
 }
 
+export async function approveSocialPost(postId: string): Promise<{ success: boolean; error?: string }> {
+  await requireAreaPermission("marketing", "edit");
+
+  try {
+    const post = await prisma.socialPost.findUnique({ where: { id: postId } });
+    if (!post || post.status !== "DRAFT_PENDING_REVIEW") {
+      return { success: false, error: "Sadece onay bekleyen taslaklar onaylanabilir." };
+    }
+
+    await prisma.socialPost.update({ where: { id: postId }, data: { status: "SCHEDULED" } });
+    revalidatePath("/admin/marketing/social");
+    return { success: true };
+  } catch (error) {
+    console.error("Error approving social post:", error);
+    return { success: false, error: error instanceof Error ? error.message : "Onaylanırken hata oluştu." };
+  }
+}
+
+export async function rejectSocialPost(
+  postId: string,
+  note: string
+): Promise<{ success: boolean; error?: string }> {
+  await requireAreaPermission("marketing", "edit");
+
+  try {
+    const post = await prisma.socialPost.findUnique({ where: { id: postId } });
+    if (!post || post.status !== "DRAFT_PENDING_REVIEW") {
+      return { success: false, error: "Sadece onay bekleyen taslaklar reddedilebilir." };
+    }
+
+    await prisma.socialPost.update({
+      where: { id: postId },
+      data: { status: "REJECTED", reviewNote: note, rejectedAt: new Date() },
+    });
+    revalidatePath("/admin/marketing/social");
+    return { success: true };
+  } catch (error) {
+    console.error("Error rejecting social post:", error);
+    return { success: false, error: error instanceof Error ? error.message : "Reddedilirken hata oluştu." };
+  }
+}
+
+export async function rejectAndRegenerateSocialPost(
+  postId: string,
+  note: string
+): Promise<{ success: boolean; error?: string }> {
+  await requireAreaPermission("marketing", "edit");
+
+  try {
+    const post = await prisma.socialPost.findUnique({ where: { id: postId } });
+    if (!post) {
+      return { success: false, error: "Post bulunamadı." };
+    }
+    if (post.contentSourceType !== "AI_GENERATED" || !post.promptText) {
+      return {
+        success: false,
+        error: "Galeri kaynaklı post'lar yeniden üretilemez; bunun yerine reddedin.",
+      };
+    }
+
+    await prisma.socialPostRevision.create({
+      data: {
+        socialPostId: post.id,
+        promptUsed: post.promptText,
+        resultCaption: post.generatedCaption,
+        resultImageUrl: post.imageUrl,
+        adminNote: note,
+      },
+    });
+
+    const imageGenConfig = await getImageGenSettings();
+    if (imageGenConfig.provider !== "gemini" && imageGenConfig.provider !== "openai") {
+      throw new Error("Metin üretimi için gemini veya openai sağlayıcısı gerekli (fal.ai sadece görsel üretir).");
+    }
+
+    const regeneratedCaption = await generateSocialCaption(
+      { provider: imageGenConfig.provider, apiKey: imageGenConfig.apiKey, model: imageGenConfig.model },
+      post.promptText,
+      note
+    );
+    const regeneratedImage = await generateSocialImage(imageGenConfig, post.promptText);
+    const newImageUrl = await saveGeneratedImageToPublicUploads(regeneratedImage.base64, regeneratedImage.mediaType);
+
+    await prisma.socialPost.update({
+      where: { id: postId },
+      data: {
+        generatedCaption: regeneratedCaption,
+        imageUrl: newImageUrl,
+        status: "DRAFT_PENDING_REVIEW",
+        reviewNote: note,
+      },
+    });
+
+    revalidatePath("/admin/marketing/social");
+    return { success: true };
+  } catch (error) {
+    console.error("Error regenerating social post:", error);
+    return {
+      success: false,
+      error: error instanceof Error ? error.message : "Yeniden üretilirken hata oluştu.",
+    };
+  }
+}
+
+export async function retryFailedTarget(targetId: string): Promise<{ success: boolean; error?: string }> {
+  await requireAreaPermission("marketing", "edit");
+
+  try {
+    const target = await prisma.socialPostTarget.findUnique({ where: { id: targetId } });
+    if (!target || target.status !== "FAILED") {
+      return { success: false, error: "Sadece başarısız hedefler yeniden denenebilir." };
+    }
+
+    await prisma.socialPostTarget.update({
+      where: { id: targetId },
+      data: { status: "PENDING", errorMessage: null },
+    });
+    await prisma.socialPost.update({
+      where: { id: target.socialPostId },
+      data: { status: "SCHEDULED" },
+    });
+
+    revalidatePath("/admin/marketing/social");
+    return { success: true };
+  } catch (error) {
+    console.error("Error retrying failed social post target:", error);
+    return {
+      success: false,
+      error: error instanceof Error ? error.message : "Yeniden denenirken hata oluştu.",
+    };
+  }
+}
+
 export async function createGalleryDraft(input: CreateGalleryDraftInput): Promise<DraftResult> {
   const session = await requireAreaPermission("marketing", "edit");
 
