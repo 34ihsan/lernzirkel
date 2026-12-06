@@ -19,7 +19,7 @@ export async function getImageGenSettings(): Promise<ImageGenSettings> {
   return {
     provider: config.provider || "gemini",
     apiKey: config.apiKey || "",
-    model: config.model || "imagen-3.0",
+    model: config.model || "",
   };
 }
 

@@ -2,16 +2,21 @@ import { describe, it, expect, vi } from "vitest";
 vi.mock("@/lib/permissions", () => ({ requireAreaPermission: vi.fn().mockResolvedValue({ teamMemberId: "t1" }) }));
 vi.mock("@/lib/social/text-gen", () => ({ generateSocialCaption: vi.fn().mockResolvedValue("Üretilen metin") }));
 vi.mock("@/lib/social/image-gen", () => ({ generateSocialImage: vi.fn().mockRejectedValue(new Error("content policy violation")) }));
+vi.mock("@/actions/ai", () => ({ getAISettings: vi.fn().mockResolvedValue({ provider: "gemini", apiKey: "k", model: "gemini-1.5-flash" }) }));
 vi.mock("@/lib/prisma", () => ({
   default: {
     socialPost: { create: vi.fn(), findUnique: vi.fn(), update: vi.fn(), findMany: vi.fn().mockResolvedValue([]) },
     socialPostRevision: { create: vi.fn() },
+    galleryMedia: { findUnique: vi.fn() },
     siteSettings: { findUnique: vi.fn().mockResolvedValue({ socialImageGenConfig: { provider: "gemini", apiKey: "k" } }) },
   },
 }));
 import prisma from "@/lib/prisma";
+import { getAISettings } from "@/actions/ai";
+import { generateSocialCaption } from "@/lib/social/text-gen";
 import {
   createAiGeneratedDraft,
+  createGalleryDraft,
   approveSocialPost,
   rejectAndRegenerateSocialPost,
   listPendingReviewPosts,
@@ -27,6 +32,54 @@ describe("createAiGeneratedDraft", () => {
     });
     expect(result.success).toBe(false);
     expect(result.error).toMatch(/content policy/);
+  });
+
+  it("metin üretimi için AI Ayarları'ndaki (chatbot) config'i kullanır, görsel config'ini değil", async () => {
+    await createAiGeneratedDraft({
+      promptText: "Yeni kurs duyurusu",
+      scheduledAtBerlin: { date: "2026-12-10", time: "09:00" },
+      platformAccountIds: ["acc1"],
+    });
+    expect(generateSocialCaption).toHaveBeenCalledWith(
+      { provider: "gemini", apiKey: "k", model: "gemini-1.5-flash" },
+      "Yeni kurs duyurusu"
+    );
+  });
+
+  it("AI Ayarları'nda geçerli bir sağlayıcı/anahtar yoksa açıklayıcı hata döner", async () => {
+    vi.mocked(getAISettings).mockResolvedValueOnce({ provider: "builtin", apiKey: "", model: "" } as any);
+    const result = await createAiGeneratedDraft({
+      promptText: "Yeni kurs duyurusu",
+      scheduledAtBerlin: { date: "2026-12-10", time: "09:00" },
+      platformAccountIds: ["acc1"],
+    });
+    expect(result.success).toBe(false);
+    expect(result.error).toMatch(/ai-settings/i);
+  });
+});
+
+describe("createGalleryDraft", () => {
+  it("galerideki göreli imageUrl'i mutlak URL'e çevirip post'a kaydeder", async () => {
+    vi.stubEnv("NEXT_PUBLIC_SITE_URL", "https://lernzirkel-ludwigshafen.de");
+    vi.mocked(prisma.galleryMedia.findUnique).mockResolvedValue({
+      id: "g1", imageUrl: "/uploads/gallery123.png",
+    } as any);
+    vi.mocked(prisma.socialPost.create).mockResolvedValue({ id: "p1" } as any);
+
+    await createGalleryDraft({
+      galleryMediaId: "g1",
+      caption: "Yeni etkinlik",
+      scheduledAtBerlin: { date: "2026-12-10", time: "09:00" },
+      platformAccountIds: ["acc1"],
+    });
+
+    expect(prisma.socialPost.create).toHaveBeenCalledWith(
+      expect.objectContaining({
+        data: expect.objectContaining({
+          imageUrl: "https://lernzirkel-ludwigshafen.de/uploads/gallery123.png",
+        }),
+      })
+    );
   });
 });
 

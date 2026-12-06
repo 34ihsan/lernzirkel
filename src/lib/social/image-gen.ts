@@ -25,13 +25,6 @@ async function downloadAsBase64(url: string): Promise<GeneratedImage | null> {
   }
 }
 
-function mediaTypeFromUrl(url: string): string {
-  const match = url.match(/\.(png|jpe?g|webp)(\?|$)/i);
-  if (!match) return "image/png";
-  const ext = match[1].toLowerCase();
-  return `image/${ext === "jpg" ? "jpeg" : ext}`;
-}
-
 async function generateViaFal(config: ImageGenConfig, prompt: string): Promise<GeneratedImage> {
   const res = await fetch("https://fal.run/fal-ai/flux/dev", {
     method: "POST",
@@ -50,8 +43,10 @@ async function generateViaFal(config: ImageGenConfig, prompt: string): Promise<G
     throw new Error("fal.ai görsel üretimi başarısız oldu: görsel URL'i alınamadı");
   }
   const downloaded = await downloadAsBase64(url);
-  if (downloaded) return downloaded;
-  return { base64: url, mediaType: mediaTypeFromUrl(url) };
+  if (!downloaded) {
+    throw new Error("fal.ai görseli indirilemedi, post oluşturulamadı.");
+  }
+  return downloaded;
 }
 
 export async function generateSocialImage(

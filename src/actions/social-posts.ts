@@ -7,7 +7,19 @@ import { berlinWallClockToUtc } from "@/lib/social/timezone";
 import { generateSocialCaption } from "@/lib/social/text-gen";
 import { generateSocialImage } from "@/lib/social/image-gen";
 import { saveGeneratedImageToPublicUploads } from "@/lib/social/save-generated-image";
+import { ensureAbsoluteImageUrl } from "@/lib/social/public-url";
 import { getImageGenSettings } from "./social-image-settings";
+import { getAISettings } from "@/actions/ai";
+
+async function getCaptionConfig(): Promise<{ provider: "gemini" | "openai"; apiKey: string; model?: string }> {
+  const aiConfig = await getAISettings();
+  if ((aiConfig.provider !== "gemini" && aiConfig.provider !== "openai") || !aiConfig.apiKey) {
+    throw new Error(
+      "Metin üretimi için Yapay Zeka (AI) Ayarları'nda gemini veya openai sağlayıcısı ve API anahtarı yapılandırılmalı (/admin/ai-settings)."
+    );
+  }
+  return { provider: aiConfig.provider, apiKey: aiConfig.apiKey, model: aiConfig.model };
+}
 
 interface CreateAiGeneratedDraftInput {
   promptText: string;
@@ -35,15 +47,9 @@ export async function createAiGeneratedDraft(input: CreateAiGeneratedDraftInput)
 
   try {
     const imageGenConfig = await getImageGenSettings();
+    const captionConfig = await getCaptionConfig();
 
-    if (imageGenConfig.provider !== "gemini" && imageGenConfig.provider !== "openai") {
-      throw new Error("Metin üretimi için gemini veya openai sağlayıcısı gerekli (fal.ai sadece görsel üretir).");
-    }
-
-    const caption = await generateSocialCaption(
-      { provider: imageGenConfig.provider, apiKey: imageGenConfig.apiKey, model: imageGenConfig.model },
-      input.promptText
-    );
+    const caption = await generateSocialCaption(captionConfig, input.promptText);
     const image = await generateSocialImage(imageGenConfig, input.promptText);
     const imageUrl = await saveGeneratedImageToPublicUploads(image.base64, image.mediaType);
 
@@ -148,15 +154,9 @@ export async function rejectAndRegenerateSocialPost(
     });
 
     const imageGenConfig = await getImageGenSettings();
-    if (imageGenConfig.provider !== "gemini" && imageGenConfig.provider !== "openai") {
-      throw new Error("Metin üretimi için gemini veya openai sağlayıcısı gerekli (fal.ai sadece görsel üretir).");
-    }
+    const captionConfig = await getCaptionConfig();
 
-    const regeneratedCaption = await generateSocialCaption(
-      { provider: imageGenConfig.provider, apiKey: imageGenConfig.apiKey, model: imageGenConfig.model },
-      post.promptText,
-      note
-    );
+    const regeneratedCaption = await generateSocialCaption(captionConfig, post.promptText, note);
     const regeneratedImage = await generateSocialImage(imageGenConfig, post.promptText);
     const newImageUrl = await saveGeneratedImageToPublicUploads(regeneratedImage.base64, regeneratedImage.mediaType);
 
@@ -304,7 +304,7 @@ export async function createGalleryDraft(input: CreateGalleryDraftInput): Promis
         sourceRefType: "GALLERY",
         sourceRefId: input.galleryMediaId,
         generatedCaption: input.caption,
-        imageUrl: media.imageUrl,
+        imageUrl: ensureAbsoluteImageUrl(media.imageUrl),
         createdById: session.teamMemberId,
         targets: {
           create: input.platformAccountIds.map((socialAccountId) => ({ socialAccountId })),
