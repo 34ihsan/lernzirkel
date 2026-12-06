@@ -29,6 +29,14 @@ export async function publishDuePosts(
         targetStatuses.push("PUBLISHED");
         continue;
       }
+      if (target.socialAccount.isActive === false) {
+        await prisma.socialPostTarget.update({
+          where: { id: target.id },
+          data: { status: "FAILED", errorMessage: "Hesap bağlantısı kesilmiş, yayınlanamadı." },
+        });
+        targetStatuses.push("FAILED");
+        continue;
+      }
       try {
         const adapter = getAdapter(target.socialAccount.platform);
         const published = await adapter.publish(

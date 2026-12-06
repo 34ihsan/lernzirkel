@@ -1,9 +1,15 @@
 "use client";
 
 import { useState, useTransition } from "react";
-import { Link2, Unlink, Save, AlertTriangle } from "lucide-react";
+import { useSearchParams } from "next/navigation";
+import { Link2, Unlink, Save, AlertTriangle, CheckCircle2, XCircle } from "lucide-react";
 import { disconnectSocialAccount, type SocialAccountDTO } from "@/actions/social-accounts";
 import { updateImageGenSettings, type ImageGenSettings } from "@/actions/social-image-settings";
+
+const OAUTH_ERROR_MESSAGES: Record<string, string> = {
+  "no-pages": "Bu Facebook hesabına bağlı, yönetici olduğunuz bir Sayfa bulunamadı.",
+  "connect-failed": "Hesap bağlantısı tamamlanamadı.",
+};
 
 interface AccountsPanelProps {
   initialAccounts: SocialAccountDTO[];
@@ -40,6 +46,10 @@ export default function AccountsPanel({
   const [isPending, startTransition] = useTransition();
   const [saveMessage, setSaveMessage] = useState<string | null>(null);
 
+  const searchParams = useSearchParams();
+  const connected = searchParams?.get("connected") === "1";
+  const oauthError = searchParams?.get("error") || null;
+
   function handleDisconnect(id: string) {
     if (!canEdit) return;
     startTransition(async () => {
@@ -61,6 +71,19 @@ export default function AccountsPanel({
 
   return (
     <div className="space-y-6">
+      {connected && (
+        <p className="text-sm text-green-700 bg-green-50 border border-green-200 rounded-lg px-3 py-2 flex items-center gap-2">
+          <CheckCircle2 size={16} className="shrink-0" />
+          Hesap başarıyla bağlandı.
+        </p>
+      )}
+      {oauthError && (
+        <p className="text-sm text-red-700 bg-red-50 border border-red-200 rounded-lg px-3 py-2 flex items-center gap-2">
+          <XCircle size={16} className="shrink-0" />
+          {OAUTH_ERROR_MESSAGES[oauthError] || `Hesap bağlanamadı: ${oauthError}`}
+        </p>
+      )}
+
       <div className="bg-white rounded-xl border border-gray-200 p-5">
         <div className="flex items-center justify-between mb-4">
           <h2 className="text-sm font-semibold text-gray-900">Bağlı Hesaplar</h2>
