@@ -1,4 +1,4 @@
-import { writeFile, mkdir } from "fs/promises";
+import { writeFile, mkdir, unlink } from "fs/promises";
 import { join } from "path";
 import { buildPublicImageUrl } from "./public-url";
 
@@ -17,4 +17,16 @@ export async function saveGeneratedImageToPublicUploads(base64: string, mediaTyp
   await writeFile(join(uploadDir, fileName), Buffer.from(base64, "base64"));
 
   return buildPublicImageUrl(fileName);
+}
+
+export async function deleteGeneratedImageFromPublicUploads(imageUrl: string): Promise<void> {
+  const fileName = imageUrl.split("/").pop();
+  if (!fileName) return;
+
+  const uploadDir = process.env.UPLOADS_DIR || join(process.cwd(), "public", "uploads");
+  try {
+    await unlink(join(uploadDir, fileName));
+  } catch {
+    // Dosya zaten yoksa (örn. harici bir URL'ydi) sorun değil — en iyi çaba temizliği.
+  }
 }

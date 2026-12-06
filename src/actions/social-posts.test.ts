@@ -3,6 +3,10 @@ vi.mock("@/lib/permissions", () => ({ requireAreaPermission: vi.fn().mockResolve
 vi.mock("@/lib/social/text-gen", () => ({ generateSocialCaption: vi.fn().mockResolvedValue("Üretilen metin") }));
 vi.mock("@/lib/social/image-gen", () => ({ generateSocialImage: vi.fn().mockRejectedValue(new Error("content policy violation")) }));
 vi.mock("@/actions/ai", () => ({ getAISettings: vi.fn().mockResolvedValue({ provider: "gemini", apiKey: "k", model: "gemini-1.5-flash" }) }));
+vi.mock("@/lib/social/save-generated-image", () => ({
+  saveGeneratedImageToPublicUploads: vi.fn().mockResolvedValue("https://site/uploads/new.png"),
+  deleteGeneratedImageFromPublicUploads: vi.fn().mockResolvedValue(undefined),
+}));
 vi.mock("@/lib/prisma", () => ({
   default: {
     socialPost: { create: vi.fn(), findUnique: vi.fn(), update: vi.fn(), findMany: vi.fn().mockResolvedValue([]) },
@@ -14,6 +18,8 @@ vi.mock("@/lib/prisma", () => ({
 import prisma from "@/lib/prisma";
 import { getAISettings } from "@/actions/ai";
 import { generateSocialCaption } from "@/lib/social/text-gen";
+import { generateSocialImage } from "@/lib/social/image-gen";
+import { deleteGeneratedImageFromPublicUploads } from "@/lib/social/save-generated-image";
 import {
   createAiGeneratedDraft,
   createGalleryDraft,
@@ -91,6 +97,20 @@ describe("rejectAndRegenerateSocialPost", () => {
     const result = await rejectAndRegenerateSocialPost("p1", "görsel değiştirilsin");
     expect(result.success).toBe(false);
     expect(result.error).toMatch(/Galeri/);
+  });
+});
+
+describe("rejectAndRegenerateSocialPost - eski görseli siler", () => {
+  it("yeniden üretim başarılı olursa eski görseli diskten siler", async () => {
+    vi.mocked(prisma.socialPost.findUnique).mockResolvedValue({
+      id: "p1", contentSourceType: "AI_GENERATED", promptText: "Yeni kurs duyurusu",
+      generatedCaption: "Eski metin", imageUrl: "https://site/uploads/old.png",
+    } as any);
+    vi.mocked(generateSocialImage).mockResolvedValueOnce({ base64: "AAAA", mediaType: "image/png" });
+
+    await rejectAndRegenerateSocialPost("p1", "görsel değiştirilsin");
+
+    expect(deleteGeneratedImageFromPublicUploads).toHaveBeenCalledWith("https://site/uploads/old.png");
   });
 });
 

@@ -6,7 +6,7 @@ import { requireAreaPermission } from "@/lib/permissions";
 import { berlinWallClockToUtc } from "@/lib/social/timezone";
 import { generateSocialCaption } from "@/lib/social/text-gen";
 import { generateSocialImage } from "@/lib/social/image-gen";
-import { saveGeneratedImageToPublicUploads } from "@/lib/social/save-generated-image";
+import { saveGeneratedImageToPublicUploads, deleteGeneratedImageFromPublicUploads } from "@/lib/social/save-generated-image";
 import { ensureAbsoluteImageUrl } from "@/lib/social/public-url";
 import { getImageGenSettings } from "./social-image-settings";
 import { getAISettings } from "@/actions/ai";
@@ -159,6 +159,7 @@ export async function rejectAndRegenerateSocialPost(
     const regeneratedCaption = await generateSocialCaption(captionConfig, post.promptText, note);
     const regeneratedImage = await generateSocialImage(imageGenConfig, post.promptText);
     const newImageUrl = await saveGeneratedImageToPublicUploads(regeneratedImage.base64, regeneratedImage.mediaType);
+    await deleteGeneratedImageFromPublicUploads(post.imageUrl);
 
     await prisma.socialPost.update({
       where: { id: postId },
