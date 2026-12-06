@@ -6,7 +6,7 @@ import { headers } from "next/headers";
 import {
   LayoutDashboard, PaintBucket, FileText, Settings, Users,
   Image as ImageIcon, Newspaper, Megaphone, TrendingUp, Bot, Activity,
-  ClipboardCheck, LogOut, ClipboardList, QrCode, ShieldAlert, Archive, Mail
+  ClipboardCheck, LogOut, ClipboardList, QrCode, ShieldAlert, Archive, Mail, Share2
 } from "lucide-react";
 import { getAdminSession } from "@/lib/auth-server";
 import { logoutAdmin } from "@/actions/auth";
@@ -200,6 +200,12 @@ export default async function AdminLayout({
                   <Link href="/admin/marketing" className="flex items-center space-x-3 px-3 py-2 rounded-md hover:bg-gray-800 transition-colors text-sm font-medium">
                     <TrendingUp size={18} />
                     <span>Pazarlama & Takip</span>
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/admin/marketing/social" className="flex items-center space-x-3 px-3 py-2 rounded-md hover:bg-gray-800 transition-colors text-sm font-medium">
+                    <Share2 size={18} />
+                    <span>Sosyal Medya</span>
                   </Link>
                 </li>
                 <li>

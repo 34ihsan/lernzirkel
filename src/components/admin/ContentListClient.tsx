@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useTransition } from 'react';
-import { Eye, X, Trash2 } from 'lucide-react';
+import { Eye, X, Trash2, Share2 } from 'lucide-react';
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
 import { deleteModelRecord } from '@/actions/admin';
@@ -37,6 +37,12 @@ function flattenRecord(record: Record<string, any>): Record<string, string> {
   }
   return flat;
 }
+
+const SOCIAL_SOURCE_REF_TYPES: Record<string, string> = {
+  Course: 'COURSE',
+  News: 'NEWS',
+  GalleryMedia: 'GALLERY',
+};
 
 interface ContentListClientProps {
   model: string;
@@ -107,6 +113,16 @@ export default function ContentListClient({
                     >
                       <Eye size={18} />
                     </button>
+                    {/* Sosyal medyada paylaş */}
+                    {SOCIAL_SOURCE_REF_TYPES[model] && (
+                      <Link
+                        href={`/admin/marketing/social?tab=new-post&sourceRefType=${SOCIAL_SOURCE_REF_TYPES[model]}&sourceRefId=${record.id}&title=${encodeURIComponent(String(record.title ?? ''))}`}
+                        className="text-sky-600 hover:text-sky-900 transition-colors p-1 rounded hover:bg-sky-50"
+                        title="Sosyal medyada paylaş"
+                      >
+                        <Share2 size={18} />
+                      </Link>
+                    )}
                     {/* Düzenle */}
                     {canEdit && (
                       <Link

@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useSearchParams } from "next/navigation";
 import { Users, Calendar, PlusCircle, ClipboardCheck } from "lucide-react";
 import AccountsPanel from "@/components/admin/social/AccountsPanel";
 import NewPostForm from "@/components/admin/social/NewPostForm";
@@ -31,7 +32,20 @@ export default function SocialMediaClient({
   canEdit,
   metaOAuthConfigured,
 }: SocialMediaClientProps) {
-  const [activeTab, setActiveTab] = useState<Tab>("accounts");
+  const searchParams = useSearchParams();
+  const tabParam = searchParams?.get("tab") ?? null;
+  const sourceRefType = searchParams?.get("sourceRefType") ?? null;
+  const sourceRefId = searchParams?.get("sourceRefId") ?? null;
+  const sourceRefTitle = searchParams?.get("title") ?? null;
+
+  const [activeTab, setActiveTab] = useState<Tab>(
+    TABS.some((t) => t.id === tabParam) ? (tabParam as Tab) : "accounts"
+  );
+
+  const initialSourceRef =
+    sourceRefType && sourceRefId
+      ? { type: sourceRefType, id: sourceRefId, title: sourceRefTitle || "" }
+      : undefined;
 
   return (
     <div className="space-y-6">
@@ -81,6 +95,7 @@ export default function SocialMediaClient({
           accounts={initialAccounts}
           canEdit={canEdit}
           onCreated={() => setActiveTab("approval-queue")}
+          initialSourceRef={initialSourceRef}
         />
       )}
 

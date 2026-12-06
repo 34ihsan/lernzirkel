@@ -6,20 +6,29 @@ import { createAiGeneratedDraft, createGalleryDraft } from "@/actions/social-pos
 import type { SocialAccountDTO } from "@/actions/social-accounts";
 import GalleryPickerModal, { type GalleryPhoto } from "./GalleryPickerModal";
 
+interface InitialSourceRef {
+  type: string;
+  id: string;
+  title: string;
+}
+
 interface NewPostFormProps {
   accounts: SocialAccountDTO[];
   canEdit: boolean;
   onCreated: () => void;
+  initialSourceRef?: InitialSourceRef;
 }
 
 type ContentSource = "ai" | "gallery";
 
-export default function NewPostForm({ accounts, canEdit, onCreated }: NewPostFormProps) {
+export default function NewPostForm({ accounts, canEdit, onCreated, initialSourceRef }: NewPostFormProps) {
   const [selectedAccountIds, setSelectedAccountIds] = useState<string[]>([]);
   const [date, setDate] = useState("");
   const [time, setTime] = useState("");
   const [source, setSource] = useState<ContentSource>("ai");
-  const [promptText, setPromptText] = useState("");
+  const [promptText, setPromptText] = useState(
+    initialSourceRef ? `Bu ${initialSourceRef.type} için duyuru yaz: ${initialSourceRef.title}` : ""
+  );
   const [isGalleryPickerOpen, setIsGalleryPickerOpen] = useState(false);
   const [selectedGalleryPhoto, setSelectedGalleryPhoto] = useState<GalleryPhoto | null>(null);
   const [galleryCaption, setGalleryCaption] = useState("");
@@ -60,6 +69,8 @@ export default function NewPostForm({ accounts, canEdit, onCreated }: NewPostFor
               promptText,
               scheduledAtBerlin: { date, time },
               platformAccountIds: selectedAccountIds,
+              sourceRefType: initialSourceRef?.type,
+              sourceRefId: initialSourceRef?.id,
             })
           : await createGalleryDraft({
               galleryMediaId: selectedGalleryPhoto!.id,
