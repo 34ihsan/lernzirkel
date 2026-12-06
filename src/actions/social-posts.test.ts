@@ -4,7 +4,7 @@ vi.mock("@/lib/social/text-gen", () => ({ generateSocialCaption: vi.fn().mockRes
 vi.mock("@/lib/social/image-gen", () => ({ generateSocialImage: vi.fn().mockRejectedValue(new Error("content policy violation")) }));
 vi.mock("@/lib/prisma", () => ({
   default: {
-    socialPost: { create: vi.fn(), findUnique: vi.fn(), update: vi.fn() },
+    socialPost: { create: vi.fn(), findUnique: vi.fn(), update: vi.fn(), findMany: vi.fn().mockResolvedValue([]) },
     socialPostRevision: { create: vi.fn() },
     siteSettings: { findUnique: vi.fn().mockResolvedValue({ socialImageGenConfig: { provider: "gemini", apiKey: "k" } }) },
   },
@@ -14,6 +14,8 @@ import {
   createAiGeneratedDraft,
   approveSocialPost,
   rejectAndRegenerateSocialPost,
+  listPendingReviewPosts,
+  listSocialPostsForCalendar,
 } from "./social-posts";
 
 describe("createAiGeneratedDraft", () => {
@@ -44,5 +46,25 @@ describe("approveSocialPost", () => {
     vi.mocked(prisma.socialPost.findUnique).mockResolvedValue({ id: "p1", status: "PUBLISHED" } as any);
     const result = await approveSocialPost("p1");
     expect(result.success).toBe(false);
+  });
+});
+
+describe("listPendingReviewPosts", () => {
+  it("DRAFT_PENDING_REVIEW filtresiyle prisma.socialPost.findMany çağırır", async () => {
+    await listPendingReviewPosts();
+    expect(prisma.socialPost.findMany).toHaveBeenCalledWith(
+      expect.objectContaining({ where: { status: "DRAFT_PENDING_REVIEW" } })
+    );
+  });
+});
+
+describe("listSocialPostsForCalendar", () => {
+  it("verilen ay için scheduledAt aralığıyla prisma.socialPost.findMany çağırır", async () => {
+    await listSocialPostsForCalendar("2026-12");
+    expect(prisma.socialPost.findMany).toHaveBeenCalledWith(
+      expect.objectContaining({
+        where: { scheduledAt: { gte: expect.any(Date), lt: expect.any(Date) } },
+      })
+    );
   });
 });

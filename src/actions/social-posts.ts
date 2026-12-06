@@ -210,6 +210,47 @@ export async function retryFailedTarget(targetId: string): Promise<{ success: bo
   }
 }
 
+export interface SocialPostDTO {
+  id: string;
+  status: string;
+  scheduledAt: Date;
+  contentSourceType: string;
+  promptText: string | null;
+  generatedCaption: string;
+  imageUrl: string;
+  reviewNote: string | null;
+  targets: Array<{
+    id: string;
+    status: string;
+    errorMessage: string | null;
+    socialAccount: { id: string; platform: string; pageName: string };
+  }>;
+}
+
+export async function listPendingReviewPosts(): Promise<SocialPostDTO[]> {
+  await requireAreaPermission("marketing", "view");
+  const posts = await prisma.socialPost.findMany({
+    where: { status: "DRAFT_PENDING_REVIEW" },
+    orderBy: { scheduledAt: "asc" },
+    include: { targets: { include: { socialAccount: true } } },
+  });
+  return posts as unknown as SocialPostDTO[];
+}
+
+export async function listSocialPostsForCalendar(month: string): Promise<SocialPostDTO[]> {
+  await requireAreaPermission("marketing", "view");
+  const [year, monthNum] = month.split("-").map(Number);
+  const start = new Date(Date.UTC(year, monthNum - 1, 1));
+  const end = new Date(Date.UTC(year, monthNum, 1));
+
+  const posts = await prisma.socialPost.findMany({
+    where: { scheduledAt: { gte: start, lt: end } },
+    orderBy: { scheduledAt: "asc" },
+    include: { targets: { include: { socialAccount: true } } },
+  });
+  return posts as unknown as SocialPostDTO[];
+}
+
 export async function listGalleryPhotosForPicker(): Promise<
   Array<{ id: string; title: string; imageUrl: string }>
 > {

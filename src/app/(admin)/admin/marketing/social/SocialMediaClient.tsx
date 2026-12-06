@@ -4,6 +4,8 @@ import { useState } from "react";
 import { Users, Calendar, PlusCircle, ClipboardCheck } from "lucide-react";
 import AccountsPanel from "@/components/admin/social/AccountsPanel";
 import NewPostForm from "@/components/admin/social/NewPostForm";
+import ApprovalQueue from "@/components/admin/social/ApprovalQueue";
+import CalendarView from "@/components/admin/social/CalendarView";
 import type { SocialAccountDTO } from "@/actions/social-accounts";
 import type { ImageGenSettings } from "@/actions/social-image-settings";
 
@@ -72,11 +74,7 @@ export default function SocialMediaClient({
         />
       )}
 
-      {activeTab === "calendar" && (
-        <div className="bg-white rounded-xl border border-gray-200 p-8 text-center text-sm text-gray-500">
-          Takvim görünümü yakında eklenecek.
-        </div>
-      )}
+      {activeTab === "calendar" && <CalendarView canEdit={canEdit} />}
 
       {activeTab === "new-post" && (
         <NewPostForm
@@ -86,11 +84,7 @@ export default function SocialMediaClient({
         />
       )}
 
-      {activeTab === "approval-queue" && (
-        <div className="bg-white rounded-xl border border-gray-200 p-8 text-center text-sm text-gray-500">
-          Onay kuyruğu yakında eklenecek.
-        </div>
-      )}
+      {activeTab === "approval-queue" && <ApprovalQueue canEdit={canEdit} />}
     </div>
   );
 }
