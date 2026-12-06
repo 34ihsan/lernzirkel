@@ -203,7 +203,10 @@ export default async function Footer({
                 />
               )}
               {designConfig?.contact?.workingHours && (
-                <span className="flex items-center text-xs text-gray-400 pt-1">
+                <span
+                  className="flex items-center text-xs pt-1 opacity-70"
+                  style={{ color: footer.design?.textColor || '#9ca3af' }}
+                >
                   <Clock className="w-4 h-4 mr-2.5 shrink-0 text-primary-light" />
                   {designConfig.contact.workingHours}
                 </span>
@@ -213,7 +216,10 @@ export default async function Footer({
             {/* Social Media Links in Footer */}
             {designConfig?.social && (designConfig.social.showInFooter ?? true) && (
               <div className="pt-4 mt-4 border-t border-gray-800/80">
-                <p className="text-[11px] font-bold uppercase tracking-wider text-gray-400 mb-2">
+                <p
+                  className="text-[11px] font-bold uppercase tracking-wider opacity-70 mb-2"
+                  style={{ color: footer.design?.textColor || '#9ca3af' }}
+                >
                   Social Media:
                 </p>
                 <SocialLinksBar social={designConfig.social} variant="footer" />
