@@ -1,6 +1,6 @@
 # Sosyal Medya Otomasyonu — Tasarım Dokümanı
 
-Durum: Taslak — human partner onayı bekliyor.
+Durum: Onaylandı — builder-check yapıldı, açık sorular kapatıldı.
 Tarih: 2026-12-06
 
 ## Amaç / Neden
@@ -141,17 +141,20 @@ ImageGenConfig  // SiteSettings içinde yeni bir Json alan, ayrı tablo değil
   { provider: "gemini" | "openai" | "fal", apiKey, model }
 
 SocialPost {
-  id, status (DRAFT_PENDING_REVIEW | SCHEDULED | PUBLISHED | FAILED | REJECTED),
-  platforms (string[] ya da ayrı join tablo — her platforma farklı
-    publish sonucu/platformPostId gerekebilir),
-  scheduledAt,
+  id, status (DRAFT_PENDING_REVIEW | SCHEDULED | PUBLISHED | PARTIAL_FAILURE | FAILED | REJECTED),
+  scheduledAt (UTC olarak saklanır, admin'e Europe/Berlin gösterilir),
   contentSourceType (AI_GENERATED | GALLERY),
   promptText?, sourceRefType? (COURSE|NEWS|ARTICLE|GALLERY|PROJECT),
   sourceRefId?,
   generatedCaption, imageUrl,
   reviewNote?, rejectedAt?,
-  publishedAt?, platformPostId?, errorMessage?,
   createdBy, createdAt, updatedAt
+}
+
+SocialPostTarget {  // her hedef platform/hesap için ayrı satır
+  id, socialPostId, socialAccountId,
+  status (PENDING | PUBLISHED | FAILED),
+  publishedAt?, platformPostId?, errorMessage?
 }
 
 SocialPostRevision {  // opsiyonel, audit/geçmiş
@@ -171,6 +174,33 @@ SocialPostRevision {  // opsiyonel, audit/geçmiş
   prompt alanı ya da Galeri picker) → "Taslak Oluştur".
 - **Onay Kuyruğu**: `DRAFT_PENDING_REVIEW` listesi, görsel+metin önizleme,
   Onayla / Reddet+not butonları.
+
+## Builder-Check Sonrası Ek Kararlar
+
+Bağımsız bir builder-check sonrası netleşen noktalar:
+
+- **Yetki**: "Pazarlama & Takip" alanına **edit** yetkisi olan her admin,
+  hesap bağlayabilir ve post onaylayıp yayınlayabilir. Yeni, daha dar bir
+  izin türü (örn. "sadece yayınlama") eklenmiyor — mevcut view/edit
+  deseniyle tutarlı kalınıyor. *(Human partner kararı.)*
+- **Kısmi platform hatası**: `SocialPostTarget` üzerinden her platform
+  hedefi kendi sonucunu tutar. Hedeflenen platformların **hepsi**
+  başarılı olmadan post `PUBLISHED` sayılmaz; biri başarısızsa post
+  `PARTIAL_FAILURE` durumuna düşer. Cron **otomatik retry yapmaz** (aynı
+  içeriğin iki kez yayınlanma riskini önlemek için) — admin ekranda elle
+  "yeniden dene" butonuyla tetikler. *(Builder-call.)*
+- **Saat dilimi**: `scheduledAt` admin'in girdiği saat **Europe/Berlin**
+  kabul edilir, DB'de UTC olarak saklanır; uygulama container'ının
+  `TZ=Europe/Berlin` ile çalıştığı doğrulanır (node-cron, container'ın
+  sistem saatine göre tetiklenir). *(Builder-call.)*
+- **Hesap referansı**: `SocialPost`, `SocialPostTarget` üzerinden zaten
+  bağlı `SocialAccount`'a referans tutacağı için, ileride ikinci bir
+  Facebook Page/Instagram hesabı bağlanırsa şema değişikliği gerekmez —
+  ekstra maliyetsiz, baştan bu şekilde kuruluyor. *(Builder-call.)*
+- **Reddedilen/değişen görseller**: Bir post reddedilip AI yeniden
+  ürettiğinde veya içerik tamamen reddedildiğinde, `public/uploads`'taki
+  eski AI-üretimi görsel senkron olarak silinir — guessable public
+  URL'lerde onaylanmamış taslaklar süresiz kalmaz. *(Builder-call.)*
 
 ## Builder'a Bırakılanlar
 
