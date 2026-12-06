@@ -2,15 +2,13 @@
 
 import { useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { Users, Calendar, PlusCircle, ClipboardCheck } from "lucide-react";
+import { Users, CalendarClock } from "lucide-react";
 import AccountsPanel from "@/components/admin/social/AccountsPanel";
-import NewPostForm from "@/components/admin/social/NewPostForm";
-import ApprovalQueue from "@/components/admin/social/ApprovalQueue";
-import CalendarView from "@/components/admin/social/CalendarView";
+import ContentPlanner from "@/components/admin/social/ContentPlanner";
 import type { SocialAccountDTO } from "@/actions/social-accounts";
 import type { ImageGenSettings } from "@/actions/social-image-settings";
 
-type Tab = "accounts" | "calendar" | "new-post" | "approval-queue";
+type Tab = "accounts" | "planner";
 
 interface SocialMediaClientProps {
   initialAccounts: SocialAccountDTO[];
@@ -21,9 +19,7 @@ interface SocialMediaClientProps {
 
 const TABS: Array<{ id: Tab; label: string; icon: typeof Users }> = [
   { id: "accounts", label: "Hesaplar", icon: Users },
-  { id: "calendar", label: "Takvim", icon: Calendar },
-  { id: "new-post", label: "Yeni Post", icon: PlusCircle },
-  { id: "approval-queue", label: "Onay Kuyruğu", icon: ClipboardCheck },
+  { id: "planner", label: "İçerik Planlama", icon: CalendarClock },
 ];
 
 export default function SocialMediaClient({
@@ -38,8 +34,10 @@ export default function SocialMediaClient({
   const sourceRefId = searchParams?.get("sourceRefId") ?? null;
   const sourceRefTitle = searchParams?.get("title") ?? null;
 
+  // Eski üç ayrı sekmeye giden linkler (?tab=calendar/new-post/approval-queue)
+  // artık tek "planner" sekmesine düşer — geriye dönük uyumluluk için.
   const [activeTab, setActiveTab] = useState<Tab>(
-    TABS.some((t) => t.id === tabParam) ? (tabParam as Tab) : "accounts"
+    tabParam === "accounts" ? "accounts" : "planner"
   );
 
   const initialSourceRef =
@@ -88,18 +86,9 @@ export default function SocialMediaClient({
         />
       )}
 
-      {activeTab === "calendar" && <CalendarView canEdit={canEdit} />}
-
-      {activeTab === "new-post" && (
-        <NewPostForm
-          accounts={initialAccounts}
-          canEdit={canEdit}
-          onCreated={() => setActiveTab("approval-queue")}
-          initialSourceRef={initialSourceRef}
-        />
+      {activeTab === "planner" && (
+        <ContentPlanner accounts={initialAccounts} canEdit={canEdit} initialSourceRef={initialSourceRef} />
       )}
-
-      {activeTab === "approval-queue" && <ApprovalQueue canEdit={canEdit} />}
     </div>
   );
 }

@@ -17,13 +17,14 @@ interface NewPostFormProps {
   canEdit: boolean;
   onCreated: () => void;
   initialSourceRef?: InitialSourceRef;
+  initialDate?: string;
 }
 
 type ContentSource = "ai" | "gallery";
 
-export default function NewPostForm({ accounts, canEdit, onCreated, initialSourceRef }: NewPostFormProps) {
+export default function NewPostForm({ accounts, canEdit, onCreated, initialSourceRef, initialDate }: NewPostFormProps) {
   const [selectedAccountIds, setSelectedAccountIds] = useState<string[]>([]);
-  const [date, setDate] = useState("");
+  const [date, setDate] = useState(initialDate || "");
   const [time, setTime] = useState("");
   const [source, setSource] = useState<ContentSource>("ai");
   const [promptText, setPromptText] = useState(
